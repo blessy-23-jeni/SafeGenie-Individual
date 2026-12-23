@@ -1,0 +1,992 @@
+transaction_id,sale_date,product_name,product_category,salesperson,region,units_sold,unit_price,unit_cost,revenue,cost,profit
+SALE-0001,2024-12-01,Outreach Automation,Automation,Priya Nair,Europe,2,663.12,210.54,1326.24,421.08,905.16
+SALE-0002,2024-12-02,Analytics Pro,Analytics,Lucas Vance,North America,2,988.94,330.07,1977.88,660.14,1317.74
+SALE-0003,2024-12-03,Outreach Automation,Automation,Maya Lin,Europe,2,638.18,203.78,1276.36,407.56,868.80
+SALE-0004,2024-12-03,Outreach Automation,Automation,Maya Lin,North America,3,632.52,204.14,1897.56,612.42,1285.14
+SALE-0005,2024-12-04,Outreach Automation,Automation,Maya Lin,North America,2,622.17,208.07,1244.34,416.14,828.20
+SALE-0006,2024-12-04,AI Insights Add-on,AI Modules,Elena Novak,North America,2,840.97,250.34,1681.94,500.68,1181.26
+SALE-0007,2024-12-05,Enterprise Sync,Integrations,Daniel Brooks,North America,1,1468.71,631.79,1468.71,631.79,836.92
+SALE-0008,2024-12-06,Analytics Pro,Analytics,Priya Nair,North America,3,1007.88,337.94,3023.64,1013.82,2009.82
+SALE-0009,2024-12-07,AI Insights Add-on,AI Modules,Maya Lin,APAC,2,813.52,256.90,1627.04,513.80,1113.24
+SALE-0010,2024-12-07,Outreach Automation,Automation,Lucas Vance,North America,2,655.06,215.53,1310.12,431.06,879.06
+SALE-0011,2024-12-09,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,834.85,255.65,1669.70,511.30,1158.40
+SALE-0012,2024-12-10,CRM Core Suite,Platform,Aarav Mehta,LATAM,3,1236.97,417.30,3710.91,1251.90,2459.01
+SALE-0013,2024-12-11,AI Insights Add-on,AI Modules,Maya Lin,APAC,2,830.87,251.26,1661.74,502.52,1159.22
+SALE-0014,2024-12-11,Enterprise Sync,Integrations,Lucas Vance,North America,1,1547.62,599.29,1547.62,599.29,948.33
+SALE-0015,2024-12-12,Analytics Pro,Analytics,Daniel Brooks,LATAM,1,1010.67,336.66,1010.67,336.66,674.01
+SALE-0016,2024-12-13,CRM Core Suite,Platform,Daniel Brooks,APAC,2,1141.86,410.51,2283.72,821.02,1462.70
+SALE-0017,2024-12-13,CRM Core Suite,Platform,Maya Lin,Europe,3,1241.59,407.78,3724.77,1223.34,2501.43
+SALE-0018,2024-12-14,AI Insights Add-on,AI Modules,Lucas Vance,Europe,1,806.88,256.29,806.88,256.29,550.59
+SALE-0019,2024-12-14,Analytics Pro,Analytics,Aarav Mehta,APAC,2,1000.87,331.41,2001.74,662.82,1338.92
+SALE-0020,2024-12-15,Analytics Pro,Analytics,Elena Novak,APAC,2,957.56,329.96,1915.12,659.92,1255.20
+SALE-0021,2024-12-16,AI Insights Add-on,AI Modules,Elena Novak,APAC,2,884.29,261.70,1768.58,523.40,1245.18
+SALE-0022,2024-12-17,AI Insights Add-on,AI Modules,Elena Novak,North America,2,823.32,260.27,1646.64,520.54,1126.10
+SALE-0023,2024-12-17,Analytics Pro,Analytics,Aarav Mehta,APAC,3,921.76,335.79,2765.28,1007.37,1757.91
+SALE-0024,2024-12-18,AI Insights Add-on,AI Modules,Aarav Mehta,North America,2,803.42,251.72,1606.84,503.44,1103.40
+SALE-0025,2024-12-18,Outreach Automation,Automation,Lucas Vance,Europe,3,643.65,208.71,1930.95,626.13,1304.82
+SALE-0026,2024-12-19,Outreach Automation,Automation,Daniel Brooks,Europe,3,647.42,204.63,1942.26,613.89,1328.37
+SALE-0027,2024-12-19,CRM Core Suite,Platform,Maya Lin,North America,4,1250.67,418.64,5002.68,1674.56,3328.12
+SALE-0028,2024-12-20,Outreach Automation,Automation,Aarav Mehta,APAC,2,623.39,207.08,1246.78,414.16,832.62
+SALE-0029,2024-12-21,Outreach Automation,Automation,Priya Nair,North America,3,616.06,207.28,1848.18,621.84,1226.34
+SALE-0030,2024-12-21,CRM Core Suite,Platform,Lucas Vance,North America,3,1129.06,429.72,3387.18,1289.16,2098.02
+SALE-0031,2024-12-22,CRM Core Suite,Platform,Lucas Vance,North America,2,1198.02,427.18,2396.04,854.36,1541.68
+SALE-0032,2024-12-22,Enterprise Sync,Integrations,Aarav Mehta,Europe,2,1527.72,624.56,3055.44,1249.12,1806.32
+SALE-0033,2024-12-23,Outreach Automation,Automation,Lucas Vance,North America,3,677.30,214.26,2031.90,642.78,1389.12
+SALE-0034,2024-12-24,CRM Core Suite,Platform,Elena Novak,North America,3,1248.03,412.07,3744.09,1236.21,2507.88
+SALE-0035,2024-12-25,Analytics Pro,Analytics,Maya Lin,Europe,3,949.89,325.32,2849.67,975.96,1873.71
+SALE-0036,2024-12-26,CRM Core Suite,Platform,Daniel Brooks,APAC,2,1131.09,409.89,2262.18,819.78,1442.40
+SALE-0037,2024-12-27,Analytics Pro,Analytics,Aarav Mehta,North America,3,1014.01,320.54,3042.03,961.62,2080.41
+SALE-0038,2024-12-27,CRM Core Suite,Platform,Daniel Brooks,APAC,3,1164.74,423.35,3494.22,1270.05,2224.17
+SALE-0039,2024-12-28,Enterprise Sync,Integrations,Priya Nair,Europe,1,1586.72,623.26,1586.72,623.26,963.46
+SALE-0040,2024-12-29,Enterprise Sync,Integrations,Lucas Vance,APAC,2,1517.75,605.14,3035.50,1210.28,1825.22
+SALE-0041,2024-12-29,AI Insights Add-on,AI Modules,Elena Novak,North America,3,830.42,259.07,2491.26,777.21,1714.05
+SALE-0042,2024-12-30,Analytics Pro,Analytics,Daniel Brooks,North America,2,1021.62,330.12,2043.24,660.24,1383.00
+SALE-0043,2024-12-30,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,3,860.48,262.35,2581.44,787.05,1794.39
+SALE-0044,2024-12-31,CRM Core Suite,Platform,Elena Novak,LATAM,2,1261.66,416.02,2523.32,832.04,1691.28
+SALE-0045,2025-01-01,AI Insights Add-on,AI Modules,Elena Novak,APAC,3,834.63,254.07,2503.89,762.21,1741.68
+SALE-0046,2025-01-01,Outreach Automation,Automation,Maya Lin,North America,4,667.13,207.74,2668.52,830.96,1837.56
+SALE-0047,2025-01-02,Enterprise Sync,Integrations,Aarav Mehta,APAC,2,1486.90,617.70,2973.80,1235.40,1738.40
+SALE-0048,2025-01-02,CRM Core Suite,Platform,Maya Lin,Europe,3,1253.91,407.44,3761.73,1222.32,2539.41
+SALE-0049,2025-01-03,CRM Core Suite,Platform,Daniel Brooks,North America,4,1180.54,416.15,4722.16,1664.60,3057.56
+SALE-0050,2025-01-03,Enterprise Sync,Integrations,Elena Novak,Europe,1,1457.05,601.05,1457.05,601.05,856.00
+SALE-0051,2025-01-04,CRM Core Suite,Platform,Lucas Vance,Europe,2,1244.88,415.08,2489.76,830.16,1659.60
+SALE-0052,2025-01-06,Analytics Pro,Analytics,Daniel Brooks,North America,3,923.82,323.01,2771.46,969.03,1802.43
+SALE-0053,2025-01-07,AI Insights Add-on,AI Modules,Lucas Vance,Europe,2,835.87,251.48,1671.74,502.96,1168.78
+SALE-0054,2025-01-08,Analytics Pro,Analytics,Lucas Vance,LATAM,2,956.13,329.50,1912.26,659.00,1253.26
+SALE-0055,2025-01-09,CRM Core Suite,Platform,Lucas Vance,APAC,2,1164.84,407.65,2329.68,815.30,1514.38
+SALE-0056,2025-01-10,AI Insights Add-on,AI Modules,Maya Lin,APAC,2,874.82,259.51,1749.64,519.02,1230.62
+SALE-0057,2025-01-11,Outreach Automation,Automation,Lucas Vance,North America,3,610.40,208.07,1831.20,624.21,1206.99
+SALE-0058,2025-01-11,AI Insights Add-on,AI Modules,Priya Nair,North America,3,853.71,252.75,2561.13,758.25,1802.88
+SALE-0059,2025-01-12,AI Insights Add-on,AI Modules,Maya Lin,APAC,3,811.00,255.31,2433.00,765.93,1667.07
+SALE-0060,2025-01-12,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,827.98,249.45,1655.96,498.90,1157.06
+SALE-0061,2025-01-13,Outreach Automation,Automation,Aarav Mehta,APAC,2,677.11,206.60,1354.22,413.20,941.02
+SALE-0062,2025-01-14,CRM Core Suite,Platform,Aarav Mehta,North America,4,1194.08,418.10,4776.32,1672.40,3103.92
+SALE-0063,2025-01-15,Analytics Pro,Analytics,Elena Novak,APAC,2,994.18,325.38,1988.36,650.76,1337.60
+SALE-0064,2025-01-16,CRM Core Suite,Platform,Elena Novak,LATAM,3,1139.06,420.98,3417.18,1262.94,2154.24
+SALE-0065,2025-01-17,Enterprise Sync,Integrations,Maya Lin,North America,2,1582.19,601.76,3164.38,1203.52,1960.86
+SALE-0066,2025-01-17,Enterprise Sync,Integrations,Aarav Mehta,North America,2,1427.53,629.79,2855.06,1259.58,1595.48
+SALE-0067,2025-01-18,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,859.96,260.85,1719.92,521.70,1198.22
+SALE-0068,2025-01-19,CRM Core Suite,Platform,Lucas Vance,LATAM,2,1213.38,419.31,2426.76,838.62,1588.14
+SALE-0069,2025-01-20,AI Insights Add-on,AI Modules,Daniel Brooks,APAC,2,844.18,250.78,1688.36,501.56,1186.80
+SALE-0070,2025-01-20,Outreach Automation,Automation,Daniel Brooks,North America,3,610.06,208.55,1830.18,625.65,1204.53
+SALE-0071,2025-01-21,AI Insights Add-on,AI Modules,Maya Lin,North America,4,837.96,257.23,3351.84,1028.92,2322.92
+SALE-0072,2025-01-22,Analytics Pro,Analytics,Lucas Vance,LATAM,2,944.07,327.82,1888.14,655.64,1232.50
+SALE-0073,2025-01-23,Outreach Automation,Automation,Priya Nair,North America,3,609.42,206.06,1828.26,618.18,1210.08
+SALE-0074,2025-01-23,CRM Core Suite,Platform,Lucas Vance,Europe,2,1159.92,407.78,2319.84,815.56,1504.28
+SALE-0075,2025-01-24,Analytics Pro,Analytics,Maya Lin,LATAM,2,1024.14,324.52,2048.28,649.04,1399.24
+SALE-0076,2025-01-25,AI Insights Add-on,AI Modules,Lucas Vance,Europe,2,802.51,255.17,1605.02,510.34,1094.68
+SALE-0077,2025-01-27,CRM Core Suite,Platform,Priya Nair,APAC,3,1194.25,418.37,3582.75,1255.11,2327.64
+SALE-0078,2025-01-27,AI Insights Add-on,AI Modules,Maya Lin,North America,4,816.22,257.17,3264.88,1028.68,2236.20
+SALE-0079,2025-01-28,CRM Core Suite,Platform,Elena Novak,North America,3,1230.31,415.46,3690.93,1246.38,2444.55
+SALE-0080,2025-01-29,Outreach Automation,Automation,Maya Lin,Europe,3,634.22,214.54,1902.66,643.62,1259.04
+SALE-0081,2025-01-29,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,835.39,256.13,1670.78,512.26,1158.52
+SALE-0082,2025-01-30,Enterprise Sync,Integrations,Priya Nair,Europe,2,1556.85,605.70,3113.70,1211.40,1902.30
+SALE-0083,2025-01-31,Outreach Automation,Automation,Elena Novak,North America,3,607.93,214.72,1823.79,644.16,1179.63
+SALE-0084,2025-02-01,Analytics Pro,Analytics,Daniel Brooks,North America,3,976.28,339.35,2928.84,1018.05,1910.79
+SALE-0085,2025-02-02,Outreach Automation,Automation,Elena Novak,LATAM,2,627.31,205.42,1254.62,410.84,843.78
+SALE-0086,2025-02-03,Enterprise Sync,Integrations,Maya Lin,APAC,3,1432.75,596.62,4298.25,1789.86,2508.39
+SALE-0087,2025-02-03,AI Insights Add-on,AI Modules,Elena Novak,Europe,2,874.80,254.94,1749.60,509.88,1239.72
+SALE-0088,2025-02-04,AI Insights Add-on,AI Modules,Elena Novak,Europe,2,845.99,253.79,1691.98,507.58,1184.40
+SALE-0089,2025-02-04,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,897.51,248.69,2692.53,746.07,1946.46
+SALE-0090,2025-02-05,Enterprise Sync,Integrations,Lucas Vance,APAC,1,1526.81,616.68,1526.81,616.68,910.13
+SALE-0091,2025-02-05,CRM Core Suite,Platform,Aarav Mehta,LATAM,2,1178.05,429.21,2356.10,858.42,1497.68
+SALE-0092,2025-02-06,Outreach Automation,Automation,Maya Lin,North America,4,629.54,207.01,2518.16,828.04,1690.12
+SALE-0093,2025-02-07,CRM Core Suite,Platform,Daniel Brooks,LATAM,3,1206.44,418.71,3619.32,1256.13,2363.19
+SALE-0094,2025-02-07,AI Insights Add-on,AI Modules,Elena Novak,APAC,2,861.53,249.63,1723.06,499.26,1223.80
+SALE-0095,2025-02-08,CRM Core Suite,Platform,Lucas Vance,Europe,3,1222.98,429.34,3668.94,1288.02,2380.92
+SALE-0096,2025-02-08,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,2,853.71,256.17,1707.42,512.34,1195.08
+SALE-0097,2025-02-09,Enterprise Sync,Integrations,Maya Lin,LATAM,1,1540.85,612.85,1540.85,612.85,928.00
+SALE-0098,2025-02-09,AI Insights Add-on,AI Modules,Elena Novak,North America,2,891.32,250.88,1782.64,501.76,1280.88
+SALE-0099,2025-02-10,Outreach Automation,Automation,Elena Novak,North America,3,633.99,204.83,1901.97,614.49,1287.48
+SALE-0100,2025-02-10,Outreach Automation,Automation,Elena Novak,North America,3,635.34,215.44,1906.02,646.32,1259.70
+SALE-0101,2025-02-11,CRM Core Suite,Platform,Priya Nair,Europe,4,1134.04,409.70,4536.16,1638.80,2897.36
+SALE-0102,2025-02-12,Outreach Automation,Automation,Daniel Brooks,Europe,2,675.93,207.97,1351.86,415.94,935.92
+SALE-0103,2025-02-12,CRM Core Suite,Platform,Elena Novak,APAC,4,1141.16,408.34,4564.64,1633.36,2931.28
+SALE-0104,2025-02-13,AI Insights Add-on,AI Modules,Maya Lin,APAC,3,889.93,258.04,2669.79,774.12,1895.67
+SALE-0105,2025-02-14,Analytics Pro,Analytics,Aarav Mehta,North America,4,985.47,325.97,3941.88,1303.88,2638.00
+SALE-0106,2025-02-15,Outreach Automation,Automation,Daniel Brooks,North America,3,626.63,215.33,1879.89,645.99,1233.90
+SALE-0107,2025-02-16,Outreach Automation,Automation,Priya Nair,North America,4,643.26,210.51,2573.04,842.04,1731.00
+SALE-0108,2025-02-17,Analytics Pro,Analytics,Maya Lin,North America,3,930.95,332.75,2792.85,998.25,1794.60
+SALE-0109,2025-02-18,Outreach Automation,Automation,Aarav Mehta,LATAM,3,654.88,213.90,1964.64,641.70,1322.94
+SALE-0110,2025-02-19,Analytics Pro,Analytics,Daniel Brooks,LATAM,2,967.41,327.38,1934.82,654.76,1280.06
+SALE-0111,2025-02-20,Outreach Automation,Automation,Lucas Vance,APAC,2,604.39,204.37,1208.78,408.74,800.04
+SALE-0112,2025-02-20,Analytics Pro,Analytics,Daniel Brooks,LATAM,2,979.55,325.90,1959.10,651.80,1307.30
+SALE-0113,2025-02-21,Outreach Automation,Automation,Maya Lin,LATAM,3,615.30,205.87,1845.90,617.61,1228.29
+SALE-0114,2025-02-22,CRM Core Suite,Platform,Priya Nair,North America,4,1128.27,425.41,4513.08,1701.64,2811.44
+SALE-0115,2025-02-22,CRM Core Suite,Platform,Priya Nair,APAC,3,1239.66,425.36,3718.98,1276.08,2442.90
+SALE-0116,2025-02-24,Analytics Pro,Analytics,Priya Nair,Europe,3,967.97,335.13,2903.91,1005.39,1898.52
+SALE-0117,2025-02-24,Analytics Pro,Analytics,Aarav Mehta,Europe,3,1033.17,325.41,3099.51,976.23,2123.28
+SALE-0118,2025-02-25,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,4,871.66,256.36,3486.64,1025.44,2461.20
+SALE-0119,2025-02-25,Outreach Automation,Automation,Priya Nair,APAC,3,649.63,215.89,1948.89,647.67,1301.22
+SALE-0120,2025-02-26,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,3,846.35,258.85,2539.05,776.55,1762.50
+SALE-0121,2025-02-27,Outreach Automation,Automation,Aarav Mehta,APAC,3,647.26,209.72,1941.78,629.16,1312.62
+SALE-0122,2025-02-27,Outreach Automation,Automation,Elena Novak,APAC,2,672.15,213.77,1344.30,427.54,916.76
+SALE-0123,2025-02-28,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,3,839.95,258.35,2519.85,775.05,1744.80
+SALE-0124,2025-03-01,AI Insights Add-on,AI Modules,Elena Novak,Europe,4,841.27,257.16,3365.08,1028.64,2336.44
+SALE-0125,2025-03-01,CRM Core Suite,Platform,Maya Lin,APAC,3,1201.55,409.86,3604.65,1229.58,2375.07
+SALE-0126,2025-03-02,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1205.75,416.48,4823.00,1665.92,3157.08
+SALE-0127,2025-03-03,Enterprise Sync,Integrations,Maya Lin,APAC,3,1495.84,631.10,4487.52,1893.30,2594.22
+SALE-0128,2025-03-04,Outreach Automation,Automation,Daniel Brooks,North America,4,657.39,204.28,2629.56,817.12,1812.44
+SALE-0129,2025-03-04,CRM Core Suite,Platform,Lucas Vance,Europe,2,1252.80,411.49,2505.60,822.98,1682.62
+SALE-0130,2025-03-05,CRM Core Suite,Platform,Priya Nair,APAC,4,1232.54,426.84,4930.16,1707.36,3222.80
+SALE-0131,2025-03-06,Analytics Pro,Analytics,Priya Nair,North America,3,928.12,337.93,2784.36,1013.79,1770.57
+SALE-0132,2025-03-07,CRM Core Suite,Platform,Elena Novak,North America,5,1256.28,429.33,6281.40,2146.65,4134.75
+SALE-0133,2025-03-08,Enterprise Sync,Integrations,Priya Nair,APAC,2,1548.23,625.49,3096.46,1250.98,1845.48
+SALE-0134,2025-03-09,Analytics Pro,Analytics,Priya Nair,North America,3,928.24,324.93,2784.72,974.79,1809.93
+SALE-0135,2025-03-09,CRM Core Suite,Platform,Lucas Vance,LATAM,2,1160.07,426.74,2320.14,853.48,1466.66
+SALE-0136,2025-03-10,Outreach Automation,Automation,Maya Lin,APAC,4,607.10,208.71,2428.40,834.84,1593.56
+SALE-0137,2025-03-11,Enterprise Sync,Integrations,Aarav Mehta,APAC,2,1451.24,612.64,2902.48,1225.28,1677.20
+SALE-0138,2025-03-12,Enterprise Sync,Integrations,Priya Nair,APAC,3,1528.63,612.36,4585.89,1837.08,2748.81
+SALE-0139,2025-03-12,Enterprise Sync,Integrations,Lucas Vance,APAC,2,1454.97,617.71,2909.94,1235.42,1674.52
+SALE-0140,2025-03-13,AI Insights Add-on,AI Modules,Maya Lin,APAC,3,804.43,251.11,2413.29,753.33,1659.96
+SALE-0141,2025-03-14,Enterprise Sync,Integrations,Priya Nair,North America,3,1509.92,596.91,4529.76,1790.73,2739.03
+SALE-0142,2025-03-14,CRM Core Suite,Platform,Daniel Brooks,APAC,4,1198.31,426.70,4793.24,1706.80,3086.44
+SALE-0143,2025-03-15,CRM Core Suite,Platform,Maya Lin,Europe,5,1167.95,425.65,5839.75,2128.25,3711.50
+SALE-0144,2025-03-16,Enterprise Sync,Integrations,Lucas Vance,North America,3,1428.13,609.46,4284.39,1828.38,2456.01
+SALE-0145,2025-03-17,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,3,851.93,258.76,2555.79,776.28,1779.51
+SALE-0146,2025-03-17,Enterprise Sync,Integrations,Priya Nair,APAC,3,1546.02,629.38,4638.06,1888.14,2749.92
+SALE-0147,2025-03-18,CRM Core Suite,Platform,Priya Nair,North America,5,1170.84,422.36,5854.20,2111.80,3742.40
+SALE-0148,2025-03-18,Enterprise Sync,Integrations,Elena Novak,APAC,3,1471.86,596.95,4415.58,1790.85,2624.73
+SALE-0149,2025-03-19,Outreach Automation,Automation,Lucas Vance,APAC,3,634.21,214.98,1902.63,644.94,1257.69
+SALE-0150,2025-03-20,Enterprise Sync,Integrations,Daniel Brooks,LATAM,1,1562.02,615.28,1562.02,615.28,946.74
+SALE-0151,2025-03-21,Outreach Automation,Automation,Daniel Brooks,LATAM,3,629.66,214.09,1888.98,642.27,1246.71
+SALE-0152,2025-03-21,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,855.47,249.72,1710.94,499.44,1211.50
+SALE-0153,2025-03-22,Enterprise Sync,Integrations,Maya Lin,North America,2,1567.76,606.77,3135.52,1213.54,1921.98
+SALE-0154,2025-03-24,AI Insights Add-on,AI Modules,Maya Lin,Europe,4,855.07,252.34,3420.28,1009.36,2410.92
+SALE-0155,2025-03-25,CRM Core Suite,Platform,Daniel Brooks,North America,5,1248.46,426.42,6242.30,2132.10,4110.20
+SALE-0156,2025-03-26,Outreach Automation,Automation,Daniel Brooks,APAC,3,613.14,208.22,1839.42,624.66,1214.76
+SALE-0157,2025-03-27,CRM Core Suite,Platform,Aarav Mehta,LATAM,4,1160.48,432.38,4641.92,1729.52,2912.40
+SALE-0158,2025-03-28,Outreach Automation,Automation,Priya Nair,Europe,3,623.93,206.14,1871.79,618.42,1253.37
+SALE-0159,2025-03-29,Outreach Automation,Automation,Aarav Mehta,Europe,5,676.39,203.84,3381.95,1019.20,2362.75
+SALE-0160,2025-03-30,CRM Core Suite,Platform,Maya Lin,APAC,3,1132.02,409.58,3396.06,1228.74,2167.32
+SALE-0161,2025-03-31,AI Insights Add-on,AI Modules,Priya Nair,Europe,4,869.82,257.22,3479.28,1028.88,2450.40
+SALE-0162,2025-04-01,Enterprise Sync,Integrations,Lucas Vance,LATAM,2,1442.33,603.64,2884.66,1207.28,1677.38
+SALE-0163,2025-04-02,CRM Core Suite,Platform,Elena Novak,APAC,4,1171.09,412.63,4684.36,1650.52,3033.84
+SALE-0164,2025-04-02,Enterprise Sync,Integrations,Maya Lin,North America,3,1572.86,616.95,4718.58,1850.85,2867.73
+SALE-0165,2025-04-03,Outreach Automation,Automation,Daniel Brooks,Europe,4,660.33,204.38,2641.32,817.52,1823.80
+SALE-0166,2025-04-04,AI Insights Add-on,AI Modules,Elena Novak,Europe,4,868.61,253.75,3474.44,1015.00,2459.44
+SALE-0167,2025-04-04,Analytics Pro,Analytics,Elena Novak,North America,3,998.31,339.53,2994.93,1018.59,1976.34
+SALE-0168,2025-04-05,CRM Core Suite,Platform,Aarav Mehta,LATAM,3,1154.14,426.86,3462.42,1280.58,2181.84
+SALE-0169,2025-04-07,Enterprise Sync,Integrations,Daniel Brooks,Europe,2,1537.70,602.92,3075.40,1205.84,1869.56
+SALE-0170,2025-04-07,Outreach Automation,Automation,Priya Nair,North America,4,608.04,207.72,2432.16,830.88,1601.28
+SALE-0171,2025-04-08,AI Insights Add-on,AI Modules,Maya Lin,LATAM,2,807.40,249.23,1614.80,498.46,1116.34
+SALE-0172,2025-04-08,CRM Core Suite,Platform,Elena Novak,North America,4,1203.68,415.66,4814.72,1662.64,3152.08
+SALE-0173,2025-04-09,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1193.54,416.28,3580.62,1248.84,2331.78
+SALE-0174,2025-04-09,AI Insights Add-on,AI Modules,Elena Novak,LATAM,3,829.88,258.70,2489.64,776.10,1713.54
+SALE-0175,2025-04-10,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,872.52,256.02,1745.04,512.04,1233.00
+SALE-0176,2025-04-10,Enterprise Sync,Integrations,Priya Nair,LATAM,2,1440.64,619.17,2881.28,1238.34,1642.94
+SALE-0177,2025-04-11,CRM Core Suite,Platform,Priya Nair,Europe,3,1263.83,428.86,3791.49,1286.58,2504.91
+SALE-0178,2025-04-11,CRM Core Suite,Platform,Priya Nair,North America,4,1130.57,412.78,4522.28,1651.12,2871.16
+SALE-0179,2025-04-12,AI Insights Add-on,AI Modules,Maya Lin,North America,4,900.44,262.21,3601.76,1048.84,2552.92
+SALE-0180,2025-04-13,Enterprise Sync,Integrations,Lucas Vance,APAC,3,1431.39,623.15,4294.17,1869.45,2424.72
+SALE-0181,2025-04-13,Analytics Pro,Analytics,Aarav Mehta,North America,5,1030.69,336.13,5153.45,1680.65,3472.80
+SALE-0182,2025-04-14,Outreach Automation,Automation,Priya Nair,LATAM,3,630.91,210.21,1892.73,630.63,1262.10
+SALE-0183,2025-04-15,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,877.87,248.48,4389.35,1242.40,3146.95
+SALE-0184,2025-04-16,Outreach Automation,Automation,Lucas Vance,Europe,4,622.48,208.46,2489.92,833.84,1656.08
+SALE-0185,2025-04-17,Analytics Pro,Analytics,Aarav Mehta,North America,5,950.50,322.79,4752.50,1613.95,3138.55
+SALE-0186,2025-04-18,Enterprise Sync,Integrations,Elena Novak,LATAM,2,1583.92,625.40,3167.84,1250.80,1917.04
+SALE-0187,2025-04-18,Outreach Automation,Automation,Priya Nair,APAC,3,654.98,207.83,1964.94,623.49,1341.45
+SALE-0188,2025-04-19,Outreach Automation,Automation,Aarav Mehta,APAC,3,606.54,207.82,1819.62,623.46,1196.16
+SALE-0189,2025-04-19,CRM Core Suite,Platform,Aarav Mehta,APAC,5,1169.94,414.23,5849.70,2071.15,3778.55
+SALE-0190,2025-04-21,Outreach Automation,Automation,Priya Nair,North America,4,674.74,214.76,2698.96,859.04,1839.92
+SALE-0191,2025-04-21,Outreach Automation,Automation,Lucas Vance,Europe,3,602.47,207.78,1807.41,623.34,1184.07
+SALE-0192,2025-04-22,Enterprise Sync,Integrations,Elena Novak,APAC,2,1496.56,611.48,2993.12,1222.96,1770.16
+SALE-0193,2025-04-22,CRM Core Suite,Platform,Elena Novak,APAC,3,1250.53,413.03,3751.59,1239.09,2512.50
+SALE-0194,2025-04-23,Outreach Automation,Automation,Lucas Vance,APAC,3,659.53,212.11,1978.59,636.33,1342.26
+SALE-0195,2025-04-23,Analytics Pro,Analytics,Maya Lin,APAC,4,995.79,321.23,3983.16,1284.92,2698.24
+SALE-0196,2025-04-24,Enterprise Sync,Integrations,Daniel Brooks,North America,2,1481.26,609.91,2962.52,1219.82,1742.70
+SALE-0197,2025-04-25,Enterprise Sync,Integrations,Daniel Brooks,North America,2,1540.78,619.21,3081.56,1238.42,1843.14
+SALE-0198,2025-04-25,Analytics Pro,Analytics,Lucas Vance,North America,3,951.93,329.25,2855.79,987.75,1868.04
+SALE-0199,2025-04-26,Analytics Pro,Analytics,Priya Nair,North America,4,980.21,339.03,3920.84,1356.12,2564.72
+SALE-0200,2025-04-26,AI Insights Add-on,AI Modules,Priya Nair,North America,4,863.08,258.94,3452.32,1035.76,2416.56
+SALE-0201,2025-04-27,Enterprise Sync,Integrations,Daniel Brooks,North America,2,1443.92,616.98,2887.84,1233.96,1653.88
+SALE-0202,2025-04-28,CRM Core Suite,Platform,Elena Novak,LATAM,3,1265.29,417.11,3795.87,1251.33,2544.54
+SALE-0203,2025-04-29,Outreach Automation,Automation,Maya Lin,Europe,3,651.96,215.16,1955.88,645.48,1310.40
+SALE-0204,2025-04-29,Outreach Automation,Automation,Elena Novak,LATAM,2,658.58,204.62,1317.16,409.24,907.92
+SALE-0205,2025-04-30,CRM Core Suite,Platform,Maya Lin,Europe,5,1150.14,428.51,5750.70,2142.55,3608.15
+SALE-0206,2025-05-01,CRM Core Suite,Platform,Maya Lin,LATAM,3,1239.03,412.96,3717.09,1238.88,2478.21
+SALE-0207,2025-05-01,Outreach Automation,Automation,Elena Novak,Europe,4,664.12,216.14,2656.48,864.56,1791.92
+SALE-0208,2025-05-02,CRM Core Suite,Platform,Priya Nair,Europe,3,1139.95,421.12,3419.85,1263.36,2156.49
+SALE-0209,2025-05-03,Analytics Pro,Analytics,Elena Novak,APAC,3,989.40,323.06,2968.20,969.18,1999.02
+SALE-0210,2025-05-04,CRM Core Suite,Platform,Aarav Mehta,Europe,6,1188.22,420.75,7129.32,2524.50,4604.82
+SALE-0211,2025-05-05,AI Insights Add-on,AI Modules,Maya Lin,Europe,3,859.61,261.83,2578.83,785.49,1793.34
+SALE-0212,2025-05-05,AI Insights Add-on,AI Modules,Maya Lin,APAC,5,894.16,258.86,4470.80,1294.30,3176.50
+SALE-0213,2025-05-06,Enterprise Sync,Integrations,Maya Lin,Europe,3,1507.63,599.57,4522.89,1798.71,2724.18
+SALE-0214,2025-05-06,CRM Core Suite,Platform,Daniel Brooks,North America,6,1194.63,419.03,7167.78,2514.18,4653.60
+SALE-0215,2025-05-07,Outreach Automation,Automation,Lucas Vance,APAC,2,671.23,206.65,1342.46,413.30,929.16
+SALE-0216,2025-05-07,CRM Core Suite,Platform,Elena Novak,North America,6,1223.02,421.31,7338.12,2527.86,4810.26
+SALE-0217,2025-05-08,AI Insights Add-on,AI Modules,Daniel Brooks,APAC,4,866.41,258.48,3465.64,1033.92,2431.72
+SALE-0218,2025-05-09,CRM Core Suite,Platform,Lucas Vance,APAC,4,1130.22,427.30,4520.88,1709.20,2811.68
+SALE-0219,2025-05-10,CRM Core Suite,Platform,Daniel Brooks,North America,5,1150.93,411.56,5754.65,2057.80,3696.85
+SALE-0220,2025-05-10,Analytics Pro,Analytics,Maya Lin,LATAM,3,943.65,331.29,2830.95,993.87,1837.08
+SALE-0221,2025-05-11,Outreach Automation,Automation,Aarav Mehta,Europe,4,619.74,205.95,2478.96,823.80,1655.16
+SALE-0222,2025-05-12,Enterprise Sync,Integrations,Priya Nair,North America,3,1442.20,630.05,4326.60,1890.15,2436.45
+SALE-0223,2025-05-12,Outreach Automation,Automation,Daniel Brooks,North America,4,621.13,213.25,2484.52,853.00,1631.52
+SALE-0224,2025-05-13,CRM Core Suite,Platform,Daniel Brooks,Europe,4,1179.07,418.02,4716.28,1672.08,3044.20
+SALE-0225,2025-05-13,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1163.42,413.35,4653.68,1653.40,3000.28
+SALE-0226,2025-05-14,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,861.35,248.72,1722.70,497.44,1225.26
+SALE-0227,2025-05-15,CRM Core Suite,Platform,Aarav Mehta,North America,5,1131.85,413.26,5659.25,2066.30,3592.95
+SALE-0228,2025-05-16,CRM Core Suite,Platform,Aarav Mehta,LATAM,4,1248.50,422.77,4994.00,1691.08,3302.92
+SALE-0229,2025-05-16,Outreach Automation,Automation,Elena Novak,Europe,5,660.13,205.35,3300.65,1026.75,2273.90
+SALE-0230,2025-05-17,Analytics Pro,Analytics,Maya Lin,APAC,3,1035.80,323.08,3107.40,969.24,2138.16
+SALE-0231,2025-05-18,Analytics Pro,Analytics,Aarav Mehta,North America,5,988.19,335.11,4940.95,1675.55,3265.40
+SALE-0232,2025-05-18,AI Insights Add-on,AI Modules,Maya Lin,LATAM,2,826.73,249.05,1653.46,498.10,1155.36
+SALE-0233,2025-05-19,Analytics Pro,Analytics,Priya Nair,North America,5,1004.73,336.12,5023.65,1680.60,3343.05
+SALE-0234,2025-05-20,Outreach Automation,Automation,Priya Nair,North America,5,626.89,215.66,3134.45,1078.30,2056.15
+SALE-0235,2025-05-21,Outreach Automation,Automation,Daniel Brooks,APAC,4,645.08,210.97,2580.32,843.88,1736.44
+SALE-0236,2025-05-22,CRM Core Suite,Platform,Lucas Vance,APAC,3,1240.48,428.90,3721.44,1286.70,2434.74
+SALE-0237,2025-05-23,CRM Core Suite,Platform,Priya Nair,Europe,5,1239.39,411.04,6196.95,2055.20,4141.75
+SALE-0238,2025-05-24,Outreach Automation,Automation,Lucas Vance,Europe,4,657.53,204.51,2630.12,818.04,1812.08
+SALE-0239,2025-05-24,AI Insights Add-on,AI Modules,Elena Novak,Europe,2,835.06,250.18,1670.12,500.36,1169.76
+SALE-0240,2025-05-25,CRM Core Suite,Platform,Priya Nair,North America,6,1262.13,408.88,7572.78,2453.28,5119.50
+SALE-0241,2025-05-25,Outreach Automation,Automation,Priya Nair,Europe,5,634.01,208.57,3170.05,1042.85,2127.20
+SALE-0242,2025-05-26,AI Insights Add-on,AI Modules,Elena Novak,North America,5,818.66,252.22,4093.30,1261.10,2832.20
+SALE-0243,2025-05-26,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1260.88,409.13,3782.64,1227.39,2555.25
+SALE-0244,2025-05-27,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,4,839.18,254.90,3356.72,1019.60,2337.12
+SALE-0245,2025-05-28,Outreach Automation,Automation,Elena Novak,LATAM,2,613.31,205.91,1226.62,411.82,814.80
+SALE-0246,2025-05-28,Analytics Pro,Analytics,Daniel Brooks,APAC,2,1015.52,327.74,2031.04,655.48,1375.56
+SALE-0247,2025-05-29,CRM Core Suite,Platform,Elena Novak,LATAM,3,1246.38,422.59,3739.14,1267.77,2471.37
+SALE-0248,2025-05-29,CRM Core Suite,Platform,Maya Lin,Europe,5,1239.12,410.04,6195.60,2050.20,4145.40
+SALE-0249,2025-05-30,AI Insights Add-on,AI Modules,Lucas Vance,Europe,3,809.08,261.13,2427.24,783.39,1643.85
+SALE-0250,2025-05-30,CRM Core Suite,Platform,Priya Nair,North America,5,1229.06,431.63,6145.30,2158.15,3987.15
+SALE-0251,2025-05-31,CRM Core Suite,Platform,Priya Nair,Europe,3,1167.85,424.47,3503.55,1273.41,2230.14
+SALE-0252,2025-06-01,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,814.42,248.13,1628.84,496.26,1132.58
+SALE-0253,2025-06-02,Outreach Automation,Automation,Daniel Brooks,Europe,4,606.29,206.12,2425.16,824.48,1600.68
+SALE-0254,2025-06-02,Enterprise Sync,Integrations,Lucas Vance,North America,2,1447.27,631.65,2894.54,1263.30,1631.24
+SALE-0255,2025-06-03,AI Insights Add-on,AI Modules,Aarav Mehta,North America,4,823.57,258.24,3294.28,1032.96,2261.32
+SALE-0256,2025-06-04,Enterprise Sync,Integrations,Daniel Brooks,North America,3,1517.74,621.01,4553.22,1863.03,2690.19
+SALE-0257,2025-06-05,CRM Core Suite,Platform,Elena Novak,North America,4,1204.47,416.87,4817.88,1667.48,3150.40
+SALE-0258,2025-06-05,Analytics Pro,Analytics,Aarav Mehta,APAC,3,1035.11,331.03,3105.33,993.09,2112.24
+SALE-0259,2025-06-06,Analytics Pro,Analytics,Lucas Vance,Europe,3,995.18,334.05,2985.54,1002.15,1983.39
+SALE-0260,2025-06-07,Enterprise Sync,Integrations,Elena Novak,APAC,2,1509.01,630.16,3018.02,1260.32,1757.70
+SALE-0261,2025-06-07,Enterprise Sync,Integrations,Priya Nair,LATAM,2,1573.93,610.52,3147.86,1221.04,1926.82
+SALE-0262,2025-06-09,CRM Core Suite,Platform,Aarav Mehta,APAC,6,1165.73,409.42,6994.38,2456.52,4537.86
+SALE-0263,2025-06-10,Outreach Automation,Automation,Elena Novak,APAC,4,653.00,211.76,2612.00,847.04,1764.96
+SALE-0264,2025-06-11,Outreach Automation,Automation,Aarav Mehta,Europe,5,653.97,212.49,3269.85,1062.45,2207.40
+SALE-0265,2025-06-11,Analytics Pro,Analytics,Elena Novak,APAC,3,995.06,324.78,2985.18,974.34,2010.84
+SALE-0266,2025-06-12,Analytics Pro,Analytics,Aarav Mehta,North America,3,950.12,338.86,2850.36,1016.58,1833.78
+SALE-0267,2025-06-13,Analytics Pro,Analytics,Elena Novak,LATAM,2,1028.61,329.70,2057.22,659.40,1397.82
+SALE-0268,2025-06-13,AI Insights Add-on,AI Modules,Priya Nair,Europe,4,804.26,259.14,3217.04,1036.56,2180.48
+SALE-0269,2025-06-14,CRM Core Suite,Platform,Aarav Mehta,APAC,5,1187.33,428.50,5936.65,2142.50,3794.15
+SALE-0270,2025-06-14,Analytics Pro,Analytics,Elena Novak,LATAM,2,973.82,339.42,1947.64,678.84,1268.80
+SALE-0271,2025-06-15,Analytics Pro,Analytics,Priya Nair,LATAM,3,1029.83,335.94,3089.49,1007.82,2081.67
+SALE-0272,2025-06-16,Enterprise Sync,Integrations,Priya Nair,North America,4,1567.04,622.42,6268.16,2489.68,3778.48
+SALE-0273,2025-06-16,CRM Core Suite,Platform,Daniel Brooks,North America,6,1217.78,425.59,7306.68,2553.54,4753.14
+SALE-0274,2025-06-17,Outreach Automation,Automation,Maya Lin,Europe,3,602.74,206.76,1808.22,620.28,1187.94
+SALE-0275,2025-06-17,Outreach Automation,Automation,Lucas Vance,APAC,3,627.48,209.08,1882.44,627.24,1255.20
+SALE-0276,2025-06-18,Outreach Automation,Automation,Elena Novak,North America,4,629.07,214.68,2516.28,858.72,1657.56
+SALE-0277,2025-06-19,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,887.87,258.04,2663.61,774.12,1889.49
+SALE-0278,2025-06-20,Analytics Pro,Analytics,Maya Lin,APAC,3,922.14,337.13,2766.42,1011.39,1755.03
+SALE-0279,2025-06-21,CRM Core Suite,Platform,Maya Lin,Europe,5,1253.45,409.20,6267.25,2046.00,4221.25
+SALE-0280,2025-06-22,Outreach Automation,Automation,Maya Lin,APAC,4,663.17,216.12,2652.68,864.48,1788.20
+SALE-0281,2025-06-22,CRM Core Suite,Platform,Maya Lin,North America,4,1211.45,425.36,4845.80,1701.44,3144.36
+SALE-0282,2025-06-23,Outreach Automation,Automation,Maya Lin,APAC,5,617.52,208.33,3087.60,1041.65,2045.95
+SALE-0283,2025-06-23,Analytics Pro,Analytics,Elena Novak,LATAM,2,935.04,336.64,1870.08,673.28,1196.80
+SALE-0284,2025-06-24,Outreach Automation,Automation,Priya Nair,LATAM,2,603.69,209.27,1207.38,418.54,788.84
+SALE-0285,2025-06-25,Outreach Automation,Automation,Aarav Mehta,North America,5,672.94,211.96,3364.70,1059.80,2304.90
+SALE-0286,2025-06-26,Outreach Automation,Automation,Maya Lin,North America,5,659.47,207.41,3297.35,1037.05,2260.30
+SALE-0287,2025-06-26,Enterprise Sync,Integrations,Aarav Mehta,North America,3,1476.74,633.20,4430.22,1899.60,2530.62
+SALE-0288,2025-06-27,Analytics Pro,Analytics,Elena Novak,LATAM,2,1018.66,328.69,2037.32,657.38,1379.94
+SALE-0289,2025-06-27,Outreach Automation,Automation,Maya Lin,North America,4,618.03,214.19,2472.12,856.76,1615.36
+SALE-0290,2025-06-28,CRM Core Suite,Platform,Maya Lin,North America,6,1203.79,415.14,7222.74,2490.84,4731.90
+SALE-0291,2025-06-30,Outreach Automation,Automation,Elena Novak,LATAM,4,653.78,214.12,2615.12,856.48,1758.64
+SALE-0292,2025-07-01,CRM Core Suite,Platform,Maya Lin,Europe,4,1172.47,429.22,4689.88,1716.88,2973.00
+SALE-0293,2025-07-02,Outreach Automation,Automation,Elena Novak,North America,3,612.36,205.10,1837.08,615.30,1221.78
+SALE-0294,2025-07-02,Enterprise Sync,Integrations,Maya Lin,APAC,3,1534.49,608.28,4603.47,1824.84,2778.63
+SALE-0295,2025-07-03,Enterprise Sync,Integrations,Lucas Vance,Europe,2,1488.35,617.12,2976.70,1234.24,1742.46
+SALE-0296,2025-07-03,CRM Core Suite,Platform,Aarav Mehta,Europe,5,1201.81,419.40,6009.05,2097.00,3912.05
+SALE-0297,2025-07-04,CRM Core Suite,Platform,Daniel Brooks,North America,6,1128.20,407.57,6769.20,2445.42,4323.78
+SALE-0298,2025-07-05,Enterprise Sync,Integrations,Aarav Mehta,North America,4,1510.88,606.06,6043.52,2424.24,3619.28
+SALE-0299,2025-07-05,CRM Core Suite,Platform,Lucas Vance,North America,4,1206.79,419.77,4827.16,1679.08,3148.08
+SALE-0300,2025-07-06,Analytics Pro,Analytics,Elena Novak,Europe,3,936.51,324.62,2809.53,973.86,1835.67
+SALE-0301,2025-07-07,CRM Core Suite,Platform,Elena Novak,APAC,3,1137.34,424.82,3412.02,1274.46,2137.56
+SALE-0302,2025-07-08,Outreach Automation,Automation,Priya Nair,APAC,4,606.52,209.50,2426.08,838.00,1588.08
+SALE-0303,2025-07-09,Outreach Automation,Automation,Lucas Vance,Europe,4,662.80,205.55,2651.20,822.20,1829.00
+SALE-0304,2025-07-09,Outreach Automation,Automation,Lucas Vance,APAC,3,666.78,207.90,2000.34,623.70,1376.64
+SALE-0305,2025-07-10,Outreach Automation,Automation,Elena Novak,Europe,3,657.21,205.19,1971.63,615.57,1356.06
+SALE-0306,2025-07-10,Enterprise Sync,Integrations,Maya Lin,LATAM,2,1558.81,604.39,3117.62,1208.78,1908.84
+SALE-0307,2025-07-11,CRM Core Suite,Platform,Lucas Vance,North America,3,1137.08,428.85,3411.24,1286.55,2124.69
+SALE-0308,2025-07-11,AI Insights Add-on,AI Modules,Aarav Mehta,North America,3,817.00,250.15,2451.00,750.45,1700.55
+SALE-0309,2025-07-12,Enterprise Sync,Integrations,Daniel Brooks,LATAM,2,1444.09,633.12,2888.18,1266.24,1621.94
+SALE-0310,2025-07-13,CRM Core Suite,Platform,Priya Nair,LATAM,4,1193.83,414.57,4775.32,1658.28,3117.04
+SALE-0311,2025-07-14,AI Insights Add-on,AI Modules,Priya Nair,APAC,3,881.49,255.70,2644.47,767.10,1877.37
+SALE-0312,2025-07-15,Outreach Automation,Automation,Daniel Brooks,Europe,4,674.29,207.08,2697.16,828.32,1868.84
+SALE-0313,2025-07-15,Outreach Automation,Automation,Daniel Brooks,APAC,4,626.65,213.84,2506.60,855.36,1651.24
+SALE-0314,2025-07-16,CRM Core Suite,Platform,Daniel Brooks,North America,5,1242.30,430.76,6211.50,2153.80,4057.70
+SALE-0315,2025-07-16,Enterprise Sync,Integrations,Maya Lin,LATAM,2,1521.90,627.70,3043.80,1255.40,1788.40
+SALE-0316,2025-07-17,AI Insights Add-on,AI Modules,Maya Lin,Europe,4,898.44,257.11,3593.76,1028.44,2565.32
+SALE-0317,2025-07-18,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1137.32,419.48,3411.96,1258.44,2153.52
+SALE-0318,2025-07-18,Analytics Pro,Analytics,Maya Lin,North America,4,1005.18,332.57,4020.72,1330.28,2690.44
+SALE-0319,2025-07-19,Analytics Pro,Analytics,Priya Nair,APAC,4,971.48,320.84,3885.92,1283.36,2602.56
+SALE-0320,2025-07-20,CRM Core Suite,Platform,Daniel Brooks,Europe,3,1241.15,407.75,3723.45,1223.25,2500.20
+SALE-0321,2025-07-21,CRM Core Suite,Platform,Elena Novak,North America,5,1148.10,416.59,5740.50,2082.95,3657.55
+SALE-0322,2025-07-22,AI Insights Add-on,AI Modules,Priya Nair,APAC,4,803.50,258.64,3214.00,1034.56,2179.44
+SALE-0323,2025-07-22,Analytics Pro,Analytics,Maya Lin,Europe,2,939.51,322.68,1879.02,645.36,1233.66
+SALE-0324,2025-07-23,Enterprise Sync,Integrations,Aarav Mehta,North America,2,1586.09,628.35,3172.18,1256.70,1915.48
+SALE-0325,2025-07-24,Analytics Pro,Analytics,Priya Nair,APAC,3,1026.62,335.09,3079.86,1005.27,2074.59
+SALE-0326,2025-07-24,Enterprise Sync,Integrations,Lucas Vance,LATAM,1,1479.08,632.61,1479.08,632.61,846.47
+SALE-0327,2025-07-25,Outreach Automation,Automation,Lucas Vance,LATAM,2,642.00,207.80,1284.00,415.60,868.40
+SALE-0328,2025-07-25,Outreach Automation,Automation,Daniel Brooks,LATAM,3,620.59,210.39,1861.77,631.17,1230.60
+SALE-0329,2025-07-26,CRM Core Suite,Platform,Aarav Mehta,APAC,5,1135.15,420.76,5675.75,2103.80,3571.95
+SALE-0330,2025-07-26,Enterprise Sync,Integrations,Elena Novak,Europe,2,1459.16,607.39,2918.32,1214.78,1703.54
+SALE-0331,2025-07-28,Outreach Automation,Automation,Aarav Mehta,North America,5,627.26,213.94,3136.30,1069.70,2066.60
+SALE-0332,2025-07-28,CRM Core Suite,Platform,Priya Nair,North America,3,1254.10,418.28,3762.30,1254.84,2507.46
+SALE-0333,2025-07-29,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,810.08,258.31,2430.24,774.93,1655.31
+SALE-0334,2025-07-29,AI Insights Add-on,AI Modules,Maya Lin,North America,5,855.36,262.15,4276.80,1310.75,2966.05
+SALE-0335,2025-07-30,AI Insights Add-on,AI Modules,Elena Novak,North America,5,889.55,253.12,4447.75,1265.60,3182.15
+SALE-0336,2025-07-30,AI Insights Add-on,AI Modules,Lucas Vance,Europe,2,810.47,261.06,1620.94,522.12,1098.82
+SALE-0337,2025-07-31,Outreach Automation,Automation,Daniel Brooks,Europe,5,653.47,215.26,3267.35,1076.30,2191.05
+SALE-0338,2025-08-01,CRM Core Suite,Platform,Elena Novak,APAC,2,1251.79,424.17,2503.58,848.34,1655.24
+SALE-0339,2025-08-02,Analytics Pro,Analytics,Priya Nair,North America,4,929.73,339.51,3718.92,1358.04,2360.88
+SALE-0340,2025-08-04,Analytics Pro,Analytics,Priya Nair,LATAM,2,984.78,334.59,1969.56,669.18,1300.38
+SALE-0341,2025-08-04,Enterprise Sync,Integrations,Elena Novak,LATAM,2,1451.19,630.97,2902.38,1261.94,1640.44
+SALE-0342,2025-08-05,Analytics Pro,Analytics,Priya Nair,North America,4,1012.41,333.63,4049.64,1334.52,2715.12
+SALE-0343,2025-08-06,Analytics Pro,Analytics,Maya Lin,North America,3,1012.62,336.35,3037.86,1009.05,2028.81
+SALE-0344,2025-08-07,CRM Core Suite,Platform,Elena Novak,Europe,4,1217.28,420.89,4869.12,1683.56,3185.56
+SALE-0345,2025-08-08,CRM Core Suite,Platform,Elena Novak,LATAM,2,1188.56,429.03,2377.12,858.06,1519.06
+SALE-0346,2025-08-08,AI Insights Add-on,AI Modules,Priya Nair,LATAM,2,861.50,258.66,1723.00,517.32,1205.68
+SALE-0347,2025-08-09,Enterprise Sync,Integrations,Priya Nair,Europe,2,1542.78,624.81,3085.56,1249.62,1835.94
+SALE-0348,2025-08-10,Outreach Automation,Automation,Daniel Brooks,LATAM,4,610.75,213.18,2443.00,852.72,1590.28
+SALE-0349,2025-08-10,AI Insights Add-on,AI Modules,Aarav Mehta,North America,3,896.66,251.79,2689.98,755.37,1934.61
+SALE-0350,2025-08-11,Outreach Automation,Automation,Lucas Vance,LATAM,2,642.14,213.42,1284.28,426.84,857.44
+SALE-0351,2025-08-12,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,825.73,248.29,2477.19,744.87,1732.32
+SALE-0352,2025-08-13,CRM Core Suite,Platform,Priya Nair,North America,5,1149.03,409.60,5745.15,2048.00,3697.15
+SALE-0353,2025-08-14,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1190.02,427.90,3570.06,1283.70,2286.36
+SALE-0354,2025-08-14,AI Insights Add-on,AI Modules,Lucas Vance,North America,3,834.99,258.29,2504.97,774.87,1730.10
+SALE-0355,2025-08-15,CRM Core Suite,Platform,Lucas Vance,North America,3,1182.46,426.80,3547.38,1280.40,2266.98
+SALE-0356,2025-08-16,Outreach Automation,Automation,Lucas Vance,Europe,3,647.64,214.08,1942.92,642.24,1300.68
+SALE-0357,2025-08-18,Analytics Pro,Analytics,Maya Lin,APAC,2,997.74,324.18,1995.48,648.36,1347.12
+SALE-0358,2025-08-18,Outreach Automation,Automation,Aarav Mehta,North America,4,622.31,213.67,2489.24,854.68,1634.56
+SALE-0359,2025-08-19,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,805.49,260.99,2416.47,782.97,1633.50
+SALE-0360,2025-08-20,CRM Core Suite,Platform,Priya Nair,LATAM,4,1255.29,419.32,5021.16,1677.28,3343.88
+SALE-0361,2025-08-20,CRM Core Suite,Platform,Priya Nair,APAC,3,1212.95,424.34,3638.85,1273.02,2365.83
+SALE-0362,2025-08-21,Enterprise Sync,Integrations,Daniel Brooks,APAC,2,1551.02,598.68,3102.04,1197.36,1904.68
+SALE-0363,2025-08-21,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,4,830.37,261.05,3321.48,1044.20,2277.28
+SALE-0364,2025-08-22,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,4,866.60,256.10,3466.40,1024.40,2442.00
+SALE-0365,2025-08-23,CRM Core Suite,Platform,Aarav Mehta,Europe,3,1150.79,414.47,3452.37,1243.41,2208.96
+SALE-0366,2025-08-25,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,5,860.12,262.16,4300.60,1310.80,2989.80
+SALE-0367,2025-08-26,Outreach Automation,Automation,Lucas Vance,North America,4,628.79,208.85,2515.16,835.40,1679.76
+SALE-0368,2025-08-27,Analytics Pro,Analytics,Daniel Brooks,LATAM,3,984.49,328.18,2953.47,984.54,1968.93
+SALE-0369,2025-08-27,Analytics Pro,Analytics,Elena Novak,North America,3,933.87,336.67,2801.61,1010.01,1791.60
+SALE-0370,2025-08-28,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,842.27,254.83,1684.54,509.66,1174.88
+SALE-0371,2025-08-28,AI Insights Add-on,AI Modules,Elena Novak,Europe,4,844.56,256.31,3378.24,1025.24,2353.00
+SALE-0372,2025-08-29,AI Insights Add-on,AI Modules,Elena Novak,APAC,4,874.96,258.20,3499.84,1032.80,2467.04
+SALE-0373,2025-08-30,CRM Core Suite,Platform,Aarav Mehta,North America,5,1188.21,412.24,5941.05,2061.20,3879.85
+SALE-0374,2025-08-31,Enterprise Sync,Integrations,Maya Lin,North America,4,1485.15,603.06,5940.60,2412.24,3528.36
+SALE-0375,2025-09-01,Outreach Automation,Automation,Priya Nair,APAC,2,634.99,210.00,1269.98,420.00,849.98
+SALE-0376,2025-09-02,Outreach Automation,Automation,Daniel Brooks,North America,3,611.92,210.31,1835.76,630.93,1204.83
+SALE-0377,2025-09-03,Analytics Pro,Analytics,Elena Novak,Europe,3,994.22,337.89,2982.66,1013.67,1968.99
+SALE-0378,2025-09-04,AI Insights Add-on,AI Modules,Elena Novak,APAC,3,821.21,260.72,2463.63,782.16,1681.47
+SALE-0379,2025-09-05,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,4,861.73,250.58,3446.92,1002.32,2444.60
+SALE-0380,2025-09-05,Analytics Pro,Analytics,Maya Lin,North America,3,1019.29,323.50,3057.87,970.50,2087.37
+SALE-0381,2025-09-06,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,828.12,256.98,2484.36,770.94,1713.42
+SALE-0382,2025-09-07,CRM Core Suite,Platform,Priya Nair,LATAM,3,1168.33,407.44,3504.99,1222.32,2282.67
+SALE-0383,2025-09-08,Enterprise Sync,Integrations,Maya Lin,North America,2,1551.35,606.57,3102.70,1213.14,1889.56
+SALE-0384,2025-09-09,Outreach Automation,Automation,Priya Nair,North America,4,620.47,214.70,2481.88,858.80,1623.08
+SALE-0385,2025-09-10,Outreach Automation,Automation,Priya Nair,Europe,3,612.02,213.49,1836.06,640.47,1195.59
+SALE-0386,2025-09-11,Analytics Pro,Analytics,Maya Lin,North America,2,1023.54,324.44,2047.08,648.88,1398.20
+SALE-0387,2025-09-11,Enterprise Sync,Integrations,Lucas Vance,APAC,2,1450.21,608.92,2900.42,1217.84,1682.58
+SALE-0388,2025-09-12,Analytics Pro,Analytics,Maya Lin,LATAM,2,1029.55,325.14,2059.10,650.28,1408.82
+SALE-0389,2025-09-12,Analytics Pro,Analytics,Elena Novak,LATAM,2,1013.35,328.80,2026.70,657.60,1369.10
+SALE-0390,2025-09-13,Outreach Automation,Automation,Priya Nair,North America,5,614.27,203.80,3071.35,1019.00,2052.35
+SALE-0391,2025-09-14,AI Insights Add-on,AI Modules,Maya Lin,APAC,2,879.53,258.81,1759.06,517.62,1241.44
+SALE-0392,2025-09-15,Analytics Pro,Analytics,Priya Nair,North America,3,931.70,320.81,2795.10,962.43,1832.67
+SALE-0393,2025-09-15,Analytics Pro,Analytics,Maya Lin,Europe,3,1026.90,333.17,3080.70,999.51,2081.19
+SALE-0394,2025-09-16,CRM Core Suite,Platform,Elena Novak,North America,3,1169.45,427.23,3508.35,1281.69,2226.66
+SALE-0395,2025-09-17,Outreach Automation,Automation,Aarav Mehta,Europe,4,618.61,212.65,2474.44,850.60,1623.84
+SALE-0396,2025-09-18,Analytics Pro,Analytics,Daniel Brooks,LATAM,2,984.82,332.50,1969.64,665.00,1304.64
+SALE-0397,2025-09-19,Enterprise Sync,Integrations,Daniel Brooks,Europe,2,1461.03,608.22,2922.06,1216.44,1705.62
+SALE-0398,2025-09-19,Analytics Pro,Analytics,Elena Novak,Europe,3,940.82,327.90,2822.46,983.70,1838.76
+SALE-0399,2025-09-20,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,2,854.51,252.58,1709.02,505.16,1203.86
+SALE-0400,2025-09-22,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,810.66,252.89,2431.98,758.67,1673.31
+SALE-0401,2025-09-23,AI Insights Add-on,AI Modules,Lucas Vance,North America,4,808.12,248.45,3232.48,993.80,2238.68
+SALE-0402,2025-09-24,CRM Core Suite,Platform,Lucas Vance,North America,5,1165.59,430.14,5827.95,2150.70,3677.25
+SALE-0403,2025-09-24,CRM Core Suite,Platform,Lucas Vance,North America,5,1249.59,423.31,6247.95,2116.55,4131.40
+SALE-0404,2025-09-25,CRM Core Suite,Platform,Priya Nair,North America,4,1216.57,430.18,4866.28,1720.72,3145.56
+SALE-0405,2025-09-26,Outreach Automation,Automation,Maya Lin,APAC,3,630.31,213.90,1890.93,641.70,1249.23
+SALE-0406,2025-09-26,Analytics Pro,Analytics,Priya Nair,North America,3,958.31,327.91,2874.93,983.73,1891.20
+SALE-0407,2025-09-27,Analytics Pro,Analytics,Daniel Brooks,LATAM,2,1035.97,337.70,2071.94,675.40,1396.54
+SALE-0408,2025-09-27,AI Insights Add-on,AI Modules,Priya Nair,APAC,2,888.85,259.18,1777.70,518.36,1259.34
+SALE-0409,2025-09-28,Analytics Pro,Analytics,Daniel Brooks,APAC,3,1022.11,327.28,3066.33,981.84,2084.49
+SALE-0410,2025-09-29,Outreach Automation,Automation,Aarav Mehta,Europe,5,606.98,212.17,3034.90,1060.85,1974.05
+SALE-0411,2025-09-30,Analytics Pro,Analytics,Maya Lin,APAC,2,996.34,326.42,1992.68,652.84,1339.84
+SALE-0412,2025-10-01,Enterprise Sync,Integrations,Aarav Mehta,LATAM,1,1430.71,603.84,1430.71,603.84,826.87
+SALE-0413,2025-10-01,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,3,849.58,254.86,2548.74,764.58,1784.16
+SALE-0414,2025-10-02,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,2,857.21,260.90,1714.42,521.80,1192.62
+SALE-0415,2025-10-02,Outreach Automation,Automation,Elena Novak,North America,4,603.44,207.22,2413.76,828.88,1584.88
+SALE-0416,2025-10-03,CRM Core Suite,Platform,Priya Nair,North America,5,1183.95,421.34,5919.75,2106.70,3813.05
+SALE-0417,2025-10-04,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,824.91,261.18,2474.73,783.54,1691.19
+SALE-0418,2025-10-04,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,3,855.63,260.78,2566.89,782.34,1784.55
+SALE-0419,2025-10-05,Outreach Automation,Automation,Priya Nair,Europe,3,608.78,208.07,1826.34,624.21,1202.13
+SALE-0420,2025-10-05,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1238.54,428.83,3715.62,1286.49,2429.13
+SALE-0421,2025-10-06,CRM Core Suite,Platform,Elena Novak,Europe,3,1210.17,411.88,3630.51,1235.64,2394.87
+SALE-0422,2025-10-07,AI Insights Add-on,AI Modules,Priya Nair,North America,4,806.26,261.90,3225.04,1047.60,2177.44
+SALE-0423,2025-10-07,CRM Core Suite,Platform,Priya Nair,North America,4,1181.19,421.94,4724.76,1687.76,3037.00
+SALE-0424,2025-10-08,CRM Core Suite,Platform,Lucas Vance,LATAM,2,1159.80,422.34,2319.60,844.68,1474.92
+SALE-0425,2025-10-09,Analytics Pro,Analytics,Daniel Brooks,North America,3,1022.47,329.03,3067.41,987.09,2080.32
+SALE-0426,2025-10-09,Enterprise Sync,Integrations,Priya Nair,North America,2,1456.90,606.61,2913.80,1213.22,1700.58
+SALE-0427,2025-10-10,Enterprise Sync,Integrations,Maya Lin,Europe,3,1467.34,601.11,4402.02,1803.33,2598.69
+SALE-0428,2025-10-11,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1246.82,425.78,4987.28,1703.12,3284.16
+SALE-0429,2025-10-12,Outreach Automation,Automation,Priya Nair,APAC,4,621.69,211.72,2486.76,846.88,1639.88
+SALE-0430,2025-10-13,Analytics Pro,Analytics,Daniel Brooks,LATAM,1,958.00,326.35,958.00,326.35,631.65
+SALE-0431,2025-10-14,CRM Core Suite,Platform,Priya Nair,APAC,3,1156.92,409.74,3470.76,1229.22,2241.54
+SALE-0432,2025-10-14,CRM Core Suite,Platform,Maya Lin,Europe,5,1219.61,428.09,6098.05,2140.45,3957.60
+SALE-0433,2025-10-15,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,826.58,259.65,2479.74,778.95,1700.79
+SALE-0434,2025-10-15,AI Insights Add-on,AI Modules,Elena Novak,LATAM,2,802.66,254.54,1605.32,509.08,1096.24
+SALE-0435,2025-10-16,Analytics Pro,Analytics,Aarav Mehta,North America,2,946.23,322.15,1892.46,644.30,1248.16
+SALE-0436,2025-10-16,Outreach Automation,Automation,Maya Lin,APAC,3,656.77,206.30,1970.31,618.90,1351.41
+SALE-0437,2025-10-17,CRM Core Suite,Platform,Aarav Mehta,Europe,5,1200.50,424.26,6002.50,2121.30,3881.20
+SALE-0438,2025-10-18,Enterprise Sync,Integrations,Aarav Mehta,Europe,2,1565.88,618.21,3131.76,1236.42,1895.34
+SALE-0439,2025-10-20,CRM Core Suite,Platform,Daniel Brooks,LATAM,3,1167.17,429.70,3501.51,1289.10,2212.41
+SALE-0440,2025-10-20,Outreach Automation,Automation,Daniel Brooks,LATAM,3,655.41,213.36,1966.23,640.08,1326.15
+SALE-0441,2025-10-21,Outreach Automation,Automation,Lucas Vance,North America,3,669.39,210.54,2008.17,631.62,1376.55
+SALE-0442,2025-10-22,Enterprise Sync,Integrations,Aarav Mehta,APAC,3,1544.11,626.97,4632.33,1880.91,2751.42
+SALE-0443,2025-10-23,Outreach Automation,Automation,Maya Lin,North America,3,656.75,216.21,1970.25,648.63,1321.62
+SALE-0444,2025-10-23,Outreach Automation,Automation,Priya Nair,LATAM,2,645.57,213.04,1291.14,426.08,865.06
+SALE-0445,2025-10-24,CRM Core Suite,Platform,Daniel Brooks,APAC,3,1140.90,407.49,3422.70,1222.47,2200.23
+SALE-0446,2025-10-24,Enterprise Sync,Integrations,Aarav Mehta,North America,2,1539.73,617.48,3079.46,1234.96,1844.50
+SALE-0447,2025-10-25,CRM Core Suite,Platform,Daniel Brooks,North America,4,1211.70,430.05,4846.80,1720.20,3126.60
+SALE-0448,2025-10-26,CRM Core Suite,Platform,Elena Novak,APAC,3,1213.51,419.04,3640.53,1257.12,2383.41
+SALE-0449,2025-10-27,CRM Core Suite,Platform,Maya Lin,APAC,3,1193.22,418.88,3579.66,1256.64,2323.02
+SALE-0450,2025-10-27,AI Insights Add-on,AI Modules,Elena Novak,North America,3,810.21,250.84,2430.63,752.52,1678.11
+SALE-0451,2025-10-28,Enterprise Sync,Integrations,Daniel Brooks,APAC,2,1411.89,615.51,2823.78,1231.02,1592.76
+SALE-0452,2025-10-28,CRM Core Suite,Platform,Daniel Brooks,APAC,3,1269.25,430.48,3807.75,1291.44,2516.31
+SALE-0453,2025-10-29,CRM Core Suite,Platform,Priya Nair,North America,4,1159.33,425.34,4637.32,1701.36,2935.96
+SALE-0454,2025-10-30,Analytics Pro,Analytics,Lucas Vance,North America,3,924.77,329.25,2774.31,987.75,1786.56
+SALE-0455,2025-10-30,AI Insights Add-on,AI Modules,Aarav Mehta,North America,3,817.65,261.86,2452.95,785.58,1667.37
+SALE-0456,2025-10-31,CRM Core Suite,Platform,Priya Nair,Europe,4,1147.52,422.91,4590.08,1691.64,2898.44
+SALE-0457,2025-11-01,Enterprise Sync,Integrations,Maya Lin,North America,2,1419.56,631.14,2839.12,1262.28,1576.84
+SALE-0458,2025-11-03,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,885.83,260.83,4429.15,1304.15,3125.00
+SALE-0459,2025-11-03,CRM Core Suite,Platform,Elena Novak,North America,2,1169.71,432.45,2339.42,864.90,1474.52
+SALE-0460,2025-11-04,CRM Core Suite,Platform,Elena Novak,APAC,3,1161.47,414.07,3484.41,1242.21,2242.20
+SALE-0461,2025-11-04,Outreach Automation,Automation,Priya Nair,APAC,3,605.51,207.75,1816.53,623.25,1193.28
+SALE-0462,2025-11-05,Analytics Pro,Analytics,Aarav Mehta,North America,4,946.65,335.56,3786.60,1342.24,2444.36
+SALE-0463,2025-11-06,Outreach Automation,Automation,Aarav Mehta,North America,4,666.43,207.62,2665.72,830.48,1835.24
+SALE-0464,2025-11-06,CRM Core Suite,Platform,Priya Nair,North America,5,1150.86,421.95,5754.30,2109.75,3644.55
+SALE-0465,2025-11-07,Outreach Automation,Automation,Maya Lin,North America,3,614.27,204.32,1842.81,612.96,1229.85
+SALE-0466,2025-11-08,CRM Core Suite,Platform,Aarav Mehta,Europe,3,1266.77,414.50,3800.31,1243.50,2556.81
+SALE-0467,2025-11-09,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,3,890.68,249.71,2672.04,749.13,1922.91
+SALE-0468,2025-11-10,Enterprise Sync,Integrations,Elena Novak,Europe,3,1450.19,600.34,4350.57,1801.02,2549.55
+SALE-0469,2025-11-11,CRM Core Suite,Platform,Aarav Mehta,Europe,3,1239.11,414.65,3717.33,1243.95,2473.38
+SALE-0470,2025-11-12,Enterprise Sync,Integrations,Maya Lin,North America,2,1471.66,631.28,2943.32,1262.56,1680.76
+SALE-0471,2025-11-13,Analytics Pro,Analytics,Daniel Brooks,North America,3,1022.92,336.35,3068.76,1009.05,2059.71
+SALE-0472,2025-11-13,Outreach Automation,Automation,Daniel Brooks,LATAM,3,671.89,211.55,2015.67,634.65,1381.02
+SALE-0473,2025-11-14,Analytics Pro,Analytics,Lucas Vance,Europe,2,956.47,329.76,1912.94,659.52,1253.42
+SALE-0474,2025-11-14,CRM Core Suite,Platform,Aarav Mehta,North America,5,1226.30,416.54,6131.50,2082.70,4048.80
+SALE-0475,2025-11-15,Analytics Pro,Analytics,Aarav Mehta,Europe,3,946.87,336.45,2840.61,1009.35,1831.26
+SALE-0476,2025-11-16,CRM Core Suite,Platform,Priya Nair,Europe,3,1148.52,423.83,3445.56,1271.49,2174.07
+SALE-0477,2025-11-16,AI Insights Add-on,AI Modules,Elena Novak,LATAM,3,848.93,249.30,2546.79,747.90,1798.89
+SALE-0478,2025-11-17,CRM Core Suite,Platform,Lucas Vance,North America,3,1195.61,409.76,3586.83,1229.28,2357.55
+SALE-0479,2025-11-18,CRM Core Suite,Platform,Daniel Brooks,APAC,3,1160.38,421.82,3481.14,1265.46,2215.68
+SALE-0480,2025-11-19,AI Insights Add-on,AI Modules,Priya Nair,APAC,2,841.82,261.57,1683.64,523.14,1160.50
+SALE-0481,2025-11-19,Outreach Automation,Automation,Elena Novak,APAC,2,611.40,209.38,1222.80,418.76,804.04
+SALE-0482,2025-11-20,CRM Core Suite,Platform,Maya Lin,Europe,2,1160.49,412.37,2320.98,824.74,1496.24
+SALE-0483,2025-11-21,Analytics Pro,Analytics,Priya Nair,North America,4,982.01,324.84,3928.04,1299.36,2628.68
+SALE-0484,2025-11-22,AI Insights Add-on,AI Modules,Maya Lin,North America,4,887.62,256.83,3550.48,1027.32,2523.16
+SALE-0485,2025-11-24,Enterprise Sync,Integrations,Priya Nair,North America,2,1561.25,633.21,3122.50,1266.42,1856.08
+SALE-0486,2025-11-24,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,822.79,261.26,4113.95,1306.30,2807.65
+SALE-0487,2025-11-25,Analytics Pro,Analytics,Elena Novak,Europe,3,939.10,321.72,2817.30,965.16,1852.14
+SALE-0488,2025-11-26,CRM Core Suite,Platform,Priya Nair,North America,4,1270.62,412.27,5082.48,1649.08,3433.40
+SALE-0489,2025-11-27,Analytics Pro,Analytics,Priya Nair,Europe,2,965.41,324.53,1930.82,649.06,1281.76
+SALE-0490,2025-11-28,Enterprise Sync,Integrations,Daniel Brooks,North America,3,1443.06,618.79,4329.18,1856.37,2472.81
+SALE-0491,2025-11-29,CRM Core Suite,Platform,Priya Nair,North America,4,1242.50,428.21,4970.00,1712.84,3257.16
+SALE-0492,2025-11-30,Outreach Automation,Automation,Daniel Brooks,Europe,4,667.99,211.37,2671.96,845.48,1826.48
+SALE-0493,2025-11-30,Enterprise Sync,Integrations,Aarav Mehta,APAC,2,1589.84,599.83,3179.68,1199.66,1980.02
+SALE-0494,2025-12-01,Analytics Pro,Analytics,Priya Nair,LATAM,2,929.40,332.51,1858.80,665.02,1193.78
+SALE-0495,2025-12-02,Enterprise Sync,Integrations,Lucas Vance,North America,2,1506.83,619.74,3013.66,1239.48,1774.18
+SALE-0496,2025-12-03,Outreach Automation,Automation,Maya Lin,North America,4,654.66,210.90,2618.64,843.60,1775.04
+SALE-0497,2025-12-04,Analytics Pro,Analytics,Lucas Vance,APAC,2,949.99,335.46,1899.98,670.92,1229.06
+SALE-0498,2025-12-05,Outreach Automation,Automation,Aarav Mehta,North America,3,629.82,204.09,1889.46,612.27,1277.19
+SALE-0499,2025-12-05,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,849.68,252.31,2549.04,756.93,1792.11
+SALE-0500,2025-12-06,Enterprise Sync,Integrations,Priya Nair,North America,3,1460.73,600.67,4382.19,1802.01,2580.18
+SALE-0501,2025-12-06,CRM Core Suite,Platform,Lucas Vance,Europe,3,1180.49,428.85,3541.47,1286.55,2254.92
+SALE-0502,2025-12-07,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,3,814.05,258.01,2442.15,774.03,1668.12
+SALE-0503,2025-12-07,Analytics Pro,Analytics,Aarav Mehta,LATAM,2,1024.24,329.85,2048.48,659.70,1388.78
+SALE-0504,2025-12-08,Analytics Pro,Analytics,Priya Nair,Europe,4,925.87,327.94,3703.48,1311.76,2391.72
+SALE-0505,2025-12-08,CRM Core Suite,Platform,Lucas Vance,North America,4,1189.55,418.74,4758.20,1674.96,3083.24
+SALE-0506,2025-12-09,Outreach Automation,Automation,Priya Nair,North America,4,611.28,208.53,2445.12,834.12,1611.00
+SALE-0507,2025-12-10,Outreach Automation,Automation,Elena Novak,North America,3,664.07,214.82,1992.21,644.46,1347.75
+SALE-0508,2025-12-11,Enterprise Sync,Integrations,Elena Novak,North America,3,1567.02,628.01,4701.06,1884.03,2817.03
+SALE-0509,2025-12-12,CRM Core Suite,Platform,Priya Nair,Europe,3,1179.51,417.50,3538.53,1252.50,2286.03
+SALE-0510,2025-12-13,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,890.55,258.34,1781.10,516.68,1264.42
+SALE-0511,2025-12-13,CRM Core Suite,Platform,Priya Nair,North America,3,1238.48,415.28,3715.44,1245.84,2469.60
+SALE-0512,2025-12-15,AI Insights Add-on,AI Modules,Priya Nair,LATAM,3,831.07,257.26,2493.21,771.78,1721.43
+SALE-0513,2025-12-16,Outreach Automation,Automation,Lucas Vance,Europe,4,669.95,213.14,2679.80,852.56,1827.24
+SALE-0514,2025-12-17,Analytics Pro,Analytics,Aarav Mehta,APAC,3,1034.54,322.96,3103.62,968.88,2134.74
+SALE-0515,2025-12-18,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,3,894.14,253.22,2682.42,759.66,1922.76
+SALE-0516,2025-12-19,CRM Core Suite,Platform,Lucas Vance,Europe,2,1194.67,432.40,2389.34,864.80,1524.54
+SALE-0517,2025-12-19,Outreach Automation,Automation,Lucas Vance,APAC,3,655.29,213.38,1965.87,640.14,1325.73
+SALE-0518,2025-12-20,AI Insights Add-on,AI Modules,Lucas Vance,North America,3,896.49,258.56,2689.47,775.68,1913.79
+SALE-0519,2025-12-21,CRM Core Suite,Platform,Aarav Mehta,Europe,3,1162.36,422.94,3487.08,1268.82,2218.26
+SALE-0520,2025-12-21,Analytics Pro,Analytics,Daniel Brooks,North America,3,984.53,333.07,2953.59,999.21,1954.38
+SALE-0521,2025-12-22,Outreach Automation,Automation,Lucas Vance,North America,3,658.38,204.69,1975.14,614.07,1361.07
+SALE-0522,2025-12-23,Analytics Pro,Analytics,Aarav Mehta,Europe,3,971.02,338.79,2913.06,1016.37,1896.69
+SALE-0523,2025-12-23,CRM Core Suite,Platform,Lucas Vance,North America,4,1166.79,420.57,4667.16,1682.28,2984.88
+SALE-0524,2025-12-24,Enterprise Sync,Integrations,Aarav Mehta,APAC,2,1482.68,614.75,2965.36,1229.50,1735.86
+SALE-0525,2025-12-24,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,4,829.86,250.71,3319.44,1002.84,2316.60
+SALE-0526,2025-12-25,Analytics Pro,Analytics,Aarav Mehta,North America,4,994.71,331.15,3978.84,1324.60,2654.24
+SALE-0527,2025-12-26,CRM Core Suite,Platform,Aarav Mehta,APAC,5,1130.56,428.27,5652.80,2141.35,3511.45
+SALE-0528,2025-12-27,Analytics Pro,Analytics,Priya Nair,APAC,3,1008.78,331.96,3026.34,995.88,2030.46
+SALE-0529,2025-12-27,AI Insights Add-on,AI Modules,Priya Nair,North America,4,835.72,250.19,3342.88,1000.76,2342.12
+SALE-0530,2025-12-28,Analytics Pro,Analytics,Elena Novak,North America,3,1021.54,337.32,3064.62,1011.96,2052.66
+SALE-0531,2025-12-29,Outreach Automation,Automation,Maya Lin,APAC,3,647.04,215.52,1941.12,646.56,1294.56
+SALE-0532,2025-12-30,Analytics Pro,Analytics,Priya Nair,LATAM,3,1026.95,320.76,3080.85,962.28,2118.57
+SALE-0533,2025-12-30,Outreach Automation,Automation,Aarav Mehta,Europe,2,633.23,208.95,1266.46,417.90,848.56
+SALE-0534,2025-12-31,AI Insights Add-on,AI Modules,Aarav Mehta,North America,3,886.44,252.04,2659.32,756.12,1903.20
+SALE-0535,2026-01-01,Outreach Automation,Automation,Maya Lin,Europe,5,629.98,212.48,3149.90,1062.40,2087.50
+SALE-0536,2026-01-01,Enterprise Sync,Integrations,Elena Novak,North America,2,1445.30,604.80,2890.60,1209.60,1681.00
+SALE-0537,2026-01-02,Analytics Pro,Analytics,Daniel Brooks,LATAM,3,1033.31,322.90,3099.93,968.70,2131.23
+SALE-0538,2026-01-03,AI Insights Add-on,AI Modules,Priya Nair,Europe,4,851.79,249.01,3407.16,996.04,2411.12
+SALE-0539,2026-01-03,Analytics Pro,Analytics,Aarav Mehta,North America,3,922.77,338.59,2768.31,1015.77,1752.54
+SALE-0540,2026-01-04,CRM Core Suite,Platform,Priya Nair,Europe,4,1155.97,408.66,4623.88,1634.64,2989.24
+SALE-0541,2026-01-05,Outreach Automation,Automation,Aarav Mehta,LATAM,4,614.63,209.40,2458.52,837.60,1620.92
+SALE-0542,2026-01-05,CRM Core Suite,Platform,Elena Novak,Europe,3,1194.26,418.72,3582.78,1256.16,2326.62
+SALE-0543,2026-01-06,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,891.73,259.34,4458.65,1296.70,3161.95
+SALE-0544,2026-01-07,Enterprise Sync,Integrations,Elena Novak,Europe,2,1589.54,610.62,3179.08,1221.24,1957.84
+SALE-0545,2026-01-08,CRM Core Suite,Platform,Priya Nair,Europe,4,1222.04,417.94,4888.16,1671.76,3216.40
+SALE-0546,2026-01-08,AI Insights Add-on,AI Modules,Lucas Vance,North America,3,878.42,253.29,2635.26,759.87,1875.39
+SALE-0547,2026-01-09,AI Insights Add-on,AI Modules,Priya Nair,LATAM,2,855.07,256.08,1710.14,512.16,1197.98
+SALE-0548,2026-01-09,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,3,858.19,248.15,2574.57,744.45,1830.12
+SALE-0549,2026-01-10,AI Insights Add-on,AI Modules,Aarav Mehta,APAC,4,865.48,261.26,3461.92,1045.04,2416.88
+SALE-0550,2026-01-10,Analytics Pro,Analytics,Lucas Vance,Europe,3,971.14,332.15,2913.42,996.45,1916.97
+SALE-0551,2026-01-12,Outreach Automation,Automation,Daniel Brooks,North America,3,676.06,210.53,2028.18,631.59,1396.59
+SALE-0552,2026-01-13,Enterprise Sync,Integrations,Aarav Mehta,Europe,2,1577.94,633.40,3155.88,1266.80,1889.08
+SALE-0553,2026-01-14,Enterprise Sync,Integrations,Priya Nair,Europe,3,1502.26,632.77,4506.78,1898.31,2608.47
+SALE-0554,2026-01-15,Outreach Automation,Automation,Daniel Brooks,Europe,3,663.71,204.31,1991.13,612.93,1378.20
+SALE-0555,2026-01-15,Analytics Pro,Analytics,Priya Nair,LATAM,3,985.22,332.12,2955.66,996.36,1959.30
+SALE-0556,2026-01-16,Enterprise Sync,Integrations,Aarav Mehta,Europe,4,1460.07,631.22,5840.28,2524.88,3315.40
+SALE-0557,2026-01-16,CRM Core Suite,Platform,Lucas Vance,North America,3,1173.09,409.19,3519.27,1227.57,2291.70
+SALE-0558,2026-01-17,AI Insights Add-on,AI Modules,Maya Lin,Europe,3,895.05,261.96,2685.15,785.88,1899.27
+SALE-0559,2026-01-19,AI Insights Add-on,AI Modules,Priya Nair,LATAM,4,831.53,253.72,3326.12,1014.88,2311.24
+SALE-0560,2026-01-19,Analytics Pro,Analytics,Maya Lin,North America,4,938.15,325.11,3752.60,1300.44,2452.16
+SALE-0561,2026-01-20,Analytics Pro,Analytics,Elena Novak,North America,3,958.87,329.72,2876.61,989.16,1887.45
+SALE-0562,2026-01-21,Outreach Automation,Automation,Priya Nair,Europe,3,628.36,204.57,1885.08,613.71,1271.37
+SALE-0563,2026-01-21,Outreach Automation,Automation,Aarav Mehta,LATAM,3,671.14,214.63,2013.42,643.89,1369.53
+SALE-0564,2026-01-22,Enterprise Sync,Integrations,Lucas Vance,North America,3,1529.31,618.17,4587.93,1854.51,2733.42
+SALE-0565,2026-01-23,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,835.97,252.29,4179.85,1261.45,2918.40
+SALE-0566,2026-01-24,Analytics Pro,Analytics,Lucas Vance,APAC,3,944.58,337.69,2833.74,1013.07,1820.67
+SALE-0567,2026-01-24,Analytics Pro,Analytics,Maya Lin,North America,3,976.12,323.35,2928.36,970.05,1958.31
+SALE-0568,2026-01-26,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,4,860.31,251.33,3441.24,1005.32,2435.92
+SALE-0569,2026-01-26,CRM Core Suite,Platform,Aarav Mehta,Europe,5,1247.30,415.15,6236.50,2075.75,4160.75
+SALE-0570,2026-01-27,Enterprise Sync,Integrations,Aarav Mehta,Europe,2,1582.32,627.21,3164.64,1254.42,1910.22
+SALE-0571,2026-01-28,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,3,803.84,261.19,2411.52,783.57,1627.95
+SALE-0572,2026-01-29,Analytics Pro,Analytics,Priya Nair,APAC,3,987.44,323.08,2962.32,969.24,1993.08
+SALE-0573,2026-01-30,Analytics Pro,Analytics,Aarav Mehta,LATAM,3,944.98,331.14,2834.94,993.42,1841.52
+SALE-0574,2026-01-31,Enterprise Sync,Integrations,Aarav Mehta,North America,3,1515.68,608.46,4547.04,1825.38,2721.66
+SALE-0575,2026-01-31,AI Insights Add-on,AI Modules,Elena Novak,LATAM,2,863.48,259.88,1726.96,519.76,1207.20
+SALE-0576,2026-02-02,CRM Core Suite,Platform,Lucas Vance,Europe,3,1145.41,424.52,3436.23,1273.56,2162.67
+SALE-0577,2026-02-03,Enterprise Sync,Integrations,Maya Lin,Europe,4,1559.92,603.02,6239.68,2412.08,3827.60
+SALE-0578,2026-02-04,Enterprise Sync,Integrations,Elena Novak,LATAM,2,1461.88,629.95,2923.76,1259.90,1663.86
+SALE-0579,2026-02-05,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,893.28,250.98,1786.56,501.96,1284.60
+SALE-0580,2026-02-05,Outreach Automation,Automation,Priya Nair,North America,4,613.88,207.21,2455.52,828.84,1626.68
+SALE-0581,2026-02-06,Outreach Automation,Automation,Priya Nair,Europe,3,621.70,204.81,1865.10,614.43,1250.67
+SALE-0582,2026-02-07,CRM Core Suite,Platform,Elena Novak,Europe,4,1148.51,424.37,4594.04,1697.48,2896.56
+SALE-0583,2026-02-08,Enterprise Sync,Integrations,Priya Nair,Europe,4,1440.42,600.75,5761.68,2403.00,3358.68
+SALE-0584,2026-02-09,AI Insights Add-on,AI Modules,Elena Novak,APAC,4,808.16,253.23,3232.64,1012.92,2219.72
+SALE-0585,2026-02-10,Outreach Automation,Automation,Priya Nair,LATAM,3,608.30,203.97,1824.90,611.91,1212.99
+SALE-0586,2026-02-11,CRM Core Suite,Platform,Maya Lin,North America,4,1248.64,429.90,4994.56,1719.60,3274.96
+SALE-0587,2026-02-12,AI Insights Add-on,AI Modules,Daniel Brooks,North America,3,896.73,255.80,2690.19,767.40,1922.79
+SALE-0588,2026-02-12,Enterprise Sync,Integrations,Aarav Mehta,North America,3,1464.76,623.54,4394.28,1870.62,2523.66
+SALE-0589,2026-02-13,AI Insights Add-on,AI Modules,Priya Nair,Europe,4,890.47,247.89,3561.88,991.56,2570.32
+SALE-0590,2026-02-14,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,841.27,254.21,2523.81,762.63,1761.18
+SALE-0591,2026-02-15,AI Insights Add-on,AI Modules,Priya Nair,APAC,4,854.32,252.64,3417.28,1010.56,2406.72
+SALE-0592,2026-02-16,CRM Core Suite,Platform,Maya Lin,North America,4,1186.37,421.83,4745.48,1687.32,3058.16
+SALE-0593,2026-02-16,CRM Core Suite,Platform,Aarav Mehta,LATAM,3,1224.64,410.33,3673.92,1230.99,2442.93
+SALE-0594,2026-02-17,AI Insights Add-on,AI Modules,Priya Nair,APAC,4,831.75,254.59,3327.00,1018.36,2308.64
+SALE-0595,2026-02-17,Outreach Automation,Automation,Aarav Mehta,APAC,4,640.14,208.37,2560.56,833.48,1727.08
+SALE-0596,2026-02-18,Analytics Pro,Analytics,Priya Nair,LATAM,3,968.84,324.46,2906.52,973.38,1933.14
+SALE-0597,2026-02-19,CRM Core Suite,Platform,Maya Lin,Europe,5,1239.95,418.96,6199.75,2094.80,4104.95
+SALE-0598,2026-02-19,CRM Core Suite,Platform,Priya Nair,LATAM,4,1240.88,421.77,4963.52,1687.08,3276.44
+SALE-0599,2026-02-20,Enterprise Sync,Integrations,Elena Novak,North America,2,1579.87,628.14,3159.74,1256.28,1903.46
+SALE-0600,2026-02-20,Enterprise Sync,Integrations,Aarav Mehta,Europe,2,1540.52,619.58,3081.04,1239.16,1841.88
+SALE-0601,2026-02-21,CRM Core Suite,Platform,Priya Nair,North America,6,1189.09,425.82,7134.54,2554.92,4579.62
+SALE-0602,2026-02-21,Analytics Pro,Analytics,Aarav Mehta,Europe,3,971.94,327.26,2915.82,981.78,1934.04
+SALE-0603,2026-02-22,CRM Core Suite,Platform,Priya Nair,LATAM,4,1146.79,422.26,4587.16,1689.04,2898.12
+SALE-0604,2026-02-22,AI Insights Add-on,AI Modules,Priya Nair,APAC,4,896.16,254.67,3584.64,1018.68,2565.96
+SALE-0605,2026-02-23,CRM Core Suite,Platform,Elena Novak,North America,4,1266.56,412.62,5066.24,1650.48,3415.76
+SALE-0606,2026-02-24,CRM Core Suite,Platform,Daniel Brooks,LATAM,4,1262.56,413.75,5050.24,1655.00,3395.24
+SALE-0607,2026-02-24,Enterprise Sync,Integrations,Priya Nair,North America,3,1450.30,627.22,4350.90,1881.66,2469.24
+SALE-0608,2026-02-25,Enterprise Sync,Integrations,Lucas Vance,North America,2,1416.77,621.42,2833.54,1242.84,1590.70
+SALE-0609,2026-02-25,Outreach Automation,Automation,Daniel Brooks,LATAM,4,647.99,205.72,2591.96,822.88,1769.08
+SALE-0610,2026-02-26,Outreach Automation,Automation,Elena Novak,APAC,3,624.90,215.66,1874.70,646.98,1227.72
+SALE-0611,2026-02-27,Analytics Pro,Analytics,Maya Lin,APAC,4,930.41,337.20,3721.64,1348.80,2372.84
+SALE-0612,2026-02-27,Analytics Pro,Analytics,Priya Nair,APAC,2,1000.47,323.67,2000.94,647.34,1353.60
+SALE-0613,2026-02-28,Enterprise Sync,Integrations,Maya Lin,North America,2,1547.96,612.60,3095.92,1225.20,1870.72
+SALE-0614,2026-03-01,Outreach Automation,Automation,Priya Nair,Europe,5,611.44,204.77,3057.20,1023.85,2033.35
+SALE-0615,2026-03-02,Analytics Pro,Analytics,Lucas Vance,LATAM,3,991.31,323.89,2973.93,971.67,2002.26
+SALE-0616,2026-03-03,CRM Core Suite,Platform,Lucas Vance,North America,3,1146.32,423.60,3438.96,1270.80,2168.16
+SALE-0617,2026-03-04,Enterprise Sync,Integrations,Daniel Brooks,LATAM,3,1574.55,603.67,4723.65,1811.01,2912.64
+SALE-0618,2026-03-05,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,3,805.51,261.29,2416.53,783.87,1632.66
+SALE-0619,2026-03-05,AI Insights Add-on,AI Modules,Aarav Mehta,North America,4,854.50,251.75,3418.00,1007.00,2411.00
+SALE-0620,2026-03-06,CRM Core Suite,Platform,Daniel Brooks,APAC,5,1145.75,408.35,5728.75,2041.75,3687.00
+SALE-0621,2026-03-07,Analytics Pro,Analytics,Lucas Vance,LATAM,3,921.22,336.27,2763.66,1008.81,1754.85
+SALE-0622,2026-03-09,Analytics Pro,Analytics,Daniel Brooks,LATAM,3,956.07,338.62,2868.21,1015.86,1852.35
+SALE-0623,2026-03-09,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,3,866.34,259.27,2599.02,777.81,1821.21
+SALE-0624,2026-03-10,Outreach Automation,Automation,Aarav Mehta,APAC,5,676.96,210.88,3384.80,1054.40,2330.40
+SALE-0625,2026-03-11,Analytics Pro,Analytics,Lucas Vance,APAC,4,997.73,325.44,3990.92,1301.76,2689.16
+SALE-0626,2026-03-12,CRM Core Suite,Platform,Lucas Vance,LATAM,4,1270.32,422.29,5081.28,1689.16,3392.12
+SALE-0627,2026-03-12,AI Insights Add-on,AI Modules,Lucas Vance,APAC,2,894.79,256.85,1789.58,513.70,1275.88
+SALE-0628,2026-03-13,Analytics Pro,Analytics,Daniel Brooks,North America,4,942.53,336.80,3770.12,1347.20,2422.92
+SALE-0629,2026-03-14,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,5,838.41,259.26,4192.05,1296.30,2895.75
+SALE-0630,2026-03-14,CRM Core Suite,Platform,Priya Nair,APAC,3,1246.56,431.24,3739.68,1293.72,2445.96
+SALE-0631,2026-03-16,AI Insights Add-on,AI Modules,Elena Novak,Europe,4,820.84,254.05,3283.36,1016.20,2267.16
+SALE-0632,2026-03-16,AI Insights Add-on,AI Modules,Lucas Vance,Europe,4,827.08,248.62,3308.32,994.48,2313.84
+SALE-0633,2026-03-17,Analytics Pro,Analytics,Aarav Mehta,APAC,5,945.19,332.40,4725.95,1662.00,3063.95
+SALE-0634,2026-03-17,AI Insights Add-on,AI Modules,Priya Nair,North America,4,866.88,261.38,3467.52,1045.52,2422.00
+SALE-0635,2026-03-18,CRM Core Suite,Platform,Lucas Vance,LATAM,4,1169.50,415.78,4678.00,1663.12,3014.88
+SALE-0636,2026-03-19,AI Insights Add-on,AI Modules,Elena Novak,LATAM,2,874.03,252.40,1748.06,504.80,1243.26
+SALE-0637,2026-03-19,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,5,833.01,257.90,4165.05,1289.50,2875.55
+SALE-0638,2026-03-20,AI Insights Add-on,AI Modules,Lucas Vance,APAC,4,838.08,254.08,3352.32,1016.32,2336.00
+SALE-0639,2026-03-20,Analytics Pro,Analytics,Aarav Mehta,LATAM,3,1024.81,326.49,3074.43,979.47,2094.96
+SALE-0640,2026-03-21,Outreach Automation,Automation,Elena Novak,North America,6,636.95,213.10,3821.70,1278.60,2543.10
+SALE-0641,2026-03-22,Enterprise Sync,Integrations,Priya Nair,APAC,3,1449.63,600.32,4348.89,1800.96,2547.93
+SALE-0642,2026-03-22,Analytics Pro,Analytics,Maya Lin,LATAM,3,1035.54,320.71,3106.62,962.13,2144.49
+SALE-0643,2026-03-23,AI Insights Add-on,AI Modules,Maya Lin,LATAM,4,821.52,260.48,3286.08,1041.92,2244.16
+SALE-0644,2026-03-24,AI Insights Add-on,AI Modules,Daniel Brooks,APAC,4,882.39,261.91,3529.56,1047.64,2481.92
+SALE-0645,2026-03-25,Enterprise Sync,Integrations,Daniel Brooks,APAC,3,1536.05,607.08,4608.15,1821.24,2786.91
+SALE-0646,2026-03-26,Analytics Pro,Analytics,Elena Novak,LATAM,2,922.40,338.35,1844.80,676.70,1168.10
+SALE-0647,2026-03-26,Analytics Pro,Analytics,Elena Novak,APAC,3,965.48,321.99,2896.44,965.97,1930.47
+SALE-0648,2026-03-27,Outreach Automation,Automation,Elena Novak,LATAM,4,633.36,212.35,2533.44,849.40,1684.04
+SALE-0649,2026-03-27,AI Insights Add-on,AI Modules,Aarav Mehta,North America,4,839.76,256.60,3359.04,1026.40,2332.64
+SALE-0650,2026-03-28,AI Insights Add-on,AI Modules,Elena Novak,Europe,3,806.68,261.98,2420.04,785.94,1634.10
+SALE-0651,2026-03-30,Outreach Automation,Automation,Priya Nair,APAC,4,617.63,212.79,2470.52,851.16,1619.36
+SALE-0652,2026-03-30,Outreach Automation,Automation,Priya Nair,LATAM,2,670.45,213.64,1340.90,427.28,913.62
+SALE-0653,2026-03-31,AI Insights Add-on,AI Modules,Maya Lin,North America,4,802.01,253.03,3208.04,1012.12,2195.92
+SALE-0654,2026-04-01,Outreach Automation,Automation,Priya Nair,APAC,4,616.22,211.90,2464.88,847.60,1617.28
+SALE-0655,2026-04-01,Enterprise Sync,Integrations,Daniel Brooks,Europe,2,1529.53,612.34,3059.06,1224.68,1834.38
+SALE-0656,2026-04-02,CRM Core Suite,Platform,Priya Nair,Europe,6,1148.66,413.71,6891.96,2482.26,4409.70
+SALE-0657,2026-04-02,CRM Core Suite,Platform,Aarav Mehta,North America,6,1252.20,422.38,7513.20,2534.28,4978.92
+SALE-0658,2026-04-03,Outreach Automation,Automation,Maya Lin,APAC,6,602.56,214.34,3615.36,1286.04,2329.32
+SALE-0659,2026-04-03,Enterprise Sync,Integrations,Priya Nair,Europe,4,1441.50,621.64,5766.00,2486.56,3279.44
+SALE-0660,2026-04-04,AI Insights Add-on,AI Modules,Maya Lin,North America,4,800.36,248.93,3201.44,995.72,2205.72
+SALE-0661,2026-04-04,AI Insights Add-on,AI Modules,Daniel Brooks,North America,5,892.87,253.63,4464.35,1268.15,3196.20
+SALE-0662,2026-04-06,Outreach Automation,Automation,Maya Lin,APAC,3,675.56,205.43,2026.68,616.29,1410.39
+SALE-0663,2026-04-06,AI Insights Add-on,AI Modules,Lucas Vance,Europe,3,815.33,251.12,2445.99,753.36,1692.63
+SALE-0664,2026-04-07,AI Insights Add-on,AI Modules,Elena Novak,Europe,3,847.00,248.02,2541.00,744.06,1796.94
+SALE-0665,2026-04-07,CRM Core Suite,Platform,Daniel Brooks,Europe,6,1135.70,423.84,6814.20,2543.04,4271.16
+SALE-0666,2026-04-08,Analytics Pro,Analytics,Lucas Vance,LATAM,3,961.03,322.93,2883.09,968.79,1914.30
+SALE-0667,2026-04-08,CRM Core Suite,Platform,Maya Lin,Europe,5,1215.34,427.37,6076.70,2136.85,3939.85
+SALE-0668,2026-04-09,Outreach Automation,Automation,Lucas Vance,Europe,3,647.99,216.13,1943.97,648.39,1295.58
+SALE-0669,2026-04-10,AI Insights Add-on,AI Modules,Priya Nair,Europe,6,854.53,261.85,5127.18,1571.10,3556.08
+SALE-0670,2026-04-11,Analytics Pro,Analytics,Maya Lin,North America,4,989.77,326.91,3959.08,1307.64,2651.44
+SALE-0671,2026-04-12,Outreach Automation,Automation,Priya Nair,APAC,5,618.26,205.05,3091.30,1025.25,2066.05
+SALE-0672,2026-04-12,Analytics Pro,Analytics,Priya Nair,LATAM,3,1010.25,336.10,3030.75,1008.30,2022.45
+SALE-0673,2026-04-13,CRM Core Suite,Platform,Daniel Brooks,North America,5,1206.27,409.50,6031.35,2047.50,3983.85
+SALE-0674,2026-04-14,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,4,895.94,253.42,3583.76,1013.68,2570.08
+SALE-0675,2026-04-14,Outreach Automation,Automation,Maya Lin,Europe,4,602.92,212.83,2411.68,851.32,1560.36
+SALE-0676,2026-04-15,Outreach Automation,Automation,Aarav Mehta,North America,6,662.14,213.28,3972.84,1279.68,2693.16
+SALE-0677,2026-04-15,CRM Core Suite,Platform,Aarav Mehta,North America,9,1216.65,414.08,10949.85,3726.72,7223.13
+SALE-0678,2026-04-16,CRM Core Suite,Platform,Elena Novak,Europe,6,1225.67,409.20,7354.02,2455.20,4898.82
+SALE-0679,2026-04-16,AI Insights Add-on,AI Modules,Priya Nair,Europe,6,900.22,261.36,5401.32,1568.16,3833.16
+SALE-0680,2026-04-17,AI Insights Add-on,AI Modules,Aarav Mehta,North America,5,878.23,251.69,4391.15,1258.45,3132.70
+SALE-0681,2026-04-18,Outreach Automation,Automation,Priya Nair,LATAM,3,674.18,205.22,2022.54,615.66,1406.88
+SALE-0682,2026-04-20,Outreach Automation,Automation,Aarav Mehta,North America,4,651.70,215.45,2606.80,861.80,1745.00
+SALE-0683,2026-04-21,CRM Core Suite,Platform,Priya Nair,Europe,4,1193.79,408.54,4775.16,1634.16,3141.00
+SALE-0684,2026-04-22,Analytics Pro,Analytics,Maya Lin,North America,5,936.09,326.90,4680.45,1634.50,3045.95
+SALE-0685,2026-04-22,Analytics Pro,Analytics,Maya Lin,Europe,3,1014.17,326.85,3042.51,980.55,2061.96
+SALE-0686,2026-04-23,AI Insights Add-on,AI Modules,Elena Novak,APAC,5,830.07,250.99,4150.35,1254.95,2895.40
+SALE-0687,2026-04-24,Analytics Pro,Analytics,Priya Nair,Europe,3,1003.52,321.39,3010.56,964.17,2046.39
+SALE-0688,2026-04-25,AI Insights Add-on,AI Modules,Maya Lin,APAC,4,897.24,254.56,3588.96,1018.24,2570.72
+SALE-0689,2026-04-26,CRM Core Suite,Platform,Aarav Mehta,North America,5,1134.88,428.02,5674.40,2140.10,3534.30
+SALE-0690,2026-04-26,CRM Core Suite,Platform,Aarav Mehta,North America,5,1208.81,424.22,6044.05,2121.10,3922.95
+SALE-0691,2026-04-27,Outreach Automation,Automation,Maya Lin,Europe,6,666.92,205.34,4001.52,1232.04,2769.48
+SALE-0692,2026-04-27,CRM Core Suite,Platform,Elena Novak,Europe,6,1223.59,417.61,7341.54,2505.66,4835.88
+SALE-0693,2026-04-28,Analytics Pro,Analytics,Elena Novak,Europe,3,945.91,328.69,2837.73,986.07,1851.66
+SALE-0694,2026-04-29,Analytics Pro,Analytics,Maya Lin,North America,4,932.90,336.86,3731.60,1347.44,2384.16
+SALE-0695,2026-04-30,Outreach Automation,Automation,Priya Nair,Europe,5,668.92,204.52,3344.60,1022.60,2322.00
+SALE-0696,2026-04-30,CRM Core Suite,Platform,Aarav Mehta,LATAM,6,1198.95,429.53,7193.70,2577.18,4616.52
+SALE-0697,2026-05-01,AI Insights Add-on,AI Modules,Lucas Vance,Europe,4,892.15,259.81,3568.60,1039.24,2529.36
+SALE-0698,2026-05-01,AI Insights Add-on,AI Modules,Priya Nair,APAC,4,892.57,255.95,3570.28,1023.80,2546.48
+SALE-0699,2026-05-02,CRM Core Suite,Platform,Elena Novak,North America,7,1257.87,427.05,8805.09,2989.35,5815.74
+SALE-0700,2026-05-02,CRM Core Suite,Platform,Elena Novak,North America,7,1194.81,424.38,8363.67,2970.66,5393.01
+SALE-0701,2026-05-03,AI Insights Add-on,AI Modules,Lucas Vance,North America,4,892.22,254.68,3568.88,1018.72,2550.16
+SALE-0702,2026-05-04,Outreach Automation,Automation,Aarav Mehta,Europe,5,613.58,205.41,3067.90,1027.05,2040.85
+SALE-0703,2026-05-05,CRM Core Suite,Platform,Lucas Vance,APAC,3,1146.99,413.86,3440.97,1241.58,2199.39
+SALE-0704,2026-05-06,Analytics Pro,Analytics,Daniel Brooks,North America,4,1022.29,333.04,4089.16,1332.16,2757.00
+SALE-0705,2026-05-06,Enterprise Sync,Integrations,Maya Lin,Europe,2,1444.87,615.69,2889.74,1231.38,1658.36
+SALE-0706,2026-05-07,Analytics Pro,Analytics,Maya Lin,APAC,3,921.37,338.71,2764.11,1016.13,1747.98
+SALE-0707,2026-05-08,CRM Core Suite,Platform,Aarav Mehta,APAC,6,1130.89,431.11,6785.34,2586.66,4198.68
+SALE-0708,2026-05-08,Analytics Pro,Analytics,Aarav Mehta,LATAM,4,1029.40,329.89,4117.60,1319.56,2798.04
+SALE-0709,2026-05-09,Outreach Automation,Automation,Elena Novak,Europe,3,632.86,211.64,1898.58,634.92,1263.66
+SALE-0710,2026-05-10,Enterprise Sync,Integrations,Aarav Mehta,Europe,4,1455.66,601.37,5822.64,2405.48,3417.16
+SALE-0711,2026-05-11,AI Insights Add-on,AI Modules,Lucas Vance,APAC,4,873.76,248.60,3495.04,994.40,2500.64
+SALE-0712,2026-05-12,Analytics Pro,Analytics,Maya Lin,North America,5,1033.96,331.19,5169.80,1655.95,3513.85
+SALE-0713,2026-05-12,CRM Core Suite,Platform,Aarav Mehta,North America,8,1234.16,415.61,9873.28,3324.88,6548.40
+SALE-0714,2026-05-13,CRM Core Suite,Platform,Lucas Vance,LATAM,5,1209.92,413.58,6049.60,2067.90,3981.70
+SALE-0715,2026-05-14,CRM Core Suite,Platform,Lucas Vance,APAC,3,1263.46,411.18,3790.38,1233.54,2556.84
+SALE-0716,2026-05-14,Analytics Pro,Analytics,Lucas Vance,North America,3,922.94,327.15,2768.82,981.45,1787.37
+SALE-0717,2026-05-15,Outreach Automation,Automation,Aarav Mehta,APAC,5,669.93,215.46,3349.65,1077.30,2272.35
+SALE-0718,2026-05-16,AI Insights Add-on,AI Modules,Daniel Brooks,North America,4,874.02,252.68,3496.08,1010.72,2485.36
+SALE-0719,2026-05-17,Outreach Automation,Automation,Maya Lin,North America,7,623.00,206.28,4361.00,1443.96,2917.04
+SALE-0720,2026-05-18,AI Insights Add-on,AI Modules,Elena Novak,North America,5,863.45,249.94,4317.25,1249.70,3067.55
+SALE-0721,2026-05-19,Enterprise Sync,Integrations,Lucas Vance,Europe,4,1582.25,621.04,6329.00,2484.16,3844.84
+SALE-0722,2026-05-19,CRM Core Suite,Platform,Daniel Brooks,APAC,5,1181.15,425.63,5905.75,2128.15,3777.60
+SALE-0723,2026-05-20,Analytics Pro,Analytics,Elena Novak,LATAM,3,972.63,337.97,2917.89,1013.91,1903.98
+SALE-0724,2026-05-20,AI Insights Add-on,AI Modules,Daniel Brooks,APAC,5,872.30,260.18,4361.50,1300.90,3060.60
+SALE-0725,2026-05-21,Analytics Pro,Analytics,Maya Lin,LATAM,4,982.78,323.81,3931.12,1295.24,2635.88
+SALE-0726,2026-05-21,Enterprise Sync,Integrations,Lucas Vance,APAC,3,1525.31,622.26,4575.93,1866.78,2709.15
+SALE-0727,2026-05-22,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,840.32,254.84,2520.96,764.52,1756.44
+SALE-0728,2026-05-22,Outreach Automation,Automation,Lucas Vance,APAC,3,641.06,205.55,1923.18,616.65,1306.53
+SALE-0729,2026-05-23,CRM Core Suite,Platform,Elena Novak,North America,6,1246.27,421.19,7477.62,2527.14,4950.48
+SALE-0730,2026-05-25,CRM Core Suite,Platform,Maya Lin,LATAM,3,1139.62,430.95,3418.86,1292.85,2126.01
+SALE-0731,2026-05-26,Analytics Pro,Analytics,Daniel Brooks,APAC,4,954.00,332.04,3816.00,1328.16,2487.84
+SALE-0732,2026-05-26,Analytics Pro,Analytics,Aarav Mehta,North America,5,1029.56,320.56,5147.80,1602.80,3545.00
+SALE-0733,2026-05-27,CRM Core Suite,Platform,Priya Nair,LATAM,5,1192.23,420.58,5961.15,2102.90,3858.25
+SALE-0734,2026-05-27,Outreach Automation,Automation,Lucas Vance,Europe,4,643.29,207.98,2573.16,831.92,1741.24
+SALE-0735,2026-05-28,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,4,874.59,253.69,3498.36,1014.76,2483.60
+SALE-0736,2026-05-29,CRM Core Suite,Platform,Aarav Mehta,Europe,5,1128.44,426.55,5642.20,2132.75,3509.45
+SALE-0737,2026-05-30,Outreach Automation,Automation,Aarav Mehta,North America,7,619.18,207.34,4334.26,1451.38,2882.88
+SALE-0738,2026-06-01,CRM Core Suite,Platform,Maya Lin,APAC,4,1214.66,424.07,4858.64,1696.28,3162.36
+SALE-0739,2026-06-01,CRM Core Suite,Platform,Elena Novak,LATAM,5,1161.03,423.78,5805.15,2118.90,3686.25
+SALE-0740,2026-06-02,Enterprise Sync,Integrations,Maya Lin,Europe,3,1519.60,629.18,4558.80,1887.54,2671.26
+SALE-0741,2026-06-03,Enterprise Sync,Integrations,Maya Lin,North America,3,1553.71,621.28,4661.13,1863.84,2797.29
+SALE-0742,2026-06-03,Outreach Automation,Automation,Lucas Vance,LATAM,4,674.66,210.56,2698.64,842.24,1856.40
+SALE-0743,2026-06-04,CRM Core Suite,Platform,Daniel Brooks,LATAM,3,1168.45,411.42,3505.35,1234.26,2271.09
+SALE-0744,2026-06-04,CRM Core Suite,Platform,Aarav Mehta,APAC,5,1270.18,420.55,6350.90,2102.75,4248.15
+SALE-0745,2026-06-05,Outreach Automation,Automation,Daniel Brooks,APAC,4,677.43,210.72,2709.72,842.88,1866.84
+SALE-0746,2026-06-05,Analytics Pro,Analytics,Lucas Vance,North America,3,1007.29,333.76,3021.87,1001.28,2020.59
+SALE-0747,2026-06-06,Outreach Automation,Automation,Aarav Mehta,Europe,6,640.54,209.79,3843.24,1258.74,2584.50
+SALE-0748,2026-06-07,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,829.76,258.20,2489.28,774.60,1714.68
+SALE-0749,2026-06-07,CRM Core Suite,Platform,Lucas Vance,Europe,4,1181.82,421.16,4727.28,1684.64,3042.64
+SALE-0750,2026-06-08,Outreach Automation,Automation,Lucas Vance,North America,6,636.60,208.18,3819.60,1249.08,2570.52
+SALE-0751,2026-06-09,AI Insights Add-on,AI Modules,Priya Nair,North America,5,800.23,257.27,4001.15,1286.35,2714.80
+SALE-0752,2026-06-10,Enterprise Sync,Integrations,Aarav Mehta,APAC,3,1519.67,615.18,4559.01,1845.54,2713.47
+SALE-0753,2026-06-10,CRM Core Suite,Platform,Aarav Mehta,North America,5,1225.78,420.69,6128.90,2103.45,4025.45
+SALE-0754,2026-06-11,Outreach Automation,Automation,Maya Lin,Europe,4,661.22,211.50,2644.88,846.00,1798.88
+SALE-0755,2026-06-11,Outreach Automation,Automation,Aarav Mehta,LATAM,3,606.52,214.18,1819.56,642.54,1177.02
+SALE-0756,2026-06-12,AI Insights Add-on,AI Modules,Maya Lin,APAC,4,879.36,256.25,3517.44,1025.00,2492.44
+SALE-0757,2026-06-13,AI Insights Add-on,AI Modules,Maya Lin,North America,6,888.08,256.93,5328.48,1541.58,3786.90
+SALE-0758,2026-06-15,Analytics Pro,Analytics,Maya Lin,North America,4,922.93,333.83,3691.72,1335.32,2356.40
+SALE-0759,2026-06-16,Analytics Pro,Analytics,Lucas Vance,Europe,3,967.93,320.84,2903.79,962.52,1941.27
+SALE-0760,2026-06-17,Analytics Pro,Analytics,Daniel Brooks,Europe,3,939.50,321.43,2818.50,964.29,1854.21
+SALE-0761,2026-06-18,CRM Core Suite,Platform,Elena Novak,APAC,6,1262.06,415.56,7572.36,2493.36,5079.00
+SALE-0762,2026-06-19,CRM Core Suite,Platform,Priya Nair,APAC,6,1180.42,428.57,7082.52,2571.42,4511.10
+SALE-0763,2026-06-19,Outreach Automation,Automation,Aarav Mehta,APAC,5,646.37,211.87,3231.85,1059.35,2172.50
+SALE-0764,2026-06-20,Outreach Automation,Automation,Lucas Vance,North America,4,628.80,210.65,2515.20,842.60,1672.60
+SALE-0765,2026-06-20,Enterprise Sync,Integrations,Aarav Mehta,North America,4,1565.87,605.37,6263.48,2421.48,3842.00
+SALE-0766,2026-06-21,CRM Core Suite,Platform,Elena Novak,North America,7,1133.92,408.61,7937.44,2860.27,5077.17
+SALE-0767,2026-06-21,Enterprise Sync,Integrations,Maya Lin,North America,3,1494.69,597.74,4484.07,1793.22,2690.85
+SALE-0768,2026-06-22,CRM Core Suite,Platform,Elena Novak,North America,4,1143.75,426.59,4575.00,1706.36,2868.64
+SALE-0769,2026-06-22,Outreach Automation,Automation,Aarav Mehta,APAC,3,609.39,207.53,1828.17,622.59,1205.58
+SALE-0770,2026-06-23,CRM Core Suite,Platform,Daniel Brooks,APAC,5,1185.37,412.76,5926.85,2063.80,3863.05
+SALE-0771,2026-06-23,Enterprise Sync,Integrations,Lucas Vance,Europe,3,1512.02,601.69,4536.06,1805.07,2730.99
+SALE-0772,2026-06-24,Analytics Pro,Analytics,Daniel Brooks,North America,3,1006.49,327.80,3019.47,983.40,2036.07
+SALE-0773,2026-06-25,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,3,823.60,256.17,2470.80,768.51,1702.29
+SALE-0774,2026-06-26,Analytics Pro,Analytics,Maya Lin,Europe,5,984.10,327.31,4920.50,1636.55,3283.95
+SALE-0775,2026-06-27,Analytics Pro,Analytics,Elena Novak,North America,5,965.86,326.47,4829.30,1632.35,3196.95
+SALE-0776,2026-06-27,CRM Core Suite,Platform,Daniel Brooks,APAC,4,1258.16,408.81,5032.64,1635.24,3397.40
+SALE-0777,2026-06-29,Analytics Pro,Analytics,Priya Nair,North America,4,949.61,338.65,3798.44,1354.60,2443.84
+SALE-0778,2026-06-30,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,857.89,250.18,2573.67,750.54,1823.13
+SALE-0779,2026-07-01,Enterprise Sync,Integrations,Aarav Mehta,North America,5,1503.01,599.15,7515.05,2995.75,4519.30
+SALE-0780,2026-07-02,CRM Core Suite,Platform,Lucas Vance,APAC,5,1222.35,421.69,6111.75,2108.45,4003.30
+SALE-0781,2026-07-02,Outreach Automation,Automation,Aarav Mehta,APAC,5,669.95,210.63,3349.75,1053.15,2296.60
+SALE-0782,2026-07-03,CRM Core Suite,Platform,Elena Novak,North America,6,1172.32,411.29,7033.92,2467.74,4566.18
+SALE-0783,2026-07-03,AI Insights Add-on,AI Modules,Priya Nair,Europe,3,859.94,250.17,2579.82,750.51,1829.31
+SALE-0784,2026-07-04,Outreach Automation,Automation,Elena Novak,North America,6,601.85,212.41,3611.10,1274.46,2336.64
+SALE-0785,2026-07-06,Outreach Automation,Automation,Maya Lin,Europe,5,657.81,213.44,3289.05,1067.20,2221.85
+SALE-0786,2026-07-06,AI Insights Add-on,AI Modules,Priya Nair,LATAM,4,838.90,260.55,3355.60,1042.20,2313.40
+SALE-0787,2026-07-07,Analytics Pro,Analytics,Elena Novak,North America,3,953.39,327.16,2860.17,981.48,1878.69
+SALE-0788,2026-07-08,CRM Core Suite,Platform,Elena Novak,APAC,3,1230.96,424.87,3692.88,1274.61,2418.27
+SALE-0789,2026-07-09,AI Insights Add-on,AI Modules,Maya Lin,LATAM,5,851.40,254.24,4257.00,1271.20,2985.80
+SALE-0790,2026-07-10,Analytics Pro,Analytics,Aarav Mehta,APAC,4,949.17,332.92,3796.68,1331.68,2465.00
+SALE-0791,2026-07-11,Enterprise Sync,Integrations,Elena Novak,Europe,3,1540.10,622.54,4620.30,1867.62,2752.68
+SALE-0792,2026-07-11,Outreach Automation,Automation,Daniel Brooks,LATAM,4,645.32,215.05,2581.28,860.20,1721.08
+SALE-0793,2026-07-13,AI Insights Add-on,AI Modules,Maya Lin,LATAM,3,828.88,249.06,2486.64,747.18,1739.46
+SALE-0794,2026-07-14,Enterprise Sync,Integrations,Aarav Mehta,North America,5,1531.67,599.02,7658.35,2995.10,4663.25
+SALE-0795,2026-07-14,Outreach Automation,Automation,Maya Lin,Europe,4,633.01,205.53,2532.04,822.12,1709.92
+SALE-0796,2026-07-15,CRM Core Suite,Platform,Aarav Mehta,LATAM,5,1135.36,426.28,5676.80,2131.40,3545.40
+SALE-0797,2026-07-16,CRM Core Suite,Platform,Maya Lin,APAC,4,1155.55,416.08,4622.20,1664.32,2957.88
+SALE-0798,2026-07-16,CRM Core Suite,Platform,Maya Lin,LATAM,3,1181.46,415.90,3544.38,1247.70,2296.68
+SALE-0799,2026-07-17,CRM Core Suite,Platform,Daniel Brooks,LATAM,4,1217.15,428.46,4868.60,1713.84,3154.76
+SALE-0800,2026-07-18,CRM Core Suite,Platform,Lucas Vance,LATAM,4,1264.69,417.40,5058.76,1669.60,3389.16
+SALE-0801,2026-07-18,AI Insights Add-on,AI Modules,Maya Lin,APAC,5,876.54,252.26,4382.70,1261.30,3121.40
+SALE-0802,2026-07-19,CRM Core Suite,Platform,Daniel Brooks,APAC,6,1145.46,429.24,6872.76,2575.44,4297.32
+SALE-0803,2026-07-20,Enterprise Sync,Integrations,Lucas Vance,APAC,2,1453.48,624.58,2906.96,1249.16,1657.80
+SALE-0804,2026-07-21,AI Insights Add-on,AI Modules,Maya Lin,Europe,6,809.49,254.81,4856.94,1528.86,3328.08
+SALE-0805,2026-07-22,Analytics Pro,Analytics,Daniel Brooks,Europe,4,989.21,333.39,3956.84,1333.56,2623.28
+SALE-0806,2026-07-22,Outreach Automation,Automation,Priya Nair,APAC,4,625.27,212.40,2501.08,849.60,1651.48
+SALE-0807,2026-07-23,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1155.30,417.02,4621.20,1668.08,2953.12
+SALE-0808,2026-07-24,CRM Core Suite,Platform,Lucas Vance,LATAM,4,1179.93,431.82,4719.72,1727.28,2992.44
+SALE-0809,2026-07-24,Outreach Automation,Automation,Aarav Mehta,North America,4,661.16,203.81,2644.64,815.24,1829.40
+SALE-0810,2026-07-25,CRM Core Suite,Platform,Maya Lin,North America,8,1144.78,408.21,9158.24,3265.68,5892.56
+SALE-0811,2026-07-25,Enterprise Sync,Integrations,Maya Lin,North America,3,1584.63,632.72,4753.89,1898.16,2855.73
+SALE-0812,2026-07-26,Outreach Automation,Automation,Maya Lin,North America,5,647.45,205.82,3237.25,1029.10,2208.15
+SALE-0813,2026-07-26,Enterprise Sync,Integrations,Daniel Brooks,Europe,3,1577.38,611.30,4732.14,1833.90,2898.24
+SALE-0814,2026-07-27,CRM Core Suite,Platform,Elena Novak,Europe,4,1168.26,431.22,4673.04,1724.88,2948.16
+SALE-0815,2026-07-27,Outreach Automation,Automation,Elena Novak,Europe,3,650.35,213.86,1951.05,641.58,1309.47
+SALE-0816,2026-07-28,CRM Core Suite,Platform,Maya Lin,North America,5,1264.07,417.39,6320.35,2086.95,4233.40
+SALE-0817,2026-07-29,AI Insights Add-on,AI Modules,Maya Lin,LATAM,4,838.25,255.42,3353.00,1021.68,2331.32
+SALE-0818,2026-07-30,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,5,880.98,247.56,4404.90,1237.80,3167.10
+SALE-0819,2026-07-31,Outreach Automation,Automation,Elena Novak,LATAM,2,604.86,214.51,1209.72,429.02,780.70
+SALE-0820,2026-08-01,Analytics Pro,Analytics,Daniel Brooks,LATAM,2,931.83,338.96,1863.66,677.92,1185.74
+SALE-0821,2026-08-01,AI Insights Add-on,AI Modules,Elena Novak,Europe,4,815.60,260.65,3262.40,1042.60,2219.80
+SALE-0822,2026-08-02,Enterprise Sync,Integrations,Elena Novak,North America,4,1517.14,630.77,6068.56,2523.08,3545.48
+SALE-0823,2026-08-02,Enterprise Sync,Integrations,Lucas Vance,Europe,3,1527.33,618.70,4581.99,1856.10,2725.89
+SALE-0824,2026-08-03,Enterprise Sync,Integrations,Elena Novak,APAC,3,1575.89,612.84,4727.67,1838.52,2889.15
+SALE-0825,2026-08-04,Enterprise Sync,Integrations,Elena Novak,North America,4,1545.39,629.91,6181.56,2519.64,3661.92
+SALE-0826,2026-08-05,CRM Core Suite,Platform,Maya Lin,North America,4,1207.06,418.18,4828.24,1672.72,3155.52
+SALE-0827,2026-08-05,Outreach Automation,Automation,Daniel Brooks,APAC,5,647.54,213.15,3237.70,1065.75,2171.95
+SALE-0828,2026-08-06,CRM Core Suite,Platform,Maya Lin,APAC,5,1176.14,415.98,5880.70,2079.90,3800.80
+SALE-0829,2026-08-06,AI Insights Add-on,AI Modules,Aarav Mehta,LATAM,4,870.41,248.02,3481.64,992.08,2489.56
+SALE-0830,2026-08-07,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1244.41,426.99,4977.64,1707.96,3269.68
+SALE-0831,2026-08-08,Analytics Pro,Analytics,Daniel Brooks,Europe,3,938.19,327.45,2814.57,982.35,1832.22
+SALE-0832,2026-08-10,Outreach Automation,Automation,Daniel Brooks,North America,4,626.73,215.55,2506.92,862.20,1644.72
+SALE-0833,2026-08-10,Outreach Automation,Automation,Maya Lin,LATAM,4,621.02,214.14,2484.08,856.56,1627.52
+SALE-0834,2026-08-11,Outreach Automation,Automation,Lucas Vance,Europe,3,660.53,209.64,1981.59,628.92,1352.67
+SALE-0835,2026-08-11,Enterprise Sync,Integrations,Elena Novak,LATAM,2,1578.18,603.04,3156.36,1206.08,1950.28
+SALE-0836,2026-08-12,AI Insights Add-on,AI Modules,Maya Lin,North America,4,840.65,251.93,3362.60,1007.72,2354.88
+SALE-0837,2026-08-12,Enterprise Sync,Integrations,Daniel Brooks,Europe,4,1583.41,626.03,6333.64,2504.12,3829.52
+SALE-0838,2026-08-13,AI Insights Add-on,AI Modules,Priya Nair,LATAM,4,802.45,252.30,3209.80,1009.20,2200.60
+SALE-0839,2026-08-14,CRM Core Suite,Platform,Lucas Vance,LATAM,3,1217.06,416.12,3651.18,1248.36,2402.82
+SALE-0840,2026-08-14,Enterprise Sync,Integrations,Daniel Brooks,North America,4,1468.17,624.20,5872.68,2496.80,3375.88
+SALE-0841,2026-08-15,Outreach Automation,Automation,Elena Novak,Europe,4,660.02,204.54,2640.08,818.16,1821.92
+SALE-0842,2026-08-17,Analytics Pro,Analytics,Aarav Mehta,APAC,3,975.41,331.79,2926.23,995.37,1930.86
+SALE-0843,2026-08-18,Outreach Automation,Automation,Daniel Brooks,North America,5,631.07,208.57,3155.35,1042.85,2112.50
+SALE-0844,2026-08-19,AI Insights Add-on,AI Modules,Daniel Brooks,LATAM,3,802.84,258.16,2408.52,774.48,1634.04
+SALE-0845,2026-08-20,CRM Core Suite,Platform,Lucas Vance,APAC,3,1214.66,415.08,3643.98,1245.24,2398.74
+SALE-0846,2026-08-21,Analytics Pro,Analytics,Lucas Vance,LATAM,2,969.11,326.22,1938.22,652.44,1285.78
+SALE-0847,2026-08-22,Enterprise Sync,Integrations,Daniel Brooks,LATAM,2,1452.80,626.59,2905.60,1253.18,1652.42
+SALE-0848,2026-08-23,Outreach Automation,Automation,Lucas Vance,APAC,4,619.63,216.13,2478.52,864.52,1614.00
+SALE-0849,2026-08-23,CRM Core Suite,Platform,Priya Nair,APAC,5,1188.94,428.38,5944.70,2141.90,3802.80
+SALE-0850,2026-08-24,Outreach Automation,Automation,Daniel Brooks,APAC,5,656.58,212.21,3282.90,1061.05,2221.85
+SALE-0851,2026-08-24,Analytics Pro,Analytics,Aarav Mehta,North America,6,945.16,334.43,5670.96,2006.58,3664.38
+SALE-0852,2026-08-25,CRM Core Suite,Platform,Daniel Brooks,Europe,6,1250.87,424.35,7505.22,2546.10,4959.12
+SALE-0853,2026-08-26,CRM Core Suite,Platform,Priya Nair,North America,4,1187.19,414.61,4748.76,1658.44,3090.32
+SALE-0854,2026-08-26,CRM Core Suite,Platform,Priya Nair,North America,7,1165.14,416.48,8155.98,2915.36,5240.62
+SALE-0855,2026-08-27,Outreach Automation,Automation,Lucas Vance,North America,6,617.83,206.86,3706.98,1241.16,2465.82
+SALE-0856,2026-08-27,AI Insights Add-on,AI Modules,Daniel Brooks,Europe,4,856.88,247.78,3427.52,991.12,2436.40
+SALE-0857,2026-08-28,CRM Core Suite,Platform,Maya Lin,Europe,6,1173.84,419.72,7043.04,2518.32,4524.72
+SALE-0858,2026-08-29,Outreach Automation,Automation,Aarav Mehta,Europe,5,637.48,208.79,3187.40,1043.95,2143.45
+SALE-0859,2026-08-31,Enterprise Sync,Integrations,Elena Novak,APAC,3,1539.27,619.71,4617.81,1859.13,2758.68
+SALE-0860,2026-08-31,CRM Core Suite,Platform,Priya Nair,Europe,5,1229.83,422.32,6149.15,2111.60,4037.55
+SALE-0861,2026-09-01,CRM Core Suite,Platform,Maya Lin,North America,6,1234.61,419.34,7407.66,2516.04,4891.62
+SALE-0862,2026-09-01,CRM Core Suite,Platform,Lucas Vance,Europe,5,1247.40,413.06,6237.00,2065.30,4171.70
+SALE-0863,2026-09-02,Outreach Automation,Automation,Elena Novak,LATAM,4,638.92,212.95,2555.68,851.80,1703.88
+SALE-0864,2026-09-02,Outreach Automation,Automation,Daniel Brooks,North America,5,613.59,210.05,3067.95,1050.25,2017.70
+SALE-0865,2026-09-03,Analytics Pro,Analytics,Daniel Brooks,APAC,2,973.88,327.31,1947.76,654.62,1293.14
+SALE-0866,2026-09-04,CRM Core Suite,Platform,Elena Novak,Europe,3,1141.61,419.71,3424.83,1259.13,2165.70
+SALE-0867,2026-09-05,Analytics Pro,Analytics,Maya Lin,North America,4,969.96,332.57,3879.84,1330.28,2549.56
+SALE-0868,2026-09-06,Analytics Pro,Analytics,Aarav Mehta,North America,6,1029.22,334.81,6175.32,2008.86,4166.46
+SALE-0869,2026-09-06,Analytics Pro,Analytics,Aarav Mehta,APAC,3,970.69,337.56,2912.07,1012.68,1899.39
+SALE-0870,2026-09-07,Analytics Pro,Analytics,Daniel Brooks,APAC,3,1023.38,321.74,3070.14,965.22,2104.92
+SALE-0871,2026-09-08,AI Insights Add-on,AI Modules,Lucas Vance,Europe,3,866.51,258.09,2599.53,774.27,1825.26
+SALE-0872,2026-09-08,Analytics Pro,Analytics,Daniel Brooks,Europe,4,955.85,338.75,3823.40,1355.00,2468.40
+SALE-0873,2026-09-09,CRM Core Suite,Platform,Daniel Brooks,North America,6,1179.14,413.66,7074.84,2481.96,4592.88
+SALE-0874,2026-09-10,AI Insights Add-on,AI Modules,Maya Lin,APAC,4,800.12,262.51,3200.48,1050.04,2150.44
+SALE-0875,2026-09-10,Analytics Pro,Analytics,Lucas Vance,APAC,3,1030.27,326.86,3090.81,980.58,2110.23
+SALE-0876,2026-09-11,AI Insights Add-on,AI Modules,Daniel Brooks,North America,4,827.37,248.87,3309.48,995.48,2314.00
+SALE-0877,2026-09-11,Analytics Pro,Analytics,Priya Nair,LATAM,2,978.69,320.81,1957.38,641.62,1315.76
+SALE-0878,2026-09-12,Outreach Automation,Automation,Daniel Brooks,APAC,5,604.83,210.93,3024.15,1054.65,1969.50
+SALE-0879,2026-09-12,Enterprise Sync,Integrations,Daniel Brooks,LATAM,2,1573.98,610.29,3147.96,1220.58,1927.38
+SALE-0880,2026-09-14,Analytics Pro,Analytics,Lucas Vance,Europe,3,1022.57,334.54,3067.71,1003.62,2064.09
+SALE-0881,2026-09-15,CRM Core Suite,Platform,Maya Lin,North America,6,1251.89,422.80,7511.34,2536.80,4974.54
+SALE-0882,2026-09-16,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,848.86,253.21,2546.58,759.63,1786.95
+SALE-0883,2026-09-17,Enterprise Sync,Integrations,Elena Novak,North America,3,1473.61,605.46,4420.83,1816.38,2604.45
+SALE-0884,2026-09-18,Enterprise Sync,Integrations,Daniel Brooks,North America,4,1422.03,626.49,5688.12,2505.96,3182.16
+SALE-0885,2026-09-19,Analytics Pro,Analytics,Elena Novak,North America,4,962.18,322.61,3848.72,1290.44,2558.28
+SALE-0886,2026-09-20,Outreach Automation,Automation,Priya Nair,Europe,3,639.28,214.98,1917.84,644.94,1272.90
+SALE-0887,2026-09-20,Analytics Pro,Analytics,Elena Novak,North America,3,922.85,327.47,2768.55,982.41,1786.14
+SALE-0888,2026-09-21,Outreach Automation,Automation,Daniel Brooks,North America,4,615.28,206.35,2461.12,825.40,1635.72
+SALE-0889,2026-09-22,Enterprise Sync,Integrations,Lucas Vance,LATAM,2,1466.89,606.49,2933.78,1212.98,1720.80
+SALE-0890,2026-09-22,Outreach Automation,Automation,Elena Novak,APAC,2,627.34,208.44,1254.68,416.88,837.80
+SALE-0891,2026-09-23,Analytics Pro,Analytics,Daniel Brooks,Europe,2,1013.71,336.51,2027.42,673.02,1354.40
+SALE-0892,2026-09-24,AI Insights Add-on,AI Modules,Lucas Vance,APAC,3,865.64,248.59,2596.92,745.77,1851.15
+SALE-0893,2026-09-25,CRM Core Suite,Platform,Aarav Mehta,APAC,4,1196.08,415.45,4784.32,1661.80,3122.52
+SALE-0894,2026-09-25,CRM Core Suite,Platform,Daniel Brooks,North America,6,1148.70,419.00,6892.20,2514.00,4378.20
+SALE-0895,2026-09-26,CRM Core Suite,Platform,Lucas Vance,North America,3,1174.51,431.09,3523.53,1293.27,2230.26
+SALE-0896,2026-09-27,Analytics Pro,Analytics,Priya Nair,LATAM,3,963.28,322.70,2889.84,968.10,1921.74
+SALE-0897,2026-09-28,Analytics Pro,Analytics,Daniel Brooks,APAC,2,996.76,335.72,1993.52,671.44,1322.08
+SALE-0898,2026-09-29,Enterprise Sync,Integrations,Elena Novak,APAC,3,1501.44,615.95,4504.32,1847.85,2656.47
+SALE-0899,2026-09-30,Outreach Automation,Automation,Daniel Brooks,Europe,4,603.76,205.26,2415.04,821.04,1594.00
+SALE-0900,2026-09-30,Enterprise Sync,Integrations,Maya Lin,LATAM,2,1585.49,615.09,3170.98,1230.18,1940.80
+SALE-0901,2026-10-01,Analytics Pro,Analytics,Priya Nair,Europe,4,987.11,336.91,3948.44,1347.64,2600.80
+SALE-0902,2026-10-01,Outreach Automation,Automation,Elena Novak,Europe,5,663.87,209.21,3319.35,1046.05,2273.30
+SALE-0903,2026-10-02,Analytics Pro,Analytics,Maya Lin,North America,3,1022.27,338.95,3066.81,1016.85,2049.96
+SALE-0904,2026-10-02,CRM Core Suite,Platform,Daniel Brooks,APAC,3,1267.95,424.28,3803.85,1272.84,2531.01
+SALE-0905,2026-10-03,Outreach Automation,Automation,Maya Lin,APAC,4,614.50,211.13,2458.00,844.52,1613.48
+SALE-0906,2026-10-03,Outreach Automation,Automation,Daniel Brooks,Europe,3,669.91,207.31,2009.73,621.93,1387.80
+SALE-0907,2026-10-04,Enterprise Sync,Integrations,Maya Lin,APAC,2,1544.83,620.73,3089.66,1241.46,1848.20
+SALE-0908,2026-10-05,AI Insights Add-on,AI Modules,Maya Lin,Europe,5,824.43,258.77,4122.15,1293.85,2828.30
+SALE-0909,2026-10-05,AI Insights Add-on,AI Modules,Maya Lin,North America,4,820.03,254.13,3280.12,1016.52,2263.60
+SALE-0910,2026-10-06,CRM Core Suite,Platform,Priya Nair,North America,6,1240.99,415.17,7445.94,2491.02,4954.92
+SALE-0911,2026-10-06,CRM Core Suite,Platform,Maya Lin,North America,5,1252.75,407.90,6263.75,2039.50,4224.25
+SALE-0912,2026-10-07,AI Insights Add-on,AI Modules,Lucas Vance,Europe,3,855.84,256.19,2567.52,768.57,1798.95
+SALE-0913,2026-10-08,Analytics Pro,Analytics,Priya Nair,North America,4,982.37,339.61,3929.48,1358.44,2571.04
+SALE-0914,2026-10-09,AI Insights Add-on,AI Modules,Daniel Brooks,APAC,4,867.73,250.02,3470.92,1000.08,2470.84
+SALE-0915,2026-10-09,Outreach Automation,Automation,Aarav Mehta,Europe,4,648.26,215.73,2593.04,862.92,1730.12
+SALE-0916,2026-10-10,CRM Core Suite,Platform,Aarav Mehta,Europe,5,1139.47,408.78,5697.35,2043.90,3653.45
+SALE-0917,2026-10-10,AI Insights Add-on,AI Modules,Priya Nair,APAC,3,834.86,256.27,2504.58,768.81,1735.77
+SALE-0918,2026-10-11,AI Insights Add-on,AI Modules,Maya Lin,APAC,3,900.67,261.22,2702.01,783.66,1918.35
+SALE-0919,2026-10-11,CRM Core Suite,Platform,Aarav Mehta,North America,4,1169.58,409.54,4678.32,1638.16,3040.16
+SALE-0920,2026-10-12,Analytics Pro,Analytics,Daniel Brooks,APAC,3,928.82,321.44,2786.46,964.32,1822.14
+SALE-0921,2026-10-13,AI Insights Add-on,AI Modules,Maya Lin,North America,5,884.30,249.54,4421.50,1247.70,3173.80
+SALE-0922,2026-10-14,CRM Core Suite,Platform,Maya Lin,LATAM,4,1222.65,421.28,4890.60,1685.12,3205.48
+SALE-0923,2026-10-14,Analytics Pro,Analytics,Maya Lin,LATAM,2,957.72,331.01,1915.44,662.02,1253.42
+SALE-0924,2026-10-15,Analytics Pro,Analytics,Priya Nair,North America,4,1010.80,323.59,4043.20,1294.36,2748.84
+SALE-0925,2026-10-15,Analytics Pro,Analytics,Priya Nair,APAC,3,1000.57,326.87,3001.71,980.61,2021.10
+SALE-0926,2026-10-16,Outreach Automation,Automation,Elena Novak,North America,5,652.60,208.62,3263.00,1043.10,2219.90
+SALE-0927,2026-10-17,Analytics Pro,Analytics,Maya Lin,LATAM,2,965.25,336.11,1930.50,672.22,1258.28
+SALE-0928,2026-10-18,Outreach Automation,Automation,Daniel Brooks,LATAM,3,652.70,209.13,1958.10,627.39,1330.71
+SALE-0929,2026-10-19,Enterprise Sync,Integrations,Elena Novak,Europe,3,1506.78,602.94,4520.34,1808.82,2711.52
+SALE-0930,2026-10-20,Outreach Automation,Automation,Priya Nair,LATAM,4,674.97,204.03,2699.88,816.12,1883.76
+SALE-0931,2026-10-20,Outreach Automation,Automation,Maya Lin,APAC,4,667.66,210.32,2670.64,841.28,1829.36
+SALE-0932,2026-10-21,Analytics Pro,Analytics,Daniel Brooks,Europe,2,945.74,335.97,1891.48,671.94,1219.54
+SALE-0933,2026-10-22,Enterprise Sync,Integrations,Elena Novak,North America,2,1581.38,620.62,3162.76,1241.24,1921.52
+SALE-0934,2026-10-22,CRM Core Suite,Platform,Aarav Mehta,North America,4,1245.94,420.55,4983.76,1682.20,3301.56
+SALE-0935,2026-10-23,AI Insights Add-on,AI Modules,Lucas Vance,APAC,2,815.16,252.81,1630.32,505.62,1124.70
+SALE-0936,2026-10-24,AI Insights Add-on,AI Modules,Aarav Mehta,Europe,3,895.94,251.08,2687.82,753.24,1934.58
+SALE-0937,2026-10-25,Outreach Automation,Automation,Aarav Mehta,North America,4,629.61,212.40,2518.44,849.60,1668.84
+SALE-0938,2026-10-25,Enterprise Sync,Integrations,Aarav Mehta,North America,3,1558.50,626.88,4675.50,1880.64,2794.86
+SALE-0939,2026-10-26,CRM Core Suite,Platform,Daniel Brooks,North America,6,1256.92,431.92,7541.52,2591.52,4950.00
+SALE-0940,2026-10-27,CRM Core Suite,Platform,Elena Novak,LATAM,3,1158.66,417.75,3475.98,1253.25,2222.73
+SALE-0941,2026-10-27,Outreach Automation,Automation,Priya Nair,LATAM,4,615.74,205.61,2462.96,822.44,1640.52
+SALE-0942,2026-10-28,CRM Core Suite,Platform,Aarav Mehta,LATAM,2,1225.71,420.12,2451.42,840.24,1611.18
+SALE-0943,2026-10-28,Outreach Automation,Automation,Elena Novak,LATAM,3,661.19,205.74,1983.57,617.22,1366.35
+SALE-0944,2026-10-29,AI Insights Add-on,AI Modules,Lucas Vance,Europe,4,846.50,257.34,3386.00,1029.36,2356.64
+SALE-0945,2026-10-29,Analytics Pro,Analytics,Elena Novak,Europe,2,950.54,329.55,1901.08,659.10,1241.98
+SALE-0946,2026-10-30,CRM Core Suite,Platform,Lucas Vance,Europe,3,1217.77,424.87,3653.31,1274.61,2378.70
+SALE-0947,2026-10-31,CRM Core Suite,Platform,Priya Nair,North America,5,1129.18,415.21,5645.90,2076.05,3569.85
+SALE-0948,2026-11-01,Enterprise Sync,Integrations,Maya Lin,North America,4,1530.09,612.98,6120.36,2451.92,3668.44
+SALE-0949,2026-11-02,Outreach Automation,Automation,Priya Nair,North America,4,626.88,206.78,2507.52,827.12,1680.40
+SALE-0950,2026-11-03,Outreach Automation,Automation,Daniel Brooks,APAC,3,651.93,208.90,1955.79,626.70,1329.09
+SALE-0951,2026-11-03,CRM Core Suite,Platform,Daniel Brooks,LATAM,2,1183.20,418.62,2366.40,837.24,1529.16
+SALE-0952,2026-11-04,CRM Core Suite,Platform,Maya Lin,North America,5,1201.09,420.73,6005.45,2103.65,3901.80
+SALE-0953,2026-11-04,Analytics Pro,Analytics,Elena Novak,APAC,4,942.03,335.01,3768.12,1340.04,2428.08
+SALE-0954,2026-11-05,CRM Core Suite,Platform,Lucas Vance,North America,4,1257.46,409.70,5029.84,1638.80,3391.04
+SALE-0955,2026-11-06,Analytics Pro,Analytics,Elena Novak,APAC,3,1013.71,321.03,3041.13,963.09,2078.04
+SALE-0956,2026-11-06,Outreach Automation,Automation,Priya Nair,North America,6,671.72,205.01,4030.32,1230.06,2800.26
+SALE-0957,2026-11-07,AI Insights Add-on,AI Modules,Elena Novak,APAC,2,896.50,251.98,1793.00,503.96,1289.04
+SALE-0958,2026-11-09,AI Insights Add-on,AI Modules,Priya Nair,LATAM,3,812.38,261.86,2437.14,785.58,1651.56
+SALE-0959,2026-11-09,Outreach Automation,Automation,Daniel Brooks,APAC,3,617.47,211.45,1852.41,634.35,1218.06
+SALE-0960,2026-11-10,Outreach Automation,Automation,Aarav Mehta,North America,5,671.35,216.15,3356.75,1080.75,2276.00
+SALE-0961,2026-11-10,AI Insights Add-on,AI Modules,Priya Nair,LATAM,3,887.84,252.13,2663.52,756.39,1907.13
+SALE-0962,2026-11-11,Outreach Automation,Automation,Aarav Mehta,Europe,4,603.06,211.56,2412.24,846.24,1566.00
+SALE-0963,2026-11-11,AI Insights Add-on,AI Modules,Elena Novak,North America,4,834.88,256.26,3339.52,1025.04,2314.48
+SALE-0964,2026-11-12,Outreach Automation,Automation,Lucas Vance,APAC,3,666.43,211.12,1999.29,633.36,1365.93
+SALE-0965,2026-11-13,Analytics Pro,Analytics,Lucas Vance,North America,2,1035.77,332.04,2071.54,664.08,1407.46
+SALE-0966,2026-11-13,CRM Core Suite,Platform,Elena Novak,APAC,3,1203.15,412.13,3609.45,1236.39,2373.06
+SALE-0967,2026-11-14,Enterprise Sync,Integrations,Aarav Mehta,North America,3,1442.46,606.82,4327.38,1820.46,2506.92
+SALE-0968,2026-11-16,Analytics Pro,Analytics,Daniel Brooks,APAC,3,954.86,337.48,2864.58,1012.44,1852.14
+SALE-0969,2026-11-16,Analytics Pro,Analytics,Priya Nair,LATAM,2,1038.06,333.15,2076.12,666.30,1409.82
+SALE-0970,2026-11-17,Outreach Automation,Automation,Aarav Mehta,APAC,3,608.26,205.15,1824.78,615.45,1209.33
+SALE-0971,2026-11-18,Outreach Automation,Automation,Priya Nair,Europe,4,655.43,209.39,2621.72,837.56,1784.16
+SALE-0972,2026-11-18,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,870.30,260.96,1740.60,521.92,1218.68
+SALE-0973,2026-11-19,Analytics Pro,Analytics,Aarav Mehta,LATAM,3,996.30,335.27,2988.90,1005.81,1983.09
+SALE-0974,2026-11-19,AI Insights Add-on,AI Modules,Priya Nair,North America,4,877.76,262.54,3511.04,1050.16,2460.88
+SALE-0975,2026-11-20,AI Insights Add-on,AI Modules,Lucas Vance,LATAM,2,888.87,261.48,1777.74,522.96,1254.78
+SALE-0976,2026-11-21,Enterprise Sync,Integrations,Maya Lin,LATAM,3,1417.98,599.24,4253.94,1797.72,2456.22
+SALE-0977,2026-11-22,Analytics Pro,Analytics,Aarav Mehta,Europe,4,1017.14,326.16,4068.56,1304.64,2763.92
+SALE-0978,2026-11-22,Outreach Automation,Automation,Aarav Mehta,Europe,5,637.44,206.16,3187.20,1030.80,2156.40
+SALE-0979,2026-11-23,Enterprise Sync,Integrations,Maya Lin,LATAM,2,1431.08,628.35,2862.16,1256.70,1605.46
+SALE-0980,2026-11-24,CRM Core Suite,Platform,Aarav Mehta,LATAM,4,1200.96,426.18,4803.84,1704.72,3099.12
+SALE-0981,2026-11-25,AI Insights Add-on,AI Modules,Lucas Vance,Europe,4,806.87,253.01,3227.48,1012.04,2215.44
+SALE-0982,2026-11-25,Analytics Pro,Analytics,Daniel Brooks,Europe,2,942.78,331.78,1885.56,663.56,1222.00
+SALE-0983,2026-11-26,Enterprise Sync,Integrations,Priya Nair,North America,4,1502.37,620.64,6009.48,2482.56,3526.92
+SALE-0984,2026-11-27,Outreach Automation,Automation,Elena Novak,North America,3,632.65,214.88,1897.95,644.64,1253.31
+SALE-0985,2026-11-27,AI Insights Add-on,AI Modules,Maya Lin,Europe,4,862.74,250.49,3450.96,1001.96,2449.00
+SALE-0986,2026-11-28,Analytics Pro,Analytics,Elena Novak,Europe,2,943.35,327.06,1886.70,654.12,1232.58
+SALE-0987,2026-11-28,Enterprise Sync,Integrations,Priya Nair,LATAM,3,1576.84,603.85,4730.52,1811.55,2918.97
+SALE-0988,2026-11-29,Outreach Automation,Automation,Elena Novak,Europe,4,647.60,210.09,2590.40,840.36,1750.04
+SALE-0989,2026-11-29,CRM Core Suite,Platform,Maya Lin,LATAM,4,1166.67,425.93,4666.68,1703.72,2962.96
+SALE-0990,2026-11-30,CRM Core Suite,Platform,Daniel Brooks,LATAM,4,1227.42,429.82,4909.68,1719.28,3190.40
+SALE-0991,2026-11-30,AI Insights Add-on,AI Modules,Daniel Brooks,North America,5,825.07,260.00,4125.35,1300.00,2825.35

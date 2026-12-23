@@ -1,0 +1,201 @@
+first_name,last_name,email,company_name,job_title,industry,company_size,country,status,notes
+Aven,Aldren,aven.aldren.001@example.com,Lextara Analytics,Founder,Energy,1-10,Netherlands,NEW,Fictional prospect interested in reviewing workflow automation options.
+Bren,Bexley,bren.bexley.002@example.com,Solvanta Systems,Marketing Manager,Professional Services,11-50,United Kingdom,CONTACTED,Synthetic record with a completed introductory discussion.
+Cira,Corven,cira.corven.003@example.com,Quenari Analytics,Founder,Education Technology,11-50,Netherlands,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Dalen,Darrow,dalen.darrow.004@example.com,Quenari Solutions,Product Manager,Education Technology,11-50,Singapore,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Elow,Elsen,elow.elsen.005@example.com,Novaris Analytics,Operations Manager,Telecommunications,201-500,Singapore,NEW,Fictional prospect evaluating reporting and integration requirements.
+Faren,Fallow,faren.fallow.006@example.com,Virelia Systems,Marketing Manager,Energy,501-1000,United States,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Galen,Gilden,galen.gilden.007@example.com,Virelia Systems,Product Manager,Energy,501-1000,United States,QUALIFIED,Synthetic record with a completed introductory discussion.
+Halen,Harrow,halen.harrow.008@example.com,Quenari Systems,Director of Customer Experience,Education Technology,11-50,New Zealand,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Ivara,Iver,ivara.iver.009@example.com,Xelora Analytics,Marketing Manager,Telecommunications,51-200,Canada,NEW,Synthetic lead; timing and budget have not been established.
+Jorin,Jast,jorin.jast.010@example.com,Yorvanta Systems,Chief Technology Officer,Retail and E-commerce,11-50,Singapore,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Kalen,Kestrel,kalen.kestrel.011@example.com,Umbrava Analytics,Head of Revenue Operations,Education Technology,11-50,Singapore,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Liora,Linden,liora.linden.012@example.com,Korvella Systems,Chief Technology Officer,Education Technology,51-200,Netherlands,CONVERTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Maren,Morrow,maren.morrow.013@example.com,Fenlora Solutions,Senior Account Executive,Logistics,201-500,Canada,NEW,Fictional prospect interested in reviewing workflow automation options.
+Neris,Nollan,neris.nollan.014@example.com,Wendor Analytics,Director of Business Development,Professional Services,201-500,United States,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Orin,Orwick,orin.orwick.015@example.com,Quenari Analytics,Director of Business Development,Education Technology,11-50,Netherlands,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Pella,Pryce,pella.pryce.016@example.com,Halvori Analytics,Chief Operations Officer,Energy,51-200,Canada,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Quorin,Quillan,quorin.quillan.017@example.com,Torvani Solutions,Director of Customer Experience,Telecommunications,1-10,Canada,NEW,Fictional prospect interested in reviewing workflow automation options.
+Riven,Rellin,riven.rellin.018@example.com,Pellora Analytics,Marketing Manager,Financial Services,501-1000,United States,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Sela,Sable,sela.sable.019@example.com,Jorvex Systems,Operations Manager,Telecommunications,11-50,New Zealand,QUALIFIED,Synthetic record with a completed introductory discussion.
+Tarin,Tarrow,tarin.tarrow.020@example.com,Ulvora Systems,Founder,Business Software,11-50,Canada,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Ulen,Upton,ulen.upton.021@example.com,Torvani Analytics,Chief Technology Officer,Telecommunications,51-200,United Kingdom,NEW,Synthetic lead; timing and budget have not been established.
+Vela,Voss,vela.voss.022@example.com,Ostara Systems,Director of Business Development,Business Software,201-500,United States,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Wren,Weller,wren.weller.023@example.com,Isolara Systems,Head of Revenue Operations,Retail and E-commerce,11-50,Canada,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Xeran,Xanthe,xeran.xanthe.024@example.com,Xandria Analytics,Chief Operations Officer,Manufacturing,11-50,Netherlands,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Yara,Yarrow,yara.yarrow.025@example.com,Iverna Analytics,Operations Manager,Professional Services,201-500,Ireland,NEW,Fictional contact; needs assessment is still to be confirmed.
+Zorin,Zeller,zorin.zeller.026@example.com,Caldris Analytics,Marketing Manager,Healthcare Technology,11-50,Netherlands,CONTACTED,Fictional prospect evaluating reporting and integration requirements.
+Aven,Bexley,aven.bexley.027@example.com,Virelia Systems,Chief Technology Officer,Energy,501-1000,United States,QUALIFIED,Synthetic record with a completed introductory discussion.
+Bren,Corven,bren.corven.028@example.com,Quenari Systems,Founder,Education Technology,11-50,New Zealand,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Cira,Darrow,cira.darrow.029@example.com,Solvanta Solutions,Chief Operations Officer,Professional Services,1001+,United States,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Dalen,Elsen,dalen.elsen.030@example.com,Lextara Systems,Operations Manager,Energy,11-50,New Zealand,CONTACTED,Synthetic lead; timing and budget have not been established.
+Elow,Fallow,elow.fallow.031@example.com,Jandora Systems,Head of Revenue Operations,Logistics,201-500,Ireland,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Faren,Gilden,faren.gilden.032@example.com,Virelia Analytics,Director of Customer Experience,Energy,501-1000,United Kingdom,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Galen,Harrow,galen.harrow.033@example.com,Avenro Analytics,Founder,Business Software,1-10,Canada,NEW,Fictional prospect interested in reviewing workflow automation options.
+Halen,Iver,halen.iver.034@example.com,Brinova Solutions,Chief Operations Officer,Financial Services,51-200,New Zealand,CONTACTED,Synthetic lead; timing and budget have not been established.
+Ivara,Jast,ivara.jast.035@example.com,Tavaris Systems,Senior Account Executive,Logistics,11-50,Singapore,QUALIFIED,Synthetic record with a completed introductory discussion.
+Jorin,Kestrel,jorin.kestrel.036@example.com,Xelora Analytics,VP of Growth,Telecommunications,51-200,Canada,CONVERTED,Synthetic record with a completed introductory discussion.
+Kalen,Linden,kalen.linden.037@example.com,Ravello Systems,Sales Development Representative,Energy,1001+,Singapore,NEW,Synthetic lead; timing and budget have not been established.
+Liora,Morrow,liora.morrow.038@example.com,Praxora Solutions,Chief Operations Officer,Logistics,1001+,New Zealand,CONTACTED,Fictional prospect evaluating reporting and integration requirements.
+Maren,Nollan,maren.nollan.039@example.com,Halvori Analytics,Marketing Manager,Energy,51-200,Canada,QUALIFIED,Synthetic lead; timing and budget have not been established.
+Neris,Orwick,neris.orwick.040@example.com,Ardeniq Analytics,Operations Manager,Education Technology,1-10,United Kingdom,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Orin,Pryce,orin.pryce.041@example.com,Lunaris Systems,Head of Revenue Operations,Financial Services,1-10,United Kingdom,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Pella,Quillan,pella.quillan.042@example.com,Zelvori Systems,Head of Revenue Operations,Logistics,201-500,United Kingdom,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Quorin,Rellin,quorin.rellin.043@example.com,Gravena Analytics,Senior Account Executive,Healthcare Technology,1-10,Singapore,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Riven,Sable,riven.sable.044@example.com,Nerovia Systems,Chief Operations Officer,Manufacturing,51-200,Canada,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Sela,Tarrow,sela.tarrow.045@example.com,Novaris Analytics,VP of Growth,Telecommunications,201-500,Singapore,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Tarin,Upton,tarin.upton.046@example.com,Brinova Solutions,Head of Revenue Operations,Financial Services,51-200,New Zealand,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Ulen,Voss,ulen.voss.047@example.com,Gaventra Analytics,VP of Growth,Education Technology,11-50,United States,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Vela,Weller,vela.weller.048@example.com,Kelmora Analytics,Marketing Manager,Business Software,1-10,New Zealand,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Wren,Xanthe,wren.xanthe.049@example.com,Jandora Systems,Marketing Manager,Logistics,201-500,Ireland,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Xeran,Yarrow,xeran.yarrow.050@example.com,Orlenta Systems,VP of Growth,Retail and E-commerce,11-50,Ireland,CONTACTED,Fictional prospect evaluating reporting and integration requirements.
+Yara,Zeller,yara.zeller.051@example.com,Mavento Analytics,Head of Revenue Operations,Healthcare Technology,1001+,United Kingdom,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Zorin,Aldren,zorin.aldren.052@example.com,Isolara Analytics,Chief Operations Officer,Retail and E-commerce,1-10,United States,CONVERTED,Synthetic lead; timing and budget have not been established.
+Aven,Corven,aven.corven.053@example.com,Cirevon Analytics,Director of Customer Experience,Professional Services,51-200,Canada,NEW,Fictional prospect interested in reviewing workflow automation options.
+Bren,Darrow,bren.darrow.054@example.com,Halvori Solutions,Chief Operations Officer,Energy,51-200,Netherlands,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Cira,Elsen,cira.elsen.055@example.com,Fenlora Systems,Chief Operations Officer,Logistics,1001+,United States,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Dalen,Fallow,dalen.fallow.056@example.com,Senvora Systems,Director of Business Development,Retail and E-commerce,1001+,New Zealand,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Elow,Gilden,elow.gilden.057@example.com,Cirevon Analytics,Senior Account Executive,Professional Services,51-200,Canada,NEW,Fictional contact; needs assessment is still to be confirmed.
+Faren,Harrow,faren.harrow.058@example.com,Praxora Analytics,Senior Account Executive,Logistics,51-200,Ireland,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Galen,Iver,galen.iver.059@example.com,Rendora Analytics,Operations Manager,Manufacturing,201-500,Ireland,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Halen,Jast,halen.jast.060@example.com,Xandria Systems,Sales Development Representative,Manufacturing,1001+,New Zealand,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Ivara,Kestrel,ivara.kestrel.061@example.com,Helvexa Systems,Chief Technology Officer,Manufacturing,11-50,United States,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Jorin,Linden,jorin.linden.062@example.com,Caldris Solutions,Chief Technology Officer,Healthcare Technology,201-500,Singapore,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Kalen,Morrow,kalen.morrow.063@example.com,Orlenta Solutions,Product Manager,Retail and E-commerce,51-200,Netherlands,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Liora,Nollan,liora.nollan.064@example.com,Kelmora Solutions,Senior Account Executive,Business Software,201-500,United Kingdom,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Maren,Orwick,maren.orwick.065@example.com,Gravena Systems,Sales Development Representative,Healthcare Technology,11-50,United Kingdom,NEW,Fictional prospect evaluating reporting and integration requirements.
+Neris,Pryce,neris.pryce.066@example.com,Elarin Solutions,Chief Operations Officer,Retail and E-commerce,11-50,United States,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Orin,Quillan,orin.quillan.067@example.com,Torvani Systems,Marketing Manager,Telecommunications,51-200,United States,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Pella,Rellin,pella.rellin.068@example.com,Ostara Systems,Founder,Business Software,201-500,United States,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Quorin,Sable,quorin.sable.069@example.com,Helvexa Analytics,Director of Business Development,Manufacturing,1001+,United Kingdom,NEW,Synthetic lead; timing and budget have not been established.
+Riven,Tarrow,riven.tarrow.070@example.com,Tavaris Analytics,Senior Account Executive,Logistics,501-1000,New Zealand,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Sela,Upton,sela.upton.071@example.com,Caldris Systems,Chief Technology Officer,Healthcare Technology,1001+,New Zealand,QUALIFIED,Synthetic record with a completed introductory discussion.
+Tarin,Voss,tarin.voss.072@example.com,Torvani Systems,Chief Operations Officer,Telecommunications,51-200,United States,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Ulen,Weller,ulen.weller.073@example.com,Mirevon Systems,Chief Technology Officer,Professional Services,11-50,Singapore,NEW,Fictional contact; needs assessment is still to be confirmed.
+Vela,Xanthe,vela.xanthe.074@example.com,Senvora Systems,Founder,Retail and E-commerce,1001+,New Zealand,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Wren,Yarrow,wren.yarrow.075@example.com,Gaventra Systems,Chief Technology Officer,Education Technology,11-50,Canada,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Xeran,Zeller,xeran.zeller.076@example.com,Doventa Systems,Head of Revenue Operations,Manufacturing,201-500,Singapore,CONVERTED,Synthetic record with a completed introductory discussion.
+Yara,Aldren,yara.aldren.077@example.com,Senvora Systems,Founder,Retail and E-commerce,1001+,New Zealand,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Zorin,Bexley,zorin.bexley.078@example.com,Nerovia Analytics,Senior Account Executive,Manufacturing,501-1000,United States,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Aven,Darrow,aven.darrow.079@example.com,Zelvori Systems,VP of Growth,Logistics,201-500,United Kingdom,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Bren,Elsen,bren.elsen.080@example.com,Caldris Systems,Founder,Healthcare Technology,1001+,New Zealand,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Cira,Fallow,cira.fallow.081@example.com,Ravello Analytics,VP of Growth,Energy,11-50,New Zealand,NEW,Fictional contact; needs assessment is still to be confirmed.
+Dalen,Gilden,dalen.gilden.082@example.com,Wendor Analytics,Chief Technology Officer,Professional Services,201-500,United States,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Elow,Harrow,elow.harrow.083@example.com,Umbrava Analytics,Director of Business Development,Education Technology,11-50,Singapore,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Faren,Iver,faren.iver.084@example.com,Avenro Solutions,Senior Account Executive,Business Software,51-200,Netherlands,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Galen,Jast,galen.jast.085@example.com,Qorvex Systems,Founder,Healthcare Technology,1001+,Ireland,NEW,Fictional contact; needs assessment is still to be confirmed.
+Halen,Kestrel,halen.kestrel.086@example.com,Elarin Systems,Senior Account Executive,Retail and E-commerce,201-500,United Kingdom,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Ivara,Linden,ivara.linden.087@example.com,Halvori Analytics,Product Manager,Energy,51-200,Canada,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Jorin,Morrow,jorin.morrow.088@example.com,Fenlora Systems,Director of Customer Experience,Logistics,1001+,United States,CONVERTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Kalen,Nollan,kalen.nollan.089@example.com,Rendora Analytics,Director of Business Development,Manufacturing,201-500,Ireland,NEW,Fictional prospect interested in reviewing workflow automation options.
+Liora,Orwick,liora.orwick.090@example.com,Belvaro Analytics,Senior Account Executive,Energy,11-50,United States,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Maren,Pryce,maren.pryce.091@example.com,Senvora Systems,Marketing Manager,Retail and E-commerce,1001+,New Zealand,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Neris,Quillan,neris.quillan.092@example.com,Pellora Analytics,Operations Manager,Financial Services,501-1000,United States,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Orin,Rellin,orin.rellin.093@example.com,Fenlora Solutions,Senior Account Executive,Logistics,201-500,Canada,NEW,Synthetic lead; timing and budget have not been established.
+Pella,Sable,pella.sable.094@example.com,Zelvori Analytics,Director of Business Development,Logistics,1001+,Singapore,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Quorin,Tarrow,quorin.tarrow.095@example.com,Wendor Systems,Operations Manager,Professional Services,11-50,Canada,QUALIFIED,Synthetic record for development testing; discovery call not yet scheduled.
+Riven,Upton,riven.upton.096@example.com,Gravena Analytics,Head of Revenue Operations,Healthcare Technology,1-10,Singapore,CONVERTED,Synthetic lead; timing and budget have not been established.
+Sela,Voss,sela.voss.097@example.com,Ravello Systems,Sales Development Representative,Energy,1001+,Singapore,NEW,Fictional contact; needs assessment is still to be confirmed.
+Tarin,Weller,tarin.weller.098@example.com,Elarin Solutions,Chief Operations Officer,Retail and E-commerce,11-50,United States,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Ulen,Xanthe,ulen.xanthe.099@example.com,Torvani Solutions,VP of Growth,Telecommunications,1-10,Canada,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Vela,Yarrow,vela.yarrow.100@example.com,Caldris Analytics,Chief Technology Officer,Healthcare Technology,11-50,Netherlands,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Wren,Zeller,wren.zeller.101@example.com,Qorvex Systems,Director of Business Development,Healthcare Technology,1001+,Ireland,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Xeran,Aldren,xeran.aldren.102@example.com,Torvani Solutions,Sales Development Representative,Telecommunications,1-10,Canada,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Yara,Bexley,yara.bexley.103@example.com,Kelmora Analytics,Operations Manager,Business Software,1-10,New Zealand,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Zorin,Corven,zorin.corven.104@example.com,Jandora Analytics,Senior Account Executive,Logistics,51-200,Canada,CONVERTED,Synthetic lead; timing and budget have not been established.
+Aven,Elsen,aven.elsen.105@example.com,Brinova Solutions,Operations Manager,Financial Services,51-200,New Zealand,NEW,Fictional prospect interested in reviewing workflow automation options.
+Bren,Fallow,bren.fallow.106@example.com,Yorvanta Systems,Director of Business Development,Retail and E-commerce,11-50,Singapore,CONTACTED,Synthetic lead; timing and budget have not been established.
+Cira,Gilden,cira.gilden.107@example.com,Nerovia Solutions,Product Manager,Manufacturing,51-200,Ireland,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Dalen,Harrow,dalen.harrow.108@example.com,Iverna Systems,Marketing Manager,Professional Services,501-1000,Netherlands,CONVERTED,Synthetic record with a completed introductory discussion.
+Elow,Iver,elow.iver.109@example.com,Praxora Solutions,Senior Account Executive,Logistics,1001+,New Zealand,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Faren,Jast,faren.jast.110@example.com,Jorvex Solutions,VP of Growth,Telecommunications,1001+,Singapore,CONTACTED,Synthetic record with a completed introductory discussion.
+Galen,Kestrel,galen.kestrel.111@example.com,Belvaro Analytics,Founder,Energy,11-50,United States,QUALIFIED,Synthetic record for development testing; discovery call not yet scheduled.
+Halen,Linden,halen.linden.112@example.com,Delmira Analytics,Sales Development Representative,Telecommunications,11-50,Ireland,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Ivara,Morrow,ivara.morrow.113@example.com,Evermont Systems,Product Manager,Business Software,51-200,New Zealand,NEW,Synthetic lead; timing and budget have not been established.
+Jorin,Nollan,jorin.nollan.114@example.com,Korvella Systems,Head of Revenue Operations,Education Technology,51-200,Netherlands,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Kalen,Orwick,kalen.orwick.115@example.com,Rendora Systems,Founder,Manufacturing,51-200,Netherlands,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Liora,Pryce,liora.pryce.116@example.com,Pellora Analytics,Director of Customer Experience,Financial Services,501-1000,United States,CONVERTED,Synthetic record with a completed introductory discussion.
+Maren,Quillan,maren.quillan.117@example.com,Orlenta Analytics,Chief Operations Officer,Retail and E-commerce,1001+,Canada,NEW,Synthetic record with a completed introductory discussion.
+Neris,Rellin,neris.rellin.118@example.com,Tavaris Systems,Marketing Manager,Logistics,11-50,Singapore,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Orin,Sable,orin.sable.119@example.com,Kelmora Analytics,Head of Revenue Operations,Business Software,1-10,New Zealand,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Pella,Tarrow,pella.tarrow.120@example.com,Yorvanta Analytics,VP of Growth,Retail and E-commerce,201-500,New Zealand,CONVERTED,Synthetic lead; timing and budget have not been established.
+Quorin,Upton,quorin.upton.121@example.com,Iverna Analytics,Senior Account Executive,Professional Services,201-500,Ireland,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Riven,Voss,riven.voss.122@example.com,Praxora Solutions,Operations Manager,Logistics,1001+,New Zealand,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Sela,Weller,sela.weller.123@example.com,Nerovia Solutions,Chief Operations Officer,Manufacturing,51-200,Ireland,QUALIFIED,Synthetic lead; timing and budget have not been established.
+Tarin,Xanthe,tarin.xanthe.124@example.com,Mavento Solutions,Operations Manager,Healthcare Technology,11-50,Canada,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Ulen,Yarrow,ulen.yarrow.125@example.com,Jandora Analytics,Product Manager,Logistics,51-200,Canada,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Vela,Zeller,vela.zeller.126@example.com,Praxora Solutions,Director of Business Development,Logistics,1001+,New Zealand,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Wren,Aldren,wren.aldren.127@example.com,Zelvori Analytics,Chief Technology Officer,Logistics,1001+,Singapore,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Xeran,Bexley,xeran.bexley.128@example.com,Rendora Analytics,Chief Technology Officer,Manufacturing,201-500,Ireland,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Yara,Corven,yara.corven.129@example.com,Senvora Analytics,Marketing Manager,Retail and E-commerce,201-500,Netherlands,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Zorin,Darrow,zorin.darrow.130@example.com,Mirevon Systems,Operations Manager,Professional Services,11-50,Singapore,CONTACTED,Synthetic record with a completed introductory discussion.
+Aven,Fallow,aven.fallow.131@example.com,Praxora Systems,Sales Development Representative,Logistics,11-50,Netherlands,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Bren,Gilden,bren.gilden.132@example.com,Lunaris Systems,Senior Account Executive,Financial Services,1-10,United Kingdom,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Cira,Harrow,cira.harrow.133@example.com,Torvani Systems,Chief Technology Officer,Telecommunications,51-200,United States,NEW,Fictional prospect evaluating reporting and integration requirements.
+Dalen,Iver,dalen.iver.134@example.com,Evermont Systems,Sales Development Representative,Business Software,51-200,New Zealand,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Elow,Jast,elow.jast.135@example.com,Delmira Systems,Director of Business Development,Telecommunications,1-10,Netherlands,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Faren,Kestrel,faren.kestrel.136@example.com,Avenro Solutions,Marketing Manager,Business Software,51-200,Netherlands,CONVERTED,Synthetic lead; timing and budget have not been established.
+Galen,Linden,galen.linden.137@example.com,Lunaris Systems,Head of Revenue Operations,Financial Services,1-10,United Kingdom,NEW,Synthetic lead; timing and budget have not been established.
+Halen,Morrow,halen.morrow.138@example.com,Isolara Systems,Director of Customer Experience,Retail and E-commerce,11-50,Canada,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Ivara,Nollan,ivara.nollan.139@example.com,Rendora Systems,Sales Development Representative,Manufacturing,51-200,Netherlands,QUALIFIED,Synthetic record for development testing; discovery call not yet scheduled.
+Jorin,Orwick,jorin.orwick.140@example.com,Ravello Systems,Senior Account Executive,Energy,1001+,Singapore,CONVERTED,Synthetic record with a completed introductory discussion.
+Kalen,Pryce,kalen.pryce.141@example.com,Fenlora Systems,Senior Account Executive,Logistics,1001+,United States,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Liora,Quillan,liora.quillan.142@example.com,Mirevon Analytics,Product Manager,Professional Services,501-1000,New Zealand,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Maren,Rellin,maren.rellin.143@example.com,Mavento Systems,Senior Account Executive,Healthcare Technology,201-500,United States,QUALIFIED,Synthetic lead; timing and budget have not been established.
+Neris,Sable,neris.sable.144@example.com,Tavaris Analytics,Senior Account Executive,Logistics,501-1000,New Zealand,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Orin,Tarrow,orin.tarrow.145@example.com,Halvori Solutions,VP of Growth,Energy,51-200,Netherlands,NEW,Synthetic record with a completed introductory discussion.
+Pella,Upton,pella.upton.146@example.com,Solvanta Systems,Sales Development Representative,Professional Services,11-50,United Kingdom,CONTACTED,Fictional contact; needs assessment is still to be confirmed.
+Quorin,Voss,quorin.voss.147@example.com,Mirevon Analytics,Chief Operations Officer,Professional Services,501-1000,New Zealand,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Riven,Weller,riven.weller.148@example.com,Ardeniq Systems,Director of Business Development,Education Technology,11-50,United States,CONVERTED,Synthetic lead; timing and budget have not been established.
+Sela,Xanthe,sela.xanthe.149@example.com,Senvora Analytics,Director of Customer Experience,Retail and E-commerce,201-500,Netherlands,NEW,Synthetic record for development testing; discovery call not yet scheduled.
+Tarin,Yarrow,tarin.yarrow.150@example.com,Qorvex Systems,VP of Growth,Healthcare Technology,1001+,Ireland,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Ulen,Zeller,ulen.zeller.151@example.com,Quenari Systems,Founder,Education Technology,11-50,New Zealand,QUALIFIED,Synthetic lead; timing and budget have not been established.
+Vela,Aldren,vela.aldren.152@example.com,Novaris Analytics,Product Manager,Telecommunications,201-500,Singapore,CONVERTED,Synthetic lead; timing and budget have not been established.
+Wren,Bexley,wren.bexley.153@example.com,Avenro Analytics,Marketing Manager,Business Software,1-10,Canada,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Xeran,Corven,xeran.corven.154@example.com,Ravello Systems,Chief Operations Officer,Energy,1001+,Singapore,CONTACTED,Fictional prospect evaluating reporting and integration requirements.
+Yara,Darrow,yara.darrow.155@example.com,Wexforda Analytics,VP of Growth,Healthcare Technology,51-200,Ireland,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Zorin,Elsen,zorin.elsen.156@example.com,Iverna Systems,Founder,Professional Services,501-1000,Netherlands,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Aven,Gilden,aven.gilden.157@example.com,Rendora Analytics,Director of Customer Experience,Manufacturing,201-500,Ireland,NEW,Synthetic record with a completed introductory discussion.
+Bren,Harrow,bren.harrow.158@example.com,Cirevon Analytics,Senior Account Executive,Professional Services,51-200,Canada,CONTACTED,Synthetic lead; timing and budget have not been established.
+Cira,Iver,cira.iver.159@example.com,Doventa Solutions,Director of Customer Experience,Manufacturing,1001+,United Kingdom,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Dalen,Jast,dalen.jast.160@example.com,Wendor Analytics,Director of Business Development,Professional Services,201-500,United States,CONVERTED,Synthetic lead; timing and budget have not been established.
+Elow,Kestrel,elow.kestrel.161@example.com,Doventa Analytics,Director of Customer Experience,Manufacturing,51-200,New Zealand,NEW,Fictional prospect evaluating reporting and integration requirements.
+Faren,Linden,faren.linden.162@example.com,Praxora Systems,Sales Development Representative,Logistics,11-50,Netherlands,CONTACTED,Synthetic lead; timing and budget have not been established.
+Galen,Morrow,galen.morrow.163@example.com,Halvori Solutions,Marketing Manager,Energy,51-200,Netherlands,QUALIFIED,Synthetic record for development testing; discovery call not yet scheduled.
+Halen,Nollan,halen.nollan.164@example.com,Jandora Systems,VP of Growth,Logistics,201-500,Ireland,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Ivara,Orwick,ivara.orwick.165@example.com,Nerovia Analytics,Senior Account Executive,Manufacturing,501-1000,United States,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Jorin,Pryce,jorin.pryce.166@example.com,Wendor Analytics,Head of Revenue Operations,Professional Services,201-500,United States,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Kalen,Quillan,kalen.quillan.167@example.com,Jorvex Analytics,Sales Development Representative,Telecommunications,201-500,Netherlands,QUALIFIED,Synthetic record with a completed introductory discussion.
+Liora,Rellin,liora.rellin.168@example.com,Belvaro Analytics,Product Manager,Energy,11-50,United States,CONVERTED,Fictional contact; needs assessment is still to be confirmed.
+Maren,Sable,maren.sable.169@example.com,Quenari Analytics,Head of Revenue Operations,Education Technology,11-50,Netherlands,NEW,Fictional prospect interested in reviewing workflow automation options.
+Neris,Tarrow,neris.tarrow.170@example.com,Ostara Systems,Director of Business Development,Business Software,201-500,United States,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Orin,Upton,orin.upton.171@example.com,Quenari Analytics,Operations Manager,Education Technology,11-50,Netherlands,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Pella,Voss,pella.voss.172@example.com,Qorvex Systems,Product Manager,Healthcare Technology,1001+,Ireland,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Quorin,Weller,quorin.weller.173@example.com,Caldris Analytics,Marketing Manager,Healthcare Technology,11-50,Netherlands,NEW,Fictional contact; needs assessment is still to be confirmed.
+Riven,Xanthe,riven.xanthe.174@example.com,Lextara Systems,Sales Development Representative,Energy,11-50,New Zealand,CONTACTED,Synthetic lead; requested a follow-up after the next planning cycle.
+Sela,Yarrow,sela.yarrow.175@example.com,Ostara Systems,Sales Development Representative,Business Software,201-500,United States,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Tarin,Zeller,tarin.zeller.176@example.com,Umbrava Analytics,Sales Development Representative,Education Technology,11-50,Singapore,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Ulen,Aldren,ulen.aldren.177@example.com,Torvani Systems,Senior Account Executive,Telecommunications,51-200,United States,NEW,Synthetic record with a completed introductory discussion.
+Vela,Bexley,vela.bexley.178@example.com,Wendor Analytics,VP of Growth,Professional Services,201-500,United States,CONTACTED,Fictional prospect evaluating reporting and integration requirements.
+Wren,Corven,wren.corven.179@example.com,Wendor Systems,Chief Technology Officer,Professional Services,11-50,Canada,QUALIFIED,Fictional prospect interested in reviewing workflow automation options.
+Xeran,Darrow,xeran.darrow.180@example.com,Quenari Systems,Chief Operations Officer,Education Technology,11-50,New Zealand,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Yara,Elsen,yara.elsen.181@example.com,Avenro Solutions,Chief Operations Officer,Business Software,51-200,Netherlands,NEW,Fictional contact; needs assessment is still to be confirmed.
+Zorin,Fallow,zorin.fallow.182@example.com,Torvani Solutions,Head of Revenue Operations,Telecommunications,1-10,Canada,CONTACTED,Fictional prospect interested in reviewing workflow automation options.
+Aven,Harrow,aven.harrow.183@example.com,Praxora Systems,Director of Business Development,Logistics,11-50,Netherlands,QUALIFIED,Synthetic lead; requested a follow-up after the next planning cycle.
+Bren,Iver,bren.iver.184@example.com,Mirevon Analytics,Marketing Manager,Professional Services,501-1000,New Zealand,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Cira,Jast,cira.jast.185@example.com,Xandria Analytics,VP of Growth,Manufacturing,11-50,Netherlands,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Dalen,Kestrel,dalen.kestrel.186@example.com,Helvexa Systems,Senior Account Executive,Manufacturing,11-50,United States,CONTACTED,Synthetic lead; timing and budget have not been established.
+Elow,Linden,elow.linden.187@example.com,Halvori Systems,Marketing Manager,Energy,1001+,Ireland,QUALIFIED,Fictional contact; needs assessment is still to be confirmed.
+Faren,Morrow,faren.morrow.188@example.com,Evermont Systems,Sales Development Representative,Business Software,51-200,New Zealand,CONVERTED,Fictional prospect evaluating reporting and integration requirements.
+Galen,Nollan,galen.nollan.189@example.com,Doventa Solutions,Director of Business Development,Manufacturing,1001+,United Kingdom,NEW,Synthetic lead; requested a follow-up after the next planning cycle.
+Halen,Orwick,halen.orwick.190@example.com,Avenro Systems,Director of Customer Experience,Business Software,1001+,Ireland,CONTACTED,Synthetic record with a completed introductory discussion.
+Ivara,Pryce,ivara.pryce.191@example.com,Ostara Systems,Head of Revenue Operations,Business Software,201-500,United States,QUALIFIED,Synthetic lead; timing and budget have not been established.
+Jorin,Quillan,jorin.quillan.192@example.com,Torvani Systems,Senior Account Executive,Telecommunications,51-200,United States,CONVERTED,Fictional prospect interested in reviewing workflow automation options.
+Kalen,Rellin,kalen.rellin.193@example.com,Halvori Solutions,Director of Customer Experience,Energy,51-200,Netherlands,NEW,Fictional prospect evaluating reporting and integration requirements.
+Liora,Sable,liora.sable.194@example.com,Evermont Analytics,Marketing Manager,Business Software,51-200,Netherlands,CONTACTED,Synthetic record with a completed introductory discussion.
+Maren,Tarrow,maren.tarrow.195@example.com,Lunaris Analytics,Director of Customer Experience,Financial Services,501-1000,Singapore,QUALIFIED,Fictional prospect evaluating reporting and integration requirements.
+Neris,Upton,neris.upton.196@example.com,Mavento Solutions,Chief Technology Officer,Healthcare Technology,11-50,Canada,CONVERTED,Synthetic record for development testing; discovery call not yet scheduled.
+Orin,Voss,orin.voss.197@example.com,Helvexa Analytics,Chief Operations Officer,Manufacturing,1001+,United Kingdom,NEW,Synthetic lead; timing and budget have not been established.
+Pella,Weller,pella.weller.198@example.com,Senvora Systems,Director of Business Development,Retail and E-commerce,1001+,New Zealand,CONTACTED,Synthetic record for development testing; discovery call not yet scheduled.
+Quorin,Xanthe,quorin.xanthe.199@example.com,Yorvanta Systems,VP of Growth,Retail and E-commerce,11-50,Singapore,QUALIFIED,Synthetic record with a completed introductory discussion.
+Riven,Yarrow,riven.yarrow.200@example.com,Brinova Analytics,Chief Operations Officer,Financial Services,51-200,Ireland,CONVERTED,Synthetic record with a completed introductory discussion.

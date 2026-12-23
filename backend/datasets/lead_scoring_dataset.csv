@@ -1,0 +1,301 @@
+lead_id,job_title,industry,company_size,email_engagement,website_visits,meeting_requested,converted
+LEAD-0001,Operations Manager,Education Technology,501-1000,3,20,0,0
+LEAD-0002,Senior Account Executive,Financial Services,1-10,6,2,0,0
+LEAD-0003,Marketing Manager,Manufacturing,1-10,6,3,1,1
+LEAD-0004,Chief Operations Officer,Education Technology,11-50,9,1,0,1
+LEAD-0005,Operations Manager,Healthcare Technology,51-200,0,17,0,0
+LEAD-0006,Head of Revenue Operations,Energy,1001+,2,2,1,0
+LEAD-0007,Operations Manager,Energy,501-1000,1,8,0,0
+LEAD-0008,Chief Technology Officer,Financial Services,501-1000,1,4,1,0
+LEAD-0009,Head of Revenue Operations,Logistics,51-200,9,3,1,0
+LEAD-0010,Senior Account Executive,Logistics,1-10,8,25,0,0
+LEAD-0011,Sales Development Representative,Healthcare Technology,501-1000,8,24,1,1
+LEAD-0012,Chief Technology Officer,Telecommunications,51-200,8,14,1,0
+LEAD-0013,Head of Revenue Operations,Financial Services,51-200,6,4,0,0
+LEAD-0014,VP of Growth,Business Software,1-10,7,16,0,0
+LEAD-0015,Head of Revenue Operations,Financial Services,51-200,10,8,0,1
+LEAD-0016,Director of Customer Experience,Energy,1001+,0,13,0,1
+LEAD-0017,Chief Operations Officer,Healthcare Technology,11-50,5,9,0,0
+LEAD-0018,Head of Revenue Operations,Energy,51-200,4,22,0,0
+LEAD-0019,Chief Technology Officer,Retail and E-commerce,1-10,7,25,0,0
+LEAD-0020,Director of Customer Experience,Retail and E-commerce,11-50,5,15,1,0
+LEAD-0021,Sales Development Representative,Education Technology,501-1000,4,7,0,1
+LEAD-0022,Director of Business Development,Logistics,1001+,10,7,0,1
+LEAD-0023,Operations Manager,Education Technology,1-10,0,7,0,1
+LEAD-0024,Product Manager,Education Technology,1001+,6,14,0,0
+LEAD-0025,Director of Customer Experience,Education Technology,201-500,1,24,0,1
+LEAD-0026,Senior Account Executive,Business Software,11-50,8,21,1,1
+LEAD-0027,Product Manager,Healthcare Technology,11-50,7,8,0,1
+LEAD-0028,Product Manager,Retail and E-commerce,51-200,8,23,1,1
+LEAD-0029,Director of Customer Experience,Financial Services,201-500,0,4,0,1
+LEAD-0030,Head of Revenue Operations,Healthcare Technology,11-50,1,19,0,1
+LEAD-0031,VP of Growth,Financial Services,11-50,5,20,1,0
+LEAD-0032,Head of Revenue Operations,Retail and E-commerce,1001+,8,24,0,0
+LEAD-0033,Chief Technology Officer,Manufacturing,201-500,2,9,1,0
+LEAD-0034,Director of Business Development,Retail and E-commerce,11-50,7,6,1,0
+LEAD-0035,Operations Manager,Healthcare Technology,51-200,7,23,0,0
+LEAD-0036,Founder,Retail and E-commerce,501-1000,6,9,1,0
+LEAD-0037,Sales Development Representative,Education Technology,11-50,5,6,0,0
+LEAD-0038,Director of Business Development,Retail and E-commerce,11-50,10,0,0,0
+LEAD-0039,Director of Customer Experience,Logistics,51-200,4,6,1,0
+LEAD-0040,Chief Operations Officer,Energy,501-1000,7,13,1,1
+LEAD-0041,Head of Revenue Operations,Professional Services,1001+,8,7,0,0
+LEAD-0042,Founder,Healthcare Technology,1-10,0,8,1,0
+LEAD-0043,Marketing Manager,Financial Services,1-10,9,21,0,0
+LEAD-0044,Director of Customer Experience,Professional Services,501-1000,1,2,0,0
+LEAD-0045,Sales Development Representative,Manufacturing,51-200,8,7,1,0
+LEAD-0046,Senior Account Executive,Energy,11-50,1,8,1,1
+LEAD-0047,Product Manager,Business Software,11-50,6,19,0,0
+LEAD-0048,Chief Operations Officer,Business Software,1-10,1,18,0,0
+LEAD-0049,Marketing Manager,Business Software,1001+,8,23,1,0
+LEAD-0050,Head of Revenue Operations,Financial Services,1001+,9,4,0,0
+LEAD-0051,Sales Development Representative,Logistics,11-50,1,12,1,0
+LEAD-0052,Sales Development Representative,Professional Services,1001+,1,0,0,0
+LEAD-0053,Chief Operations Officer,Professional Services,11-50,0,1,0,1
+LEAD-0054,VP of Growth,Manufacturing,11-50,3,12,0,0
+LEAD-0055,Operations Manager,Healthcare Technology,501-1000,6,22,0,0
+LEAD-0056,Chief Technology Officer,Logistics,11-50,8,1,1,0
+LEAD-0057,Product Manager,Energy,1-10,0,4,0,0
+LEAD-0058,Marketing Manager,Logistics,501-1000,0,23,1,0
+LEAD-0059,Sales Development Representative,Retail and E-commerce,1-10,4,15,1,0
+LEAD-0060,Founder,Education Technology,201-500,9,24,1,0
+LEAD-0061,VP of Growth,Healthcare Technology,1-10,1,7,0,0
+LEAD-0062,VP of Growth,Logistics,11-50,8,2,1,0
+LEAD-0063,VP of Growth,Telecommunications,1001+,9,17,0,0
+LEAD-0064,Chief Operations Officer,Telecommunications,1-10,5,21,0,0
+LEAD-0065,Sales Development Representative,Professional Services,11-50,5,0,0,0
+LEAD-0066,Operations Manager,Logistics,1001+,2,10,1,0
+LEAD-0067,Operations Manager,Business Software,201-500,1,9,0,1
+LEAD-0068,Sales Development Representative,Logistics,51-200,7,1,0,0
+LEAD-0069,Chief Technology Officer,Business Software,201-500,3,22,0,0
+LEAD-0070,Product Manager,Business Software,11-50,4,10,1,0
+LEAD-0071,Founder,Retail and E-commerce,201-500,2,8,1,0
+LEAD-0072,Director of Business Development,Financial Services,11-50,3,19,0,0
+LEAD-0073,Chief Operations Officer,Retail and E-commerce,1-10,2,0,0,0
+LEAD-0074,Senior Account Executive,Business Software,201-500,1,16,1,0
+LEAD-0075,VP of Growth,Energy,501-1000,3,24,0,1
+LEAD-0076,Product Manager,Business Software,501-1000,7,24,0,0
+LEAD-0077,Head of Revenue Operations,Retail and E-commerce,501-1000,3,17,1,0
+LEAD-0078,Marketing Manager,Financial Services,51-200,10,12,0,0
+LEAD-0079,Chief Technology Officer,Energy,501-1000,6,12,1,0
+LEAD-0080,Marketing Manager,Retail and E-commerce,501-1000,10,16,0,1
+LEAD-0081,Head of Revenue Operations,Retail and E-commerce,1001+,9,16,0,0
+LEAD-0082,Director of Business Development,Manufacturing,1001+,0,11,0,0
+LEAD-0083,Senior Account Executive,Business Software,201-500,6,0,0,0
+LEAD-0084,Head of Revenue Operations,Business Software,11-50,3,22,0,0
+LEAD-0085,Head of Revenue Operations,Education Technology,1001+,8,0,1,1
+LEAD-0086,Operations Manager,Education Technology,11-50,2,19,0,0
+LEAD-0087,Chief Technology Officer,Retail and E-commerce,201-500,4,8,0,0
+LEAD-0088,Chief Technology Officer,Telecommunications,201-500,8,4,1,1
+LEAD-0089,Founder,Logistics,501-1000,10,9,1,1
+LEAD-0090,Director of Business Development,Financial Services,1-10,9,21,0,0
+LEAD-0091,Sales Development Representative,Education Technology,201-500,1,17,0,1
+LEAD-0092,Marketing Manager,Telecommunications,51-200,10,23,1,0
+LEAD-0093,Operations Manager,Financial Services,11-50,10,9,1,1
+LEAD-0094,Founder,Financial Services,11-50,6,19,1,1
+LEAD-0095,Founder,Healthcare Technology,51-200,10,11,1,1
+LEAD-0096,Director of Business Development,Education Technology,51-200,7,20,0,0
+LEAD-0097,VP of Growth,Professional Services,201-500,2,8,1,0
+LEAD-0098,Founder,Business Software,201-500,5,25,1,0
+LEAD-0099,Chief Operations Officer,Energy,11-50,10,23,0,0
+LEAD-0100,Head of Revenue Operations,Telecommunications,11-50,7,22,0,0
+LEAD-0101,Director of Business Development,Manufacturing,201-500,9,24,1,0
+LEAD-0102,VP of Growth,Education Technology,1001+,2,16,0,0
+LEAD-0103,Sales Development Representative,Healthcare Technology,1001+,3,2,0,1
+LEAD-0104,Chief Technology Officer,Retail and E-commerce,1-10,1,10,0,1
+LEAD-0105,Chief Operations Officer,Business Software,51-200,3,13,0,0
+LEAD-0106,Sales Development Representative,Business Software,11-50,4,12,1,0
+LEAD-0107,Chief Technology Officer,Business Software,1-10,8,2,0,1
+LEAD-0108,Sales Development Representative,Manufacturing,501-1000,2,3,0,0
+LEAD-0109,Director of Customer Experience,Retail and E-commerce,1-10,10,17,1,0
+LEAD-0110,VP of Growth,Business Software,1-10,9,9,0,0
+LEAD-0111,Sales Development Representative,Professional Services,1001+,8,23,0,1
+LEAD-0112,Sales Development Representative,Manufacturing,11-50,2,12,0,0
+LEAD-0113,Chief Operations Officer,Education Technology,1-10,2,11,0,0
+LEAD-0114,Sales Development Representative,Education Technology,501-1000,4,20,0,0
+LEAD-0115,Product Manager,Financial Services,11-50,1,1,0,0
+LEAD-0116,VP of Growth,Retail and E-commerce,501-1000,3,5,1,1
+LEAD-0117,Director of Business Development,Financial Services,51-200,5,10,0,1
+LEAD-0118,VP of Growth,Logistics,201-500,2,23,0,0
+LEAD-0119,Senior Account Executive,Retail and E-commerce,501-1000,6,23,0,0
+LEAD-0120,Marketing Manager,Education Technology,51-200,10,10,1,1
+LEAD-0121,VP of Growth,Telecommunications,1001+,1,16,0,1
+LEAD-0122,VP of Growth,Energy,1-10,6,6,0,0
+LEAD-0123,Chief Technology Officer,Professional Services,1001+,3,2,1,0
+LEAD-0124,Sales Development Representative,Energy,11-50,10,19,0,0
+LEAD-0125,Operations Manager,Professional Services,501-1000,4,14,1,0
+LEAD-0126,Director of Business Development,Financial Services,501-1000,8,10,0,0
+LEAD-0127,Chief Technology Officer,Healthcare Technology,1-10,4,17,1,1
+LEAD-0128,Sales Development Representative,Healthcare Technology,1001+,8,22,0,1
+LEAD-0129,Marketing Manager,Logistics,1001+,7,23,1,0
+LEAD-0130,Chief Technology Officer,Logistics,11-50,3,22,0,1
+LEAD-0131,Director of Business Development,Business Software,11-50,10,1,0,0
+LEAD-0132,Director of Business Development,Healthcare Technology,11-50,1,4,0,0
+LEAD-0133,Chief Technology Officer,Healthcare Technology,11-50,1,22,0,0
+LEAD-0134,Product Manager,Financial Services,201-500,1,8,0,0
+LEAD-0135,Marketing Manager,Retail and E-commerce,1-10,9,24,0,0
+LEAD-0136,Marketing Manager,Telecommunications,51-200,0,3,0,0
+LEAD-0137,Head of Revenue Operations,Logistics,51-200,4,5,1,1
+LEAD-0138,Director of Business Development,Business Software,51-200,5,6,1,0
+LEAD-0139,Product Manager,Healthcare Technology,11-50,2,9,1,1
+LEAD-0140,Director of Business Development,Business Software,1-10,8,2,0,0
+LEAD-0141,Sales Development Representative,Telecommunications,1-10,9,11,0,0
+LEAD-0142,Senior Account Executive,Healthcare Technology,11-50,6,21,1,0
+LEAD-0143,Operations Manager,Healthcare Technology,201-500,5,22,0,1
+LEAD-0144,Chief Operations Officer,Manufacturing,1-10,0,17,0,0
+LEAD-0145,Senior Account Executive,Healthcare Technology,1-10,4,17,1,0
+LEAD-0146,VP of Growth,Manufacturing,1-10,2,4,0,0
+LEAD-0147,Product Manager,Retail and E-commerce,1-10,4,8,1,0
+LEAD-0148,Product Manager,Business Software,501-1000,6,13,0,1
+LEAD-0149,Senior Account Executive,Energy,51-200,2,17,0,0
+LEAD-0150,Senior Account Executive,Retail and E-commerce,501-1000,4,1,0,1
+LEAD-0151,Operations Manager,Business Software,11-50,8,10,0,0
+LEAD-0152,Director of Business Development,Business Software,11-50,1,18,0,1
+LEAD-0153,Director of Customer Experience,Healthcare Technology,1001+,1,22,1,0
+LEAD-0154,Chief Operations Officer,Business Software,1-10,10,9,0,0
+LEAD-0155,Product Manager,Logistics,11-50,1,24,0,0
+LEAD-0156,Marketing Manager,Professional Services,11-50,0,15,0,1
+LEAD-0157,Founder,Business Software,1-10,1,15,1,0
+LEAD-0158,Director of Customer Experience,Energy,1001+,10,14,0,0
+LEAD-0159,Director of Business Development,Telecommunications,1-10,2,13,0,1
+LEAD-0160,Founder,Logistics,1001+,3,10,0,0
+LEAD-0161,Product Manager,Telecommunications,1001+,2,17,0,0
+LEAD-0162,Chief Operations Officer,Retail and E-commerce,201-500,2,18,1,1
+LEAD-0163,VP of Growth,Telecommunications,1001+,9,23,0,0
+LEAD-0164,Operations Manager,Retail and E-commerce,201-500,9,11,0,0
+LEAD-0165,Operations Manager,Energy,51-200,2,6,0,0
+LEAD-0166,Marketing Manager,Healthcare Technology,51-200,8,10,1,0
+LEAD-0167,Founder,Business Software,1001+,4,25,0,1
+LEAD-0168,Marketing Manager,Professional Services,51-200,8,1,0,0
+LEAD-0169,Head of Revenue Operations,Professional Services,1-10,6,8,0,0
+LEAD-0170,Marketing Manager,Logistics,1-10,4,22,0,1
+LEAD-0171,Head of Revenue Operations,Business Software,11-50,2,1,1,0
+LEAD-0172,Head of Revenue Operations,Financial Services,201-500,6,14,0,0
+LEAD-0173,Operations Manager,Business Software,1001+,3,0,0,0
+LEAD-0174,Head of Revenue Operations,Healthcare Technology,51-200,1,19,0,0
+LEAD-0175,Head of Revenue Operations,Business Software,11-50,9,12,0,0
+LEAD-0176,Chief Operations Officer,Energy,1001+,5,17,0,0
+LEAD-0177,Director of Customer Experience,Education Technology,1001+,2,0,1,0
+LEAD-0178,Director of Customer Experience,Manufacturing,1001+,6,1,0,0
+LEAD-0179,Chief Operations Officer,Retail and E-commerce,501-1000,5,14,0,0
+LEAD-0180,Marketing Manager,Financial Services,1001+,4,19,1,0
+LEAD-0181,Head of Revenue Operations,Energy,1001+,0,2,0,1
+LEAD-0182,Senior Account Executive,Healthcare Technology,501-1000,3,19,0,1
+LEAD-0183,Senior Account Executive,Professional Services,51-200,9,14,0,1
+LEAD-0184,Senior Account Executive,Energy,51-200,9,4,0,0
+LEAD-0185,Director of Customer Experience,Manufacturing,1001+,9,25,1,0
+LEAD-0186,Chief Technology Officer,Professional Services,51-200,7,2,0,0
+LEAD-0187,Chief Technology Officer,Healthcare Technology,11-50,6,17,0,0
+LEAD-0188,Chief Technology Officer,Professional Services,51-200,7,7,1,1
+LEAD-0189,Senior Account Executive,Education Technology,501-1000,4,11,1,0
+LEAD-0190,Founder,Professional Services,11-50,2,25,0,1
+LEAD-0191,Director of Customer Experience,Retail and E-commerce,1001+,5,18,1,1
+LEAD-0192,Operations Manager,Retail and E-commerce,1-10,9,24,1,0
+LEAD-0193,Founder,Telecommunications,501-1000,5,9,0,1
+LEAD-0194,Founder,Manufacturing,501-1000,6,25,0,0
+LEAD-0195,Chief Operations Officer,Business Software,1-10,6,15,1,0
+LEAD-0196,Founder,Energy,201-500,9,7,0,1
+LEAD-0197,Product Manager,Logistics,201-500,2,18,0,0
+LEAD-0198,Chief Operations Officer,Telecommunications,1-10,9,3,1,1
+LEAD-0199,VP of Growth,Education Technology,201-500,0,11,0,0
+LEAD-0200,Director of Business Development,Healthcare Technology,11-50,9,22,0,0
+LEAD-0201,Sales Development Representative,Logistics,501-1000,3,21,0,1
+LEAD-0202,VP of Growth,Professional Services,51-200,0,8,0,1
+LEAD-0203,Chief Technology Officer,Business Software,51-200,9,11,0,1
+LEAD-0204,Sales Development Representative,Professional Services,11-50,8,21,0,1
+LEAD-0205,Product Manager,Telecommunications,1-10,5,11,0,1
+LEAD-0206,Chief Technology Officer,Retail and E-commerce,11-50,2,2,1,0
+LEAD-0207,Senior Account Executive,Education Technology,1001+,1,2,0,0
+LEAD-0208,Senior Account Executive,Education Technology,51-200,1,20,0,0
+LEAD-0209,Director of Business Development,Manufacturing,501-1000,10,0,0,0
+LEAD-0210,Sales Development Representative,Healthcare Technology,1-10,9,22,0,1
+LEAD-0211,Product Manager,Manufacturing,201-500,3,10,0,0
+LEAD-0212,Chief Operations Officer,Professional Services,201-500,9,12,0,0
+LEAD-0213,Director of Customer Experience,Logistics,501-1000,8,0,0,0
+LEAD-0214,Sales Development Representative,Energy,11-50,3,15,0,0
+LEAD-0215,Head of Revenue Operations,Education Technology,1-10,4,4,0,0
+LEAD-0216,Senior Account Executive,Telecommunications,51-200,7,7,1,0
+LEAD-0217,Head of Revenue Operations,Telecommunications,1-10,4,3,0,1
+LEAD-0218,Operations Manager,Retail and E-commerce,11-50,3,4,0,0
+LEAD-0219,Senior Account Executive,Healthcare Technology,11-50,1,7,0,1
+LEAD-0220,Founder,Telecommunications,1-10,6,24,0,0
+LEAD-0221,VP of Growth,Energy,1001+,4,22,0,0
+LEAD-0222,Marketing Manager,Business Software,1-10,10,0,1,0
+LEAD-0223,VP of Growth,Telecommunications,11-50,3,1,0,0
+LEAD-0224,Chief Operations Officer,Business Software,11-50,5,24,1,0
+LEAD-0225,VP of Growth,Healthcare Technology,1001+,2,18,0,0
+LEAD-0226,Product Manager,Manufacturing,11-50,9,13,0,0
+LEAD-0227,Chief Technology Officer,Retail and E-commerce,1001+,2,25,1,0
+LEAD-0228,Founder,Energy,1-10,3,23,0,0
+LEAD-0229,Product Manager,Financial Services,11-50,5,2,1,1
+LEAD-0230,Marketing Manager,Telecommunications,51-200,3,13,0,0
+LEAD-0231,Product Manager,Financial Services,501-1000,10,6,0,1
+LEAD-0232,Chief Operations Officer,Business Software,501-1000,0,9,1,0
+LEAD-0233,Product Manager,Business Software,1001+,0,22,0,1
+LEAD-0234,Chief Operations Officer,Professional Services,11-50,7,11,1,0
+LEAD-0235,Marketing Manager,Healthcare Technology,1-10,7,3,0,0
+LEAD-0236,Marketing Manager,Logistics,51-200,10,11,0,0
+LEAD-0237,Director of Business Development,Healthcare Technology,11-50,3,10,1,1
+LEAD-0238,Chief Operations Officer,Energy,1001+,5,9,1,0
+LEAD-0239,Chief Technology Officer,Education Technology,1001+,2,2,0,1
+LEAD-0240,Chief Operations Officer,Manufacturing,11-50,2,25,0,0
+LEAD-0241,Founder,Logistics,1001+,4,19,0,0
+LEAD-0242,Founder,Telecommunications,501-1000,7,19,1,1
+LEAD-0243,Head of Revenue Operations,Manufacturing,1001+,8,3,1,0
+LEAD-0244,Marketing Manager,Financial Services,501-1000,2,14,0,0
+LEAD-0245,Director of Business Development,Telecommunications,11-50,3,4,1,1
+LEAD-0246,Director of Customer Experience,Manufacturing,51-200,5,22,0,0
+LEAD-0247,Chief Operations Officer,Business Software,201-500,3,15,0,0
+LEAD-0248,Sales Development Representative,Manufacturing,1-10,4,13,0,0
+LEAD-0249,Head of Revenue Operations,Business Software,501-1000,3,22,0,0
+LEAD-0250,Marketing Manager,Retail and E-commerce,1-10,6,21,1,0
+LEAD-0251,Head of Revenue Operations,Business Software,1-10,8,2,0,0
+LEAD-0252,Chief Technology Officer,Education Technology,11-50,7,11,0,0
+LEAD-0253,Marketing Manager,Retail and E-commerce,1001+,0,10,1,0
+LEAD-0254,VP of Growth,Manufacturing,201-500,6,20,0,0
+LEAD-0255,Head of Revenue Operations,Retail and E-commerce,11-50,7,17,0,0
+LEAD-0256,Sales Development Representative,Financial Services,1001+,8,11,0,0
+LEAD-0257,Director of Customer Experience,Telecommunications,1-10,9,2,1,1
+LEAD-0258,Chief Operations Officer,Telecommunications,1001+,4,6,0,0
+LEAD-0259,Sales Development Representative,Manufacturing,1001+,5,21,0,1
+LEAD-0260,Product Manager,Retail and E-commerce,501-1000,10,16,0,0
+LEAD-0261,Sales Development Representative,Logistics,501-1000,0,17,0,0
+LEAD-0262,Head of Revenue Operations,Telecommunications,1001+,0,11,0,1
+LEAD-0263,Operations Manager,Energy,51-200,9,1,0,1
+LEAD-0264,Sales Development Representative,Healthcare Technology,11-50,9,3,0,0
+LEAD-0265,Chief Technology Officer,Logistics,1-10,0,10,0,1
+LEAD-0266,Chief Operations Officer,Telecommunications,1001+,2,4,0,1
+LEAD-0267,Head of Revenue Operations,Healthcare Technology,501-1000,10,14,0,0
+LEAD-0268,Director of Business Development,Healthcare Technology,201-500,0,23,0,0
+LEAD-0269,VP of Growth,Retail and E-commerce,501-1000,0,24,0,0
+LEAD-0270,Product Manager,Business Software,501-1000,4,6,0,0
+LEAD-0271,Chief Operations Officer,Manufacturing,11-50,10,17,0,0
+LEAD-0272,Director of Customer Experience,Manufacturing,1-10,9,16,0,0
+LEAD-0273,Director of Business Development,Education Technology,501-1000,7,19,0,1
+LEAD-0274,Chief Operations Officer,Education Technology,11-50,6,23,0,0
+LEAD-0275,Product Manager,Logistics,1001+,4,16,0,1
+LEAD-0276,Senior Account Executive,Retail and E-commerce,11-50,1,16,0,0
+LEAD-0277,Director of Business Development,Healthcare Technology,51-200,0,1,0,1
+LEAD-0278,Director of Customer Experience,Financial Services,501-1000,9,8,0,0
+LEAD-0279,Sales Development Representative,Education Technology,51-200,3,13,1,0
+LEAD-0280,Senior Account Executive,Energy,501-1000,2,22,1,0
+LEAD-0281,Chief Operations Officer,Telecommunications,501-1000,6,8,1,0
+LEAD-0282,Director of Business Development,Business Software,1001+,8,24,0,0
+LEAD-0283,Chief Technology Officer,Financial Services,11-50,8,9,0,0
+LEAD-0284,Operations Manager,Business Software,11-50,2,22,0,0
+LEAD-0285,Marketing Manager,Logistics,201-500,3,15,0,0
+LEAD-0286,Operations Manager,Healthcare Technology,11-50,2,12,0,0
+LEAD-0287,Sales Development Representative,Telecommunications,51-200,7,15,0,1
+LEAD-0288,Director of Customer Experience,Logistics,11-50,3,2,0,1
+LEAD-0289,Senior Account Executive,Energy,201-500,7,13,1,0
+LEAD-0290,Marketing Manager,Energy,501-1000,9,3,0,0
+LEAD-0291,Head of Revenue Operations,Logistics,501-1000,2,19,0,0
+LEAD-0292,Operations Manager,Professional Services,51-200,1,17,0,0
+LEAD-0293,Sales Development Representative,Healthcare Technology,51-200,1,9,0,0
+LEAD-0294,Operations Manager,Healthcare Technology,501-1000,8,11,0,0
+LEAD-0295,VP of Growth,Healthcare Technology,1001+,8,13,1,0
+LEAD-0296,Marketing Manager,Professional Services,201-500,0,0,0,1
+LEAD-0297,Chief Technology Officer,Healthcare Technology,1-10,5,20,0,1
+LEAD-0298,Operations Manager,Logistics,51-200,6,7,0,1
+LEAD-0299,Sales Development Representative,Business Software,501-1000,2,0,0,0
+LEAD-0300,Director of Customer Experience,Logistics,51-200,1,8,0,0
